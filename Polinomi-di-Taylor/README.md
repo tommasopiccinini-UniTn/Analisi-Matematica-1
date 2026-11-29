@@ -68,3 +68,17 @@ $$
 \qquad
 \left|R_5\left(\frac12\right)\right|<\frac{1}{23040}<10^{-4}.
 $$
+
+## VI tutoraggio · Esercizio 3 · Approssimare il logaritmo
+
+Usando il polinomio di Taylor con resto di Lagrange, approssimare $\log(3/2)$ con un errore inferiore a $10^{-4}$.
+
+**Stima dell’errore dai miei appunti.** Scrivo $\log(3/2)=\log(1+1/2)$ e uso $f(x)=\log(1+x)$ con centro $0$. Per un certo $\xi$ compreso tra $0$ e $1/2$, il resto soddisfa
+
+$$
+\left|R_n\left(\tfrac12\right)\right|
+=\frac{1}{2^{n+1}(n+1)(1+\xi)^{n+1}}
+<\frac{1}{2^{n+1}(n+1)}.
+$$
+
+La disuguaglianza segue da $(1+\xi)^{n+1}>1$. Per garantire l’errore richiesto mi basta quindi avere $2^{n+1}(n+1)>10^4$. Con $n=8$ ottengo $2^9\cdot9=4608$. Con $n=9$ ottengo $2^{10}\cdot10=10240>10^4$. L’ordine $9$ è sufficiente.
