@@ -104,14 +104,6 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 
 **Conta che l'argomento $u$ tenda a $0$.** Esempi: per $x\to a$ usa $u=x-a\to0$; per $x\to\infty$ usa $u=1/x\to0$.
 
-### Come scrivere il polinomio di Taylor centrato in zero
-
-1. **Scegli la formula della funzione.** Per $\ln(1+u)$ le potenze sono $u,u^2,u^3,\ldots$, i denominatori sono $1,2,3,\ldots$ e i segni si alternano a partire da $+$. Per $\cos u$ compaiono solo potenze pari, con denominatori $2!,4!,6!,\ldots$ e segni alterni.
-2. **Sostituisci tutto l’argomento a $u$.** Se $u=3x$, il termine $u^3/3$ diventa $(3x)^3/3$. Se $u=x^2$, il termine $\frac{u^4}{4!}$ diventa $\frac{(x^2)^4}{4!}=\frac{x^8}{4!}$.
-3. **Fermati all’ordine richiesto $n$.** Guarda l’esponente di $x$ dopo la sostituzione. Con $u=x^2$ e $n=10$, $u^4=x^8$ rientra perché $8\leq10$. La potenza successiva del coseno, $u^6=x^{12}$, si scarta perché $12>10$.
-
-I termini conservati formano il polinomio $T_n(x)$. Se la consegna chiede lo sviluppo con resto di Peano, scrivi $f(x)=T_n(x)+o(x^n)$ per $x\to0$.
-
 ## 5C · Equivalenze asintotiche
 
 |u → 0| | | |
