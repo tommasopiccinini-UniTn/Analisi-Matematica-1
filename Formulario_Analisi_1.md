@@ -102,8 +102,6 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 | $\cos u=1$ ${}-\frac{u^2}{2!}$ ${}+\frac{u^4}{4!}$ ${}-\frac{u^6}{6!}$ ${}+o(u^6)$ | $\tan u=\frac{u}{1!}$ ${}+\frac{2u^3}{3!}$ ${}+\frac{16u^5}{5!}$ ${}+o(u^5)$ | $\sqrt{1+u}=1$ ${}+\frac{u}{2^1\cdot 1!}$ ${}-\frac{1\cdot u^2}{2^2\cdot 2!}$ ${}+\frac{1\cdot3\cdot u^3}{2^3\cdot 3!}$ ${}+o(u^3)$, caso $\alpha=\frac12$ |
 | $\arccos u=\frac{\pi}{2}$ ${}-u$ ${}-\frac{u^3}{2\cdot3}$ ${}-\frac{1\cdot3\,u^5}{(2\cdot4)\cdot5}$ ${}+o(u^5)$ | $(1+u)^\alpha=1$ ${}+\alpha u$ ${}+\frac{\alpha(\alpha-1)}{2!}u^2$ ${}+\frac{\alpha(\alpha-1)(\alpha-2)}{3!}u^3$ ${}+o(u^3)$ |  |
 
-**Conta che l'argomento $u$ tenda a $0$.** Esempi: per $x\to a$ usa $u=x-a\to0$; per $x\to\infty$ usa $u=1/x\to0$.
-
 **Schema da ricordare** · davanti a $f(x)=a+b(x-x_0)+\dots+o\big((x-x_0)^n\big)$ per $x\to x_0$, chiediti sempre:
 
 1. **Quanto vale $f$ nel punto?** È il termine costante: $f(x_0)=a$.
