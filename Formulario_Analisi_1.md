@@ -113,6 +113,14 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 | $\frac{o(u^n)}{u^m}=o(u^{n-m})$ | $\frac{o(u^5)}{u^2}=o(u^3)$ | $r,s=o(u^n)\;\nRightarrow\;\frac{r}{s}\to0$ | $u^3,\,2u^3=o(u^2)$ <br> $\frac{u^3}{2u^3}=\frac12$ |
 | $R_n=o(u^n)\iff\frac{R_n}{u^n}\to0$ | $u^4=o(u^3)\iff\frac{u^4}{u^3}\to0$ | $\frac{Au^m+o(u^m)}{u^m}\to A$ | $\frac{2u^3+o(u^3)}{u^3}\to2$ |
 
+**Schema da ricordare** · davanti a $f(x)=a+b(x-x_0)+\dots+o\big((x-x_0)^n\big)$ per $x\to x_0$, chiediti sempre:
+
+1. **Quanto vale $f$ nel punto?** È il termine costante: $f(x_0)=a$.
+2. **Quanto vale la derivata prima?** È il coefficiente del termine lineare: $f'(x_0)=b$.
+3. **Che segno ha $f$, o $f$ meno qualcosa, vicino al punto?** Lo decide il primo termine non nullo.
+4. **Se c'è un limite**, sostituisci lo sviluppo.
+5. **Sulle derivate successive non puoi dire niente**, a meno che il testo non ti garantisca che esistono.
+
 ## 5C · Equivalenze asintotiche
 
 |u → 0| | | |
