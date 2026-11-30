@@ -104,20 +104,14 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 
 **Conta che l'argomento $u$ tenda a $0$.** Esempi: per $x\to a$ usa $u=x-a\to0$; per $x\to\infty$ usa $u=1/x\to0$.
 
-**Resto di Taylor nei limiti** · Per $u\to0$ e per esponenti interi $m,n\ge 0$.
+**Resto di Taylor nei limiti** · $u\to0$, $m,n\in\mathbb{N}_0$, $R_n(u)=f(u)-P_n(u)$.
 
-| Operazione | Regola | Esempio |
-| :--- | :--- | :--- |
-| Definizione | $R_n(u)=f(u)-P_n(u)=o(u^n)$ significa $\frac{R_n(u)}{u^n}\to0$ | $\frac{o(u^3)}{u^3}=o(1)\to0$ |
-| Somma | $o(u^m)+o(u^n)=o(u^{\min(m,n)})$ | $o(u^2)+o(u^3)=o(u^2)$ |
-| Sottrazione | $o(u^m)-o(u^n)=o(u^{\min(m,n)})$ | $o(u^2)-o(u^3)=o(u^2)$ |
-| Prodotto per una potenza | $u^m\,o(u^n)=o(u^{m+n})$ | $u\,o(u^2)=o(u^3)$ |
-| Prodotto di due resti | $o(u^m)\,o(u^n)=o(u^{m+n})$ | $o(u^2)\,o(u^3)=o(u^5)$ |
-| Divisione per una potenza | $\frac{o(u^n)}{u^m}=o(u^{n-m})$ | $\frac{o(u^5)}{u^2}=o(u^3)$ |
-| Divisione tra due resti | Il limite dipende dalle funzioni che rappresentano i due resti. | $u^3$ e $u^4$ sono entrambi $o(u^2)$, ma $\frac{u^4}{u^3}\to0$ e $\frac{u^3}{u^3}=1$. |
-| Dopo le cancellazioni | $\frac{Au^m+o(u^m)}{u^m}=A+o(1)\to A$ | Se dividi per $u^3$, un resto $o(u^2)$ può ancora contenere un termine in $u^3$. |
-
-Nella sottrazione, due simboli $o(u^2)$ possono rappresentare funzioni diverse. Puoi cancellarli solo se sai che i due resti coincidono.
+| Formula | Esempio | Formula | Esempio |
+| :--- | :--- | :--- | :--- |
+| $o(u^m)+o(u^n)=o(u^{\min(m,n)})$ | $o(u^2)+o(u^3)=o(u^2)$ | $o(u^m)-o(u^n)=o(u^{\min(m,n)})$ | $o(u^2)-o(u^3)=o(u^2)$ |
+| $u^m\,o(u^n)=o(u^{m+n})$ | $u\,o(u^2)=o(u^3)$ | $o(u^m)\,o(u^n)=o(u^{m+n})$ | $o(u^2)\,o(u^3)=o(u^5)$ |
+| $\frac{o(u^n)}{u^m}=o(u^{n-m})$ | $\frac{o(u^5)}{u^2}=o(u^3)$ | $r,s=o(u^n)\;\nRightarrow\;\frac{r}{s}\to0$ | $u^3,\,2u^3=o(u^2)$ <br> $\frac{u^3}{2u^3}=\frac12$ |
+| $R_n=o(u^n)\iff\frac{R_n}{u^n}\to0$ | $u^4=o(u^3)\iff\frac{u^4}{u^3}\to0$ | $\frac{Au^m+o(u^m)}{u^m}\to A$ | $\frac{2u^3+o(u^3)}{u^3}\to2$ |
 
 ## 5C · Equivalenze asintotiche
 
