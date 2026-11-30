@@ -104,6 +104,11 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 
 **Conta che l'argomento $u$ tenda a $0$.** Esempi: per $x\to a$ usa $u=x-a\to0$; per $x\to\infty$ usa $u=1/x\to0$.
 
+**Resto di Taylor nei limiti.** Per $u\to0$, scrivere $R_n(u)=f(u)-P_n(u)=o(u^n)$ significa che $\frac{R_n(u)}{u^n}\to0$.
+
+- **Somma e prodotto.** Per esempio, $o(u^2)+o(u^3)=o(u^2)$ e $u\,o(u^2)=o(u^3)$.
+- **Dopo le cancellazioni.** Se dividi per $u^3$, un resto $o(u^3)$ diventa $o(1)$ e tende a zero. Per esempio, $\frac{Au^3+o(u^3)}{u^3}=A+o(1)\to A$. Se conosci solo $o(u^2)$, potrebbe contenere un termine in $u^3$.
+
 ## 5C · Equivalenze asintotiche
 
 |u → 0| | | |
