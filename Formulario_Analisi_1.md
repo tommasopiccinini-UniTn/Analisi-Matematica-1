@@ -64,7 +64,7 @@ Le caratterizzazioni con $\varepsilon$ valgono per estremi finiti. Se $\sup A\in
 | **Composizione:** $(g\circ f)(x)=g(f(x))$ | **Dominio:** $\mathrm{Dom}(g\circ f)=\{x\in\mathrm{Dom}\,f:f(x)\in\mathrm{Dom}\,g\}$ |
 | **Invertibile:** $f$ invertibile $\Leftrightarrow f$ biiettiva | **Inversa:** $f^{-1}(f(x))=x;\ f(f^{-1}(y))=y$ |
 | **Grafico dell'inversa:** riflesso rispetto a $y=x$ | **Limitata:** $\exists M>0:\lvert f(x)\rvert\le M$ per ogni $x\in\mathrm{Dom}\,f$ |
-| **Pari / dispari:** $f(-x)=f(x)$ / $f(-x)=-f(x)$ | **Crescente / decrescente:** $x_1<x_2\Rightarrow f(x_1)\le f(x_2)$ / $f(x_1)\ge f(x_2)$ |
+| **Pari / dispari:** $f(-x)=f(x)$ / $f(-x)=-f(x)$ · simmetrica rispetto all'asse $y$ / all'origine | **Crescente / decrescente:** $x_1<x_2\Rightarrow f(x_1)\le f(x_2)$ / $f(x_1)\ge f(x_2)$ |
 | **Stretta monotonia:** disuguaglianze strette $\Rightarrow$ iniettività | **Continuità a tratti:** $\lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=f(a)$ |
 | **Teorema degli zeri:** $f\in C([a,b]),\ f(a)f(b)<0\Rightarrow\exists c\in(a,b):f(c)=0$ | |
 ## 5 · Funzioni elementari
@@ -93,7 +93,7 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 | $x\to\infty$: potenza maggiore; $x\to0$: potenza minore | $fg=\frac{f}{1/g}=\frac{g}{1/f}$ | $\sqrt A-\sqrt B=\frac{A-B}{\sqrt A+\sqrt B}$ | $f^g=e^{g\ln f}$; se $L=\lim(g\ln f)$, allora $\lim f^g=e^L$ |
 
 **Promemoria $1^\infty$:** scrivi la base come $1+u$ ($u\to0$); poi $\ln(1+u)\sim u$. **Quozienti per $x\to\pm\infty$:** conviene dividere sopra e sotto per il termine dominante del denominatore; verifica prima le cancellazioni.
-## 5B · Sviluppi notevoli — u → 0
+## 5B · Taylor — u → 0
 
 | | | |
 | :--- | :--- | :--- |
@@ -102,16 +102,13 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 | $\cos u=1$ ${}-\frac{u^2}{2!}$ ${}+\frac{u^4}{4!}$ ${}-\frac{u^6}{6!}$ ${}+o(u^6)$ | $\tan u=\frac{u}{1!}$ ${}+\frac{2u^3}{3!}$ ${}+\frac{16u^5}{5!}$ ${}+o(u^5)$ | $\sqrt{1+u}=1$ ${}+\frac{u}{2^1\cdot 1!}$ ${}-\frac{1\cdot u^2}{2^2\cdot 2!}$ ${}+\frac{1\cdot3\cdot u^3}{2^3\cdot 3!}$ ${}+o(u^3)$, caso $\alpha=\frac12$ |
 | $\arccos u=\frac{\pi}{2}$ ${}-u$ ${}-\frac{u^3}{2\cdot3}$ ${}-\frac{1\cdot3\,u^5}{(2\cdot4)\cdot5}$ ${}+o(u^5)$ | $(1+u)^\alpha=1$ ${}+\alpha u$ ${}+\frac{\alpha(\alpha-1)}{2!}u^2$ ${}+\frac{\alpha(\alpha-1)(\alpha-2)}{3!}u^3$ ${}+o(u^3)$ |  |
 
-**Conta che l'argomento $u$ tenda a $0$.** Esempi: per $x\to a$ usa $u=x-a\to0$; per $x\to\infty$ usa $u=1/x\to0$.
+**Schema da ricordare** · davanti a $f(x)=a+b(x-x_0)+\dots+o\big((x-x_0)^n\big)$ per $x\to x_0$, chiediti sempre:
 
-**Resto di Taylor nei limiti** · $u\to0$, $m,n\in\mathbb{N}_0$, $R_n(u)=f(u)-P_n(u)$.
-
-| Formula | Esempio | Formula | Esempio |
-| :--- | :--- | :--- | :--- |
-| $o(u^m)+o(u^n)=o(u^{\min(m,n)})$ | $o(u^2)+o(u^3)=o(u^2)$ | $o(u^m)-o(u^n)=o(u^{\min(m,n)})$ | $o(u^2)-o(u^3)=o(u^2)$ |
-| $u^m\,o(u^n)=o(u^{m+n})$ | $u\,o(u^2)=o(u^3)$ | $o(u^m)\,o(u^n)=o(u^{m+n})$ | $o(u^2)\,o(u^3)=o(u^5)$ |
-| $\frac{o(u^n)}{u^m}=o(u^{n-m})$ | $\frac{o(u^5)}{u^2}=o(u^3)$ | $r,s=o(u^n)\;\nRightarrow\;\frac{r}{s}\to0$ | $u^3,\,2u^3=o(u^2)$ <br> $\frac{u^3}{2u^3}=\frac12$ |
-| $R_n=o(u^n)\iff\frac{R_n}{u^n}\to0$ | $u^4=o(u^3)\iff\frac{u^4}{u^3}\to0$ | $\frac{Au^m+o(u^m)}{u^m}\to A$ | $\frac{2u^3+o(u^3)}{u^3}\to2$ |
+1. **Quanto vale $f$ nel punto?** È il termine costante: $f(x_0)=a$.
+2. **Quanto vale la derivata prima?** È il coefficiente del termine lineare: $f'(x_0)=b$.
+3. **Che segno ha $f$, o $f$ meno qualcosa, vicino al punto?** Lo decide il primo termine non nullo.
+4. **Se c'è un limite**, sostituisci lo sviluppo.
+5. **Sulle derivate successive non puoi dire niente**, a meno che il testo non ti garantisca che esistono.
 
 ## 5C · Equivalenze asintotiche
 
