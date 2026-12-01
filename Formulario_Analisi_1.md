@@ -110,6 +110,22 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 4. **Se c'è un limite**, sostituisci lo sviluppo.
 5. **Sulle derivate successive non puoi dire niente**, a meno che il testo non ti garantisca che esistono.
 
+**Taylor o de l'Hôpital?** · tre domande, in ordine:
+
+1. **Solo prodotti e quozienti, senza cancellazioni?** → equivalenze asintotiche ($\sin u\sim u$, …), nessuno dei due.
+2. **Somme o differenze che si cancellano** ($\sin x-x$, $e^x-1-x$, …)? → **Taylor**.
+3. **Dove va $x$?**
+
+| Situazione | Metodo |
+| :--- | :--- |
+| $x\to0$ con sviluppi noti, anche composti ($\log(1+\sin x)$, $\arctan 2x$, …) | **Taylor** |
+| Denominatore $x^n$ con $n$ alto: sviluppo il numeratore fino all'ordine $n$ | **Taylor** |
+| $x\to\pm\infty$ con $\log$, esponenziali, potenze ($\frac{\log x}{x}$, $x^2e^{-x}$) | **de l'Hôpital** o gerarchia |
+| Funzioni senza sviluppo nel punto ($\log x$ per $x\to0^+$) | **de l'Hôpital** |
+| Quoziente semplice, basta una derivazione | **de l'Hôpital** |
+
+**Allarme:** se dopo una derivazione la frazione peggiora o resta $0/0$ con altre derivazioni in vista → passa a Taylor.
+
 ## 5C · Equivalenze asintotiche
 
 |u → 0| | | |
