@@ -39,8 +39,9 @@ Appunti di **Analisi Matematica 1** — definizioni, proprietà, dimostrazioni e
 31. [Convessità e concavità](#31-convessità-e-concavità)
 32. [Punti di flesso](#32-punti-di-flesso)
 33. [Prima derivata non nulla](#33-prima-derivata-non-nulla)
-34. [Il lancio verticale e i teoremi](#34-il-lancio-verticale-e-i-teoremi)
-35. [Riepilogo finale](#35-riepilogo-finale)
+34. [Derivate e formula di Taylor](#34-derivate-e-formula-di-taylor)
+35. [Il lancio verticale e i teoremi](#35-il-lancio-verticale-e-i-teoremi)
+36. [Riepilogo finale](#36-riepilogo-finale)
 
 ## 1. Perché nasce la derivata — la retta tangente
 
@@ -1371,7 +1372,32 @@ Per $f(x)=x^4$ le derivate in $0$ fino alla terza sono nulle e $f^{(4)}(0)=24>0$
 
 Per $f(x)=x^5$ la prima derivata non nulla in $0$ è $f^{(5)}(0)=120$. L'ordine è dispari, quindi $(0,0)$ è un flesso a tangente orizzontale.
 
-## 34. Il lancio verticale e i teoremi
+## 34. Derivate e formula di Taylor
+
+Il polinomio di Taylor è costruito con le derivate nel centro $a$. Il coefficiente di $(x-a)^k$ è la derivata $k$-esima divisa per $k!$:
+
+```math
+f(x)=\sum_{k=0}^{n}\frac{f^{(k)}(a)}{k!}\,(x-a)^k+o\big((x-a)^n\big).
+```
+
+La relazione si legge anche al contrario. Se conosco lo sviluppo e il coefficiente di $(x-a)^k$ è $c_k$, allora
+
+```math
+f^{(k)}(a)=k!\,c_k.
+```
+
+Questo serve in due casi:
+
+- **Derivate di ordine alto in un punto.** Invece di derivare molte volte, sviluppo $f$ con gli sviluppi notevoli e leggo il coefficiente.
+- **Classificare un punto stazionario.** La prima derivata non nulla in $a$ corrisponde al primo termine non nullo dello sviluppo dopo la costante, e si applica la [regola della sezione 33](#33-prima-derivata-non-nulla).
+
+### Esempio
+
+Per $f(x)=\sin^3x-\sin x^3$ lo sviluppo in $0$ è $f(x)=-\frac12x^5+o(x^5)$. Quindi $f^{(5)}(0)=5!\cdot\left(-\frac12\right)=-60$. L'ordine $5$ è dispari, quindi $(0,0)$ è un flesso a tangente orizzontale.
+
+Il calcolo completo e il legame visto dalla parte di Taylor sono in [Taylor e le derivate](../Polinomi-di-Taylor/README.md#taylor-e-le-derivate).
+
+## 35. Il lancio verticale e i teoremi
 
 Una pallina viene lanciata verso l'alto a $20\,\mathrm{m/s}$. Trascuriamo la resistenza dell'aria e arrotondiamo l'accelerazione di gravità a $10\,\mathrm{m/s^2}$. Se $t$ è il tempo in secondi, l'altezza in metri rispetto al punto di lancio è
 
@@ -1433,7 +1459,7 @@ La retta grigia rappresenta la quota di $15$ metri. Ponendo $u(t)=h(t)-15$, otte
 
 In ciascuno dei due tratti lo zero è unico. Due zeri nello stesso tratto darebbero, per Rolle, un punto intermedio con $u'(t)=h'(t)=0$. Invece $h'>0$ in $(0,2)$ e $h'<0$ in $(2,4)$. Calcolando $u(1)=u(3)=0$ si individuano i passaggi a $1$ e $3$ secondi.
 
-## 35. Riepilogo finale
+## 36. Riepilogo finale
 
 ### Derivata e retta tangente
 

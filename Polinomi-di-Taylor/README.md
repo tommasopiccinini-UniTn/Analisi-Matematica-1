@@ -175,3 +175,45 @@ Se sviluppando fino all’ordine del denominatore si cancellasse tutto, dovrei s
 Su $[0,x_1]$ la funzione $g$ passa da positiva a negativa, quindi esiste $x_0\in(0,x_1)\subset(0,1)$ con $g(x_0)=0$, cioè $f(x_0)=2$.
 
 Vicino a $1$ il valore $g(x)$ è piccolissimo, ma conta il **segno**, non la grandezza: per esempio $g(0{,}99)\approx-0{,}03$ e $g(1{,}01)\approx0{,}03$.
+
+## Taylor e le derivate
+
+I coefficienti dello sviluppo sono le derivate nel centro divise per il fattoriale:
+
+```math
+f(x)=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\dots+\frac{f^{(n)}(a)}{n!}(x-a)^n+o\big((x-a)^n\big).
+```
+
+Se dallo sviluppo leggo che il coefficiente di $(x-a)^k$ è $c_k$, allora $f^{(k)}(a)=k!\,c_k$. Vale per ogni funzione e per ogni ordine: con la derivata quinta moltiplico per $5!$, con la terza per $3!$.
+
+Lo sviluppo mi dice anche che tipo di punto è $a$ quando $f'(a)=0$: conta il primo termine non nullo dopo la costante. Con ordine pari ho un massimo o un minimo, con ordine dispari un flesso a tangente orizzontale. È la [regola della prima derivata non nulla](../Derivate/Derivate.md#33-prima-derivata-non-nulla), e il legame visto dalla parte delle derivate è in [Derivate e formula di Taylor](../Derivate/Derivate.md#34-derivate-e-formula-di-taylor).
+
+## VII tutoraggio · Esercizio 7 · Derivata quinta in $0$
+
+Calcolare la derivata quinta delle seguenti funzioni in $x_0=0$ e stabilire se tale punto è un loro punto di massimo o di minimo relativo o un punto di flesso.
+
+```math
+(1)\qquad \sin^3x-\sin x^3
+```
+
+**Soluzione.** Invece di derivare cinque volte, sviluppo $f$ fino all'ordine $5$ e leggo il coefficiente di $x^5$.
+
+**Sviluppo di $\sin^3x$.** Parto da $\sin x=x-\frac{x^3}{6}+o(x^4)$ e uso il cubo di un binomio, $(a-b)^3=a^3-3a^2b+3ab^2-b^3$:
+
+```math
+\sin^3x=x^3-3x^2\cdot\frac{x^3}{6}+o(x^5)=x^3-\frac{x^5}{2}+o(x^5).
+```
+
+Non posso elevare al cubo ogni termine separatamente: $(x-\frac{x^3}{6})^3\ne x^3-\frac{x^9}{216}$. I termini $3ab^2$ e $b^3$ danno $x^7$ e $x^9$, che vanno oltre l'ordine $5$ e finiscono nell'$o(x^5)$.
+
+**Sviluppo di $\sin x^3$.** Con $u=x^3$ ho $\sin u=u-\frac{u^3}{6}+\dots$, cioè $\sin x^3=x^3-\frac{x^9}{6}+\dots=x^3+o(x^5)$.
+
+**Differenza.**
+
+```math
+f(x)=\left(x^3-\frac{x^5}{2}\right)-x^3+o(x^5)=-\frac{x^5}{2}+o(x^5).
+```
+
+**Derivata quinta.** Il coefficiente di $x^5$ è $-\frac12$, quindi $f^{(5)}(0)=5!\cdot\left(-\frac12\right)=-60$. Le derivate dalla prima alla quarta in $0$ sono nulle, perché i termini fino a $x^4$ mancano.
+
+**Tipo di punto.** Il primo termine non nullo ha ordine $5$, dispari, quindi $x=0$ è un **flesso a tangente orizzontale**.
