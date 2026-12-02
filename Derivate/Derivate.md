@@ -1380,7 +1380,7 @@ Il polinomio di Taylor è costruito con le derivate nel centro $a$. Il coefficie
 f(x)=\sum_{k=0}^{n}\frac{f^{(k)}(a)}{k!}\,(x-a)^k+o\big((x-a)^n\big).
 ```
 
-La relazione si legge anche al contrario. Se conosco lo sviluppo e il coefficiente di $(x-a)^k$ è $c_k$, allora
+La relazione si legge anche al contrario. Chiamo $c_k$ il numero che moltiplica $(x-a)^k$ nello sviluppo: $c$ sta per coefficiente e $k$ per il grado del termine. Per esempio in $3-x^2+5x^4$ si ha $c_0=3$, $c_2=-1$, $c_4=5$. Se conosco lo sviluppo, allora
 
 ```math
 f^{(k)}(a)=k!\,c_k.
@@ -1390,6 +1390,8 @@ Questo serve in due casi:
 
 - **Derivate di ordine alto in un punto.** Invece di derivare molte volte, sviluppo $f$ con gli sviluppi notevoli e leggo il coefficiente.
 - **Classificare un punto stazionario.** La prima derivata non nulla in $a$ corrisponde al primo termine non nullo dello sviluppo dopo la costante, e si applica la [regola della sezione 33](#33-prima-derivata-non-nulla).
+
+**La costante** è il primo termine dello sviluppo, $f(a)$: non contiene $x$. Per classificare $a$ confronto $f(x)$ con $f(a)$, cioè guardo il segno di $f(x)-f(a)$. La costante sparisce e decide il primo termine che resta.
 
 ### Esempio
 
