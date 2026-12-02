@@ -38,8 +38,9 @@ Appunti di **Analisi Matematica 1** — definizioni, proprietà, dimostrazioni e
 30. [Derivate successive](#30-derivate-successive)
 31. [Convessità e concavità](#31-convessità-e-concavità)
 32. [Punti di flesso](#32-punti-di-flesso)
-33. [Il lancio verticale e i teoremi](#33-il-lancio-verticale-e-i-teoremi)
-34. [Riepilogo finale](#34-riepilogo-finale)
+33. [Prima derivata non nulla](#33-prima-derivata-non-nulla)
+34. [Il lancio verticale e i teoremi](#34-il-lancio-verticale-e-i-teoremi)
+35. [Riepilogo finale](#35-riepilogo-finale)
 
 ## 1. Perché nasce la derivata — la retta tangente
 
@@ -1338,7 +1339,39 @@ Per $f(x)=x^4$, la derivata $f''(x)=12x^2$ si annulla in $0$ ed è positiva su e
 
 [Appunti di Analisi Matematica, § 8.1](https://poisson.phc.dm.unipi.it/~dserra/teaching/amB1516/altro/esercitazioni.pdf)
 
-## 33. Il lancio verticale e i teoremi
+## 33. Prima derivata non nulla
+
+Quando $f'(a)=0$ e anche $f''(a)=0$, il segno di $f''$ non basta a classificare il punto. Si guarda allora la **prima derivata non nulla** in $a$.
+
+Sia $f$ derivabile $n$ volte in $a$, con $n\ge2$, e
+
+```math
+f'(a)=f''(a)=\dots=f^{(n-1)}(a)=0,\qquad f^{(n)}(a)\ne0.
+```
+
+Allora:
+
+| $n$ | $f^{(n)}(a)$ | Il punto $a$ è |
+| :--- | :--- | :--- |
+| pari | $>0$ | minimo relativo |
+| pari | $<0$ | massimo relativo |
+| dispari | $\ne0$ | flesso a tangente orizzontale |
+
+Il motivo è la formula di Taylor. Vicino ad $a$ tutti i termini fino all'ordine $n-1$ si annullano, quindi
+
+```math
+f(x)-f(a)=\frac{f^{(n)}(a)}{n!}\,(x-a)^n+o\big((x-a)^n\big).
+```
+
+Il segno di $f(x)-f(a)$ è quello del primo termine. Con $n$ pari, $(x-a)^n>0$ su entrambi i lati e $f(x)-f(a)$ ha sempre il segno di $f^{(n)}(a)$. Con $n$ dispari, $(x-a)^n$ cambia segno passando per $a$ e $f$ attraversa la tangente orizzontale.
+
+### Esempi
+
+Per $f(x)=x^4$ le derivate in $0$ fino alla terza sono nulle e $f^{(4)}(0)=24>0$. L'ordine è pari e la derivata è positiva, quindi $0$ è un minimo relativo. Per $f(x)=-x^4$ si ha $f^{(4)}(0)=-24<0$ e $0$ è un massimo relativo.
+
+Per $f(x)=x^5$ la prima derivata non nulla in $0$ è $f^{(5)}(0)=120$. L'ordine è dispari, quindi $(0,0)$ è un flesso a tangente orizzontale.
+
+## 34. Il lancio verticale e i teoremi
 
 Una pallina viene lanciata verso l'alto a $20\,\mathrm{m/s}$. Trascuriamo la resistenza dell'aria e arrotondiamo l'accelerazione di gravità a $10\,\mathrm{m/s^2}$. Se $t$ è il tempo in secondi, l'altezza in metri rispetto al punto di lancio è
 
@@ -1400,7 +1433,7 @@ La retta grigia rappresenta la quota di $15$ metri. Ponendo $u(t)=h(t)-15$, otte
 
 In ciascuno dei due tratti lo zero è unico. Due zeri nello stesso tratto darebbero, per Rolle, un punto intermedio con $u'(t)=h'(t)=0$. Invece $h'>0$ in $(0,2)$ e $h'<0$ in $(2,4)$. Calcolando $u(1)=u(3)=0$ si individuano i passaggi a $1$ e $3$ secondi.
 
-## 34. Riepilogo finale
+## 35. Riepilogo finale
 
 ### Derivata e retta tangente
 
