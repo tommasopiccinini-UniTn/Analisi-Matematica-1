@@ -95,26 +95,40 @@ Verifica derivando: $\big(\tfrac12\sin(x^2)\big)'=\tfrac12\cos(x^2)\cdot2x=x\cos
 
 È il **cambio di variabile**: dai un nome nuovo, $t$, a un pezzo dell'integrale per ricondurlo alla tabella.
 
-1. Poni $t=\varphi(x)$.
-2. Calcola $dt=\varphi'(x)\thinspace dx$.
-3. Riscrivi tutto in funzione di $t$ e integri.
-4. Rimetti $x$ al posto di $t$.
+**Cosa sono $dx$ e $dt$.** $dx$ è un "pezzettino" di $x$: l'integrale somma rettangoli sottilissimi di altezza $f(x)$ e base $dx$. Quando sostituisci, **non basta cambiare il pezzo con $t$**: va trasformato anche $dx$, altrimenti resti con un integrale misto, metà in $t$ e metà in $x$, che non si può integrare.
+
+**Come si trasforma $dx$.** La derivata dice quanto cambia $t$ quando $x$ cambia di poco: $\dfrac{dt}{dx}=t'(x)$. Girando:
 
 ```math
-\int f(\varphi(x))\,\varphi'(x)\,dx=\int f(t)\,dt,\qquad t=\varphi(x).
+dx=\frac{dt}{t'(x)}.
 ```
 
-**Esempio passo per passo:** $\displaystyle\int 2x\thinspace e^{x^2}dx$.
+Con $t=x^2$ si ha $t'(x)=2x$, quindi $dx=\dfrac{dt}{2x}$. Controllo con i numeri: a $x=3$ si ha $t=9$; spostando $x$ di $0{,}01$, $t=3{,}01^2=9{,}0601$ cambia di circa $0{,}06=2\cdot3\cdot0{,}01$.
 
-1. Il pezzo "scomodo" è l'esponente $x^2$: lo chiamo $t=x^2$.
-2. Derivo: $\dfrac{dt}{dx}=2x$, cioè $dt=2x\thinspace dx$.
-3. Nell'integrale $e^{x^2}$ diventa $e^t$ e il pezzo $2x\thinspace dx$ diventa $dt$:
+**Procedura.**
+
+1. Scegli il pezzo scomodo e poni $t=\varphi(x)$.
+2. Calcola $t'(x)$ e sostituisci $dx=\dfrac{dt}{t'(x)}$.
+3. Guarda cosa succede alle $x$ rimaste: se **si semplificano** o si **riscrivono in funzione di $t$**, la sostituzione funziona. Se no, prova un'altra sostituzione o un altro metodo.
+4. Integri in $t$ e rimetti $x$.
+
+**Esempio:** $\displaystyle\int 2x\thinspace e^{x^2}dx$ con $t=x^2$ e $dx=\dfrac{dt}{2x}$:
 
 ```math
-\int \underbrace{e^{x^2}}_{e^t}\,\underbrace{2x\,dx}_{dt}=\int e^t\,dt=e^t+c.
+\int e^{t}\cdot 2x\cdot\frac{dt}{2x}=\int e^t\,dt=e^t+c=e^{x^2}+c.
 ```
 
-4. Rimetto $x$: $e^t+c=e^{x^2}+c$.
+Il $2x$ dell'integrale si semplifica con il $2x$ di $dx$: per questo "sparisce" il $2$.
+
+**I tre casi possibili**, sempre con $t=x^2$ e $dx=\dfrac{dt}{2x}$:
+
+| Integrale | Cosa succede | Risultato |
+| :--- | :--- | :--- |
+| $\int x\thinspace e^{x^2}dx$ | $x\cdot\dfrac{dt}{2x}=\dfrac12dt$: la $x$ si semplifica, resta $\frac12$ | $\frac12e^{x^2}+c$ ✓ |
+| $\int x^3e^{x^2}dx$ | $x^3=t\cdot x$, quindi $t\thinspace x\cdot\dfrac{dt}{2x}=\dfrac12t\thinspace dt$ | $\frac12\int t\thinspace e^t\thinspace dt$, poi per parti ✓ |
+| $\int e^{x^2}dx$ | resta $\dfrac{1}{2x}=\dfrac{1}{2\sqrt t}$: non si semplifica | non funziona ✗ |
+
+L'ultimo non ha proprio una primitiva scritta con funzioni elementari: per questo negli esami $e^{-t^2}$ compare solo dentro una **funzione integrale** (sezione 7).
 
 **Integrali definiti.** Puoi cambiare anche gli **estremi**, da $a,b$ a $\varphi(a),\varphi(b)$, e non tornare a $x$:
 
