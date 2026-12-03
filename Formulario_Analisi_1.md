@@ -356,4 +356,26 @@ Se $w=0$, l'unica soluzione è $z=0$.
 
 **Arco tangente:** $\arctan t\in(-\pi/2,\pi/2)$; $\displaystyle\lim_{x\to\pm\infty}\arctan x=\pm\frac\pi2$.
 
+## 8 · Controesempi standard
+
+Servono a scartare le opzioni "è sempre vero che…" nei test: basta un controesempio.
+
+| Esempio | Mostra che |
+| :--- | :--- |
+| $\lvert x\rvert$ | continua **non** implica derivabile (in $0$) |
+| $\arctan x$ | limitata e crescente, ma **senza** massimo né minimo ($\to\pm\frac\pi2$) |
+| $\frac1x$ su $(0,1)$ | continua su un aperto, ma **non** limitata e senza massimo |
+| gradino: $0$ per $x<0$, $1$ per $x\ge0$ | monotona e limitata, ma **non** continua |
+| $(-1)^n$ | limitata **non** implica convergente |
+| $x^2$ | $f'(0)=0$ ed è un **minimo** |
+| $x^3$ | $f'(0)=0$ ma **non** è un estremo: è un flesso |
+| $\sin\frac1x$ | limitata, ma **senza** limite per $x\to0$ |
+| $x\sin\frac1x$, $f(0)=0$ | continua in $0$ ma **non** derivabile |
+| $x^2\sin\frac1x$, $f(0)=0$ | derivabile in $0$, ma $f'$ **non** continua |
+| $\sqrt[3]x$ | tangente **verticale** in $0$: non derivabile |
+| $x$ se $x\in\mathbb Q$, $-x$ altrimenti | continua **solo** in $0$ |
+| $e^x$ | sempre positiva: $\inf=0$ **non** raggiunto |
+| $\sum\frac1n$ | $a_n\to0$ **non** implica serie convergente |
+| $\sum\frac{(-1)^n}{n}$ | converge, ma **non** assolutamente |
+
 ---
