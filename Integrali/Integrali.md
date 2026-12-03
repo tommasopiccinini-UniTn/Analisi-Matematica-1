@@ -19,7 +19,7 @@ Appunti di **Analisi Matematica 1** — taglio pratico: regole, scorciatoie e tr
 
 ## 1. Le due idee base
 
-**Integrale indefinito.** $\int f(x)\,dx$ è una **primitiva** $F$, cioè una funzione con $F'=f$, più una costante:
+**Integrale indefinito.** $\int f(x)\thinspace dx$ è una **primitiva** $F$, cioè una funzione con $F'=f$, più una costante:
 
 ```math
 \int f(x)\,dx=F(x)+c\qquad\text{con }F'(x)=f(x).
@@ -27,7 +27,7 @@ Appunti di **Analisi Matematica 1** — taglio pratico: regole, scorciatoie e tr
 
 La $+c$ va **sempre** scritta: derivando, una costante sparisce, quindi le primitive di $f$ sono infinite e differiscono per una costante.
 
-**Integrale definito.** $\int_a^b f(x)\,dx$ è un **numero**: l'area con segno sotto il grafico di $f$ fra $a$ e $b$. Si calcola con la **formula fondamentale del calcolo integrale**:
+**Integrale definito.** $\int_a^b f(x)\thinspace dx$ è un **numero**: l'area con segno sotto il grafico di $f$ fra $a$ e $b$. Si calcola con la **formula fondamentale del calcolo integrale**:
 
 ```math
 \int_a^b f(x)\,dx=F(b)-F(a).
@@ -35,13 +35,13 @@ La $+c$ va **sempre** scritta: derivando, una costante sparisce, quindi le primi
 
 Qui la costante $c$ non serve: in $F(b)-F(a)$ si cancella.
 
-**$dx$ e $dt$.** Indicano la **variabile rispetto a cui integri**. La lettera non conta: $\int_a^b f(t)\,dt=\int_a^b f(x)\,dx$. Si cambia lettera quando quella solita è già occupata, per esempio nella funzione integrale $\int_a^x f(t)\,dt$.
+**$dx$ e $dt$.** Indicano la **variabile rispetto a cui integri**. La lettera non conta: $\int_a^b f(t)\thinspace dt=\int_a^b f(x)\thinspace dx$. Si cambia lettera quando quella solita è già occupata, per esempio nella funzione integrale $\int_a^x f(t)\thinspace dt$.
 
 ## 2. Tabella delle primitive
 
-È la **tabella delle derivate letta al contrario**. Attenzione a segni e costanti: la derivata di $\cos x$ è $-\sin x$, quindi $\int\sin x\,dx=-\cos x+c$.
+È la **tabella delle derivate letta al contrario**. Attenzione a segni e costanti: la derivata di $\cos x$ è $-\sin x$, quindi $\int\sin x\thinspace dx=-\cos x+c$.
 
-| $f(x)$ | $\int f(x)\,dx$ |
+| $f(x)$ | $\int f(x)\thinspace dx$ |
 | :--- | :--- |
 | $x^\alpha$, $\alpha\ne-1$ | $\dfrac{x^{\alpha+1}}{\alpha+1}+c$ |
 | $\dfrac1x$ | $\log\lvert x\rvert+c$ |
@@ -58,7 +58,7 @@ Qui la costante $c$ non serve: in $F(b)-F(a)$ si cancella.
 \int\big(\alpha f+\beta g\big)\,dx=\alpha\int f\,dx+\beta\int g\,dx.
 ```
 
-Esempio: $\int(3x^2+\cos x)\,dx=x^3+\sin x+c$.
+Esempio: $\int(3x^2+\cos x)\thinspace dx=x^3+\sin x+c$.
 
 Le **regole** di derivazione (prodotto, funzione composta) non si invertono leggendo una tabella: per questo servono la derivata nascosta, la sostituzione e l'integrazione per parti.
 
@@ -74,14 +74,14 @@ Le **regole** di derivazione (prodotto, funzione composta) non si invertono legg
 
 | Forma | Risultato | Esempio |
 | :--- | :--- | :--- |
-| $\dfrac{\varphi'}{\varphi}$ | $\log\lvert\varphi\rvert+c$ | $\int\tan x\,dx=\int\dfrac{\sin x}{\cos x}\,dx=-\log\lvert\cos x\rvert+c$ |
-| $\varphi^\alpha\,\varphi'$ | $\dfrac{\varphi^{\alpha+1}}{\alpha+1}+c$ | $\int\sin^2x\cos x\,dx=\dfrac{\sin^3x}{3}+c$ |
-| $e^{\varphi}\,\varphi'$ | $e^{\varphi}+c$ | $\int2x\,e^{x^2}dx=e^{x^2}+c$ |
-| $\cos(\varphi)\,\varphi'$ | $\sin(\varphi)+c$ | $\int2x\cos(x^2)\,dx=\sin(x^2)+c$ |
-| $\dfrac{\varphi'}{1+\varphi^2}$ | $\arctan\varphi+c$ | $\int\dfrac{e^x}{1+e^{2x}}\,dx=\arctan(e^x)+c$ |
+| $\dfrac{\varphi'}{\varphi}$ | $\log\lvert\varphi\rvert+c$ | $\int\tan x\thinspace dx=\int\dfrac{\sin x}{\cos x}\thinspace dx=-\log\lvert\cos x\rvert+c$ |
+| $\varphi^\alpha\thinspace \varphi'$ | $\dfrac{\varphi^{\alpha+1}}{\alpha+1}+c$ | $\int\sin^2x\cos x\thinspace dx=\dfrac{\sin^3x}{3}+c$ |
+| $e^{\varphi}\thinspace \varphi'$ | $e^{\varphi}+c$ | $\int2x\thinspace e^{x^2}dx=e^{x^2}+c$ |
+| $\cos(\varphi)\thinspace \varphi'$ | $\sin(\varphi)+c$ | $\int2x\cos(x^2)\thinspace dx=\sin(x^2)+c$ |
+| $\dfrac{\varphi'}{1+\varphi^2}$ | $\arctan\varphi+c$ | $\int\dfrac{e^x}{1+e^{2x}}\thinspace dx=\arctan(e^x)+c$ |
 | $f(ax+b)$ | $\dfrac{F(ax+b)}{a}+c$ | $\int e^{3x}dx=\dfrac{e^{3x}}{3}+c$ |
 
-**Cosa cercare.** La derivata della funzione **interna**, non di quella esterna. In $\int x\cos(x^2)\,dx$ la funzione interna è $x^2$ e la sua derivata è $2x$: c'è, a meno del $2$.
+**Cosa cercare.** La derivata della funzione **interna**, non di quella esterna. In $\int x\cos(x^2)\thinspace dx$ la funzione interna è $x^2$ e la sua derivata è $2x$: c'è, a meno del $2$.
 
 **Se manca una costante, si aggiusta:**
 
@@ -96,7 +96,7 @@ Verifica derivando: $\big(\tfrac12\sin(x^2)\big)'=\tfrac12\cos(x^2)\cdot2x=x\cos
 È il **cambio di variabile**: dai un nome nuovo, $t$, a un pezzo dell'integrale per ricondurlo alla tabella.
 
 1. Poni $t=\varphi(x)$.
-2. Calcola $dt=\varphi'(x)\,dx$.
+2. Calcola $dt=\varphi'(x)\thinspace dx$.
 3. Riscrivi tutto in funzione di $t$ e integri.
 4. Rimetti $x$ al posto di $t$.
 
@@ -104,7 +104,7 @@ Verifica derivando: $\big(\tfrac12\sin(x^2)\big)'=\tfrac12\cos(x^2)\cdot2x=x\cos
 \int f(\varphi(x))\,\varphi'(x)\,dx=\int f(t)\,dt,\qquad t=\varphi(x).
 ```
 
-Esempio: in $\int2x\,e^{x^2}dx$ con $t=x^2$ si ha $dt=2x\,dx$, quindi $\int e^t\,dt=e^t+c=e^{x^2}+c$.
+Esempio: in $\int2x\thinspace e^{x^2}dx$ con $t=x^2$ si ha $dt=2x\thinspace dx$, quindi $\int e^t\thinspace dt=e^t+c=e^{x^2}+c$.
 
 **Integrali definiti.** Puoi cambiare anche gli **estremi**, da $a,b$ a $\varphi(a),\varphi(b)$, e non tornare a $x$:
 
@@ -122,8 +122,8 @@ Si usa sui **prodotti di funzioni di tipo diverso**. Regola per scegliere chi de
 
 | Prodotto | Deriva | Esempio |
 | :--- | :--- | :--- |
-| polinomio $\times\ e^x,\sin x,\cos x$ | il polinomio | $\int x\sin x\,dx=-x\cos x+\sin x+c$ |
-| polinomio $\times\ \log x,\arctan x$ | $\log x$ o $\arctan x$ | $\int\log x\,dx=\int1\cdot\log x\,dx=x\log x-x+c$ |
+| polinomio $\times\ e^x,\sin x,\cos x$ | il polinomio | $\int x\sin x\thinspace dx=-x\cos x+\sin x+c$ |
+| polinomio $\times\ \log x,\arctan x$ | $\log x$ o $\arctan x$ | $\int\log x\thinspace dx=\int1\cdot\log x\thinspace dx=x\log x-x+c$ |
 
 Se dopo il passaggio l'integrale è **più complicato** di prima, hai scelto al contrario.
 
@@ -155,7 +155,7 @@ Basta mettere $x$ al posto di $t$, **senza calcolare l'integrale**. Esempio (app
 \frac{d}{dx}\int_a^{g(x)}f(t)\,dt=f(g(x))\cdot g'(x).
 ```
 
-Esempio (test del 22/01/25): $F(s)=\int_0^{s^2}g(t)\,dt$ dà $F'(s)=2s\,g(s^2)$.
+Esempio (test del 22/01/25): $F(s)=\int_0^{s^2}g(t)\thinspace dt$ dà $F'(s)=2s\thinspace g(s^2)$.
 
 ## 8. Trucchi da test
 
@@ -178,16 +178,16 @@ f\ \text{dispari}\ \Rightarrow\ \int_{-a}^{a}f(x)\,dx=0,\qquad
 f\ \text{pari}\ \Rightarrow\ \int_{-a}^{a}f(x)\,dx=2\int_0^{a}f(x)\,dx.
 ```
 
-Esempio (appello 07/02/24): $\int_{-2}^{2}x^{2024}\arctan(\sin x)\,dx=0$, perché $x^{2024}$ è pari, $\arctan(\sin x)$ è dispari e il prodotto è dispari.
+Esempio (appello 07/02/24): $\int_{-2}^{2}x^{2024}\arctan(\sin x)\thinspace dx=0$, perché $x^{2024}$ è pari, $\arctan(\sin x)$ è dispari e il prodotto è dispari.
 
-**Modulo.** Con $\lvert\cdot\rvert$ nell'integranda si divide l'intervallo nei punti in cui l'argomento cambia segno, come nell'esempio delle lezioni $\int\lvert x^2+2x-3\rvert\,dx$.
+**Modulo.** Con $\lvert\cdot\rvert$ nell'integranda si divide l'intervallo nei punti in cui l'argomento cambia segno, come nell'esempio delle lezioni $\int\lvert x^2+2x-3\rvert\thinspace dx$.
 
 ## 9. Proprietà dell'integrale
 
 - **Additività:** $\displaystyle\int_a^b f=\int_a^c f+\int_c^b f$.
 - **Confronto:** se $f\le g$ allora $\displaystyle\int_a^b f\le\int_a^b g$.
 - **Valore assoluto:** $\displaystyle\Big\lvert\int_a^b f\Big\rvert\le\int_a^b\lvert f\rvert$.
-- **Media integrale:** se $f$ è continua, esiste $c\in[a,b]$ con $\displaystyle\int_a^b f(x)\,dx=f(c)\,(b-a)$.
+- **Media integrale:** se $f$ è continua, esiste $c\in[a,b]$ con $\displaystyle\int_a^b f(x)\thinspace dx=f(c)\thinspace (b-a)$.
 
 ## 10. Prossimi argomenti
 

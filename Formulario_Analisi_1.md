@@ -10,7 +10,7 @@ Formulario in Markdown basato su **Formulario_Analisi_1.pdf**, con integrazioni 
 | :--- | :--- |
 | **Contronominale:** $(P\Rightarrow Q)\Leftrightarrow(\neg Q\Rightarrow\neg P)$ | **Negazione implicazione:** $\neg(P\Rightarrow Q)\Leftrightarrow P\land\neg Q$ |
 | **De Morgan:** $\neg(P\land Q)\Leftrightarrow\neg P\lor\neg Q$ | **De Morgan:** $\neg(P\lor Q)\Leftrightarrow\neg P\land\neg Q$ |
-| **Quantificatori:** $\neg(\forall x\,P(x))\Leftrightarrow\exists x\,\neg P(x)$ | $\neg(\exists x\,P(x))\Leftrightarrow\forall x\,\neg P(x)$ |
+| **Quantificatori:** $\neg(\forall x\thinspace P(x))\Leftrightarrow\exists x\thinspace \neg P(x)$ | $\neg(\exists x\thinspace P(x))\Leftrightarrow\forall x\thinspace \neg P(x)$ |
 ## 2 · Estremi e proprietà di R
 
 | | |
@@ -61,9 +61,9 @@ Le caratterizzazioni con $\varepsilon$ valgono per estremi finiti. Se $\sup A\in
 | | |
 | :--- | :--- |
 | **Iniettiva:** $\forall x_1,x_2\in A,\ x_1\neq x_2\Rightarrow f(x_1)\neq f(x_2)$ | **Suriettiva:** $\forall y\in B\ \exists x\in A:f(x)=y$ |
-| **Composizione:** $(g\circ f)(x)=g(f(x))$ | **Dominio:** $\mathrm{Dom}(g\circ f)=\{x\in\mathrm{Dom}\,f:f(x)\in\mathrm{Dom}\,g\}$ |
+| **Composizione:** $(g\circ f)(x)=g(f(x))$ | **Dominio:** $\mathrm{Dom}(g\circ f)=\{x\in\mathrm{Dom}\thinspace f:f(x)\in\mathrm{Dom}\thinspace g\}$ |
 | **Invertibile:** $f$ invertibile $\Leftrightarrow f$ biiettiva | **Inversa:** $f^{-1}(f(x))=x;\ f(f^{-1}(y))=y$ |
-| **Grafico dell'inversa:** riflesso rispetto a $y=x$ | **Limitata:** $\exists M>0:\lvert f(x)\rvert\le M$ per ogni $x\in\mathrm{Dom}\,f$ |
+| **Grafico dell'inversa:** riflesso rispetto a $y=x$ | **Limitata:** $\exists M>0:\lvert f(x)\rvert\le M$ per ogni $x\in\mathrm{Dom}\thinspace f$ |
 | **Pari / dispari:** $f(-x)=f(x)$ / $f(-x)=-f(x)$ · simmetrica rispetto all'asse $y$ / all'origine | **Crescente / decrescente:** $x_1<x_2\Rightarrow f(x_1)\le f(x_2)$ / $f(x_1)\ge f(x_2)$ |
 | **Stretta monotonia:** disuguaglianze strette $\Rightarrow$ iniettività | **Continuità a tratti:** $\lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=f(a)$ |
 | **Teorema degli zeri:** $f\in C([a,b]),\ f(a)f(b)<0\Rightarrow\exists c\in(a,b):f(c)=0$ | |
@@ -100,7 +100,7 @@ $\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x
 | $e^u=1$ ${}+u$ ${}+\frac{u^2}{2!}$ ${}+\frac{u^3}{3!}$ ${}+\frac{u^4}{4!}$ ${}+o(u^4)$ | $a^u=1$ ${}+u\ln a$ ${}+\frac{(u\ln a)^2}{2!}$ ${}+\frac{(u\ln a)^3}{3!}$ ${}+o(u^3)$, con $a>0$ | $2^u=1$ ${}+u\ln 2$ ${}+\frac{(u\ln 2)^2}{2!}$ ${}+\frac{(u\ln 2)^3}{3!}$ ${}+o(u^3)$ |
 | $\ln(1+u)=u$ ${}-\frac{u^2}{2}$ ${}+\frac{u^3}{3}$ ${}-\frac{u^4}{4}$ ${}+o(u^4)$ | $\sin u=u$ ${}-\frac{u^3}{3!}$ ${}+\frac{u^5}{5!}$ ${}+o(u^5)$ | $\sinh u=u$ ${}+\frac{u^3}{3!}$ ${}+\frac{u^5}{5!}$ ${}+o(u^5)$ |
 | $\cos u=1$ ${}-\frac{u^2}{2!}$ ${}+\frac{u^4}{4!}$ ${}-\frac{u^6}{6!}$ ${}+o(u^6)$ | $\tan u=\frac{u}{1!}$ ${}+\frac{2u^3}{3!}$ ${}+\frac{16u^5}{5!}$ ${}+o(u^5)$ | $\sqrt{1+u}=1$ ${}+\frac{u}{2^1\cdot 1!}$ ${}-\frac{1\cdot u^2}{2^2\cdot 2!}$ ${}+\frac{1\cdot3\cdot u^3}{2^3\cdot 3!}$ ${}+o(u^3)$, caso $\alpha=\frac12$ |
-| $\arccos u=\frac{\pi}{2}$ ${}-u$ ${}-\frac{u^3}{2\cdot3}$ ${}-\frac{1\cdot3\,u^5}{(2\cdot4)\cdot5}$ ${}+o(u^5)$ | $(1+u)^\alpha=1$ ${}+\alpha u$ ${}+\frac{\alpha(\alpha-1)}{2!}u^2$ ${}+\frac{\alpha(\alpha-1)(\alpha-2)}{3!}u^3$ ${}+o(u^3)$ | $\arctan u=u$ ${}-\frac{u^3}{3}$ ${}+\frac{u^5}{5}$ ${}-\frac{u^7}{7}$ ${}+o(u^7)$ |
+| $\arccos u=\frac{\pi}{2}$ ${}-u$ ${}-\frac{u^3}{2\cdot3}$ ${}-\frac{1\cdot3\thinspace u^5}{(2\cdot4)\cdot5}$ ${}+o(u^5)$ | $(1+u)^\alpha=1$ ${}+\alpha u$ ${}+\frac{\alpha(\alpha-1)}{2!}u^2$ ${}+\frac{\alpha(\alpha-1)(\alpha-2)}{3!}u^3$ ${}+o(u^3)$ | $\arctan u=u$ ${}-\frac{u^3}{3}$ ${}+\frac{u^5}{5}$ ${}-\frac{u^7}{7}$ ${}+o(u^7)$ |
 
 **Schema da ricordare** · davanti a $f(x)=a+b(x-x_0)+\dots+o\big((x-x_0)^n\big)$ per $x\to x_0$, chiediti sempre:
 
@@ -319,7 +319,7 @@ La forma $\frac{\sin^2x}{1+\cos x}$ richiede $\cos x\neq-1$. Le formule con la t
 
 | | | | |
 | :--- | :--- | :--- | :--- |
-| **Forma algebrica** | $z=x+iy,\ i^2=-1$ | $\mathrm{Re}\,z=x$ | $\mathrm{Im}\,z=y$ |
+| **Forma algebrica** | $z=x+iy,\ i^2=-1$ | $\mathrm{Re}\thinspace z=x$ | $\mathrm{Im}\thinspace z=y$ |
 | **Coniugato e modulo** | $\bar z=x-iy,\ \lvert z\rvert=\sqrt{x^2+y^2}$ | $z\bar z=\lvert z\rvert^2$ | $\frac1z=\frac{\bar z}{\lvert z\rvert^2}$, $z\neq0$ |
 | **Eulero** | $e^{i\theta}=\cos\theta+i\sin\theta$ | $z=re^{i\theta}=r(\cos\theta+i\sin\theta)$ | $r=\lvert z\rvert,\ x=r\cos\theta,\ y=r\sin\theta$ |
 | **Operazioni** | $z_1\pm z_2=(x_1\pm x_2)+i(y_1\pm y_2)$ | $z_1z_2=r_1r_2e^{i(\theta_1+\theta_2)}$ | $\frac{z_1}{z_2}=\frac{r_1}{r_2}e^{i(\theta_1-\theta_2)}$, $z_2\neq0$ |
@@ -330,7 +330,7 @@ La forma $\frac{\sin^2x}{1+\cos x}$ richiede $\cos x\neq-1$. Le formule con la t
 
 | | |
 | :--- | :--- |
-| $\overline{z\pm w}=\bar z\pm\bar w$; $\overline{zw}=\bar z\,\bar w$ | $\overline{z/w}=\bar z/\bar w$ se $w\ne0$ |
+| $\overline{z\pm w}=\bar z\pm\bar w$; $\overline{zw}=\bar z\thinspace \bar w$ | $\overline{z/w}=\bar z/\bar w$ se $w\ne0$ |
 | $\lvert\bar z\rvert=\lvert z\rvert$; $\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$ | $\lvert z/w\rvert=\lvert z\rvert/\lvert w\rvert$ se $w\ne0$ |
 | $\lvert z+w\rvert\le\lvert z\rvert+\lvert w\rvert$ | $\bigl\lvert\lvert z\rvert-\lvert w\rvert\bigr\rvert\le\lvert z-w\rvert$ |
 | $\arg(zw)\equiv\arg z+\arg w\pmod{2\pi}$ | $\arg(z/w)\equiv\arg z-\arg w\pmod{2\pi}$ (in entrambe: $z,w\ne0$) |
