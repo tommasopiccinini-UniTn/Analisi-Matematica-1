@@ -152,18 +152,53 @@ Controllo con l'altra strada: la primitiva è $e^{x^2}$, quindi $e^{2^2}-e^{0^2}
 
 ## 5. Integrazione per parti
 
+Serve per integrare un **prodotto di due funzioni** quando non c'è una derivata nascosta, per esempio $x\sin x$.
+
+**La ricetta.** Dei due fattori:
+
+- uno lo **derivi**: si chiama $f$;
+- l'altro lo **integri**: si chiama $g'$, e la sua primitiva è $g$.
+
 ```math
-\int f\,g'\,dx=f\,g-\int g\,f'\,dx.
+\int f\cdot g'\,dx=\underbrace{f\cdot g}_{f\ \text{originale}}-\int g\cdot\underbrace{f'}_{f\ \text{derivata}}\,dx.
 ```
 
-Si usa sui **prodotti di funzioni di tipo diverso**. Regola per scegliere chi derivare ($f$) e chi integrare ($g'$):
+**Attenzione:** $f$ compare **due volte**. Nel primo pezzo, $f\cdot g$, resta **così com'è**; la sua derivata $f'$ compare **solo dentro il nuovo integrale**. "Scelgo $f$ per derivarla" vuol dire che sarà $f'$ a finire nell'integrale che resta, e lì deve semplificarsi.
 
-| Prodotto | Deriva | Esempio |
+**Come scegliere.** Derivi il fattore che **si semplifica** derivando ($x\to1$, $\log x\to\frac1x$, $\arctan x\to\frac{1}{1+x^2}$) e integri quello che **sai integrare** ($\sin x$, $\cos x$, $e^x$, $1$). Se il nuovo integrale è più complicato di prima, hai scelto al contrario.
+
+| Prodotto | Deriva ($f$) | Integra ($g'$) |
 | :--- | :--- | :--- |
-| polinomio $\times\ e^x,\sin x,\cos x$ | il polinomio | $\int x\sin x\thinspace dx=-x\cos x+\sin x+c$ |
-| polinomio $\times\ \log x,\arctan x$ | $\log x$ o $\arctan x$ | $\int\log x\thinspace dx=\int1\cdot\log x\thinspace dx=x\log x-x+c$ |
+| polinomio $\times\ e^x,\sin x,\cos x$ | il polinomio | $e^x,\sin x,\cos x$ |
+| polinomio $\times\ \log x,\arctan x$ | $\log x$ o $\arctan x$ | il polinomio |
 
-Se dopo il passaggio l'integrale è **più complicato** di prima, hai scelto al contrario.
+**Esempio 1:** $\displaystyle\int x\sin x\thinspace dx$.
+
+1. Scelgo $f=x$ (da derivare) e $g'=\sin x$ (da integrare).
+2. Calcolo $f'=1$ e $g=-\cos x$.
+3. Formula: nel primo pezzo $f$ originale, nell'integrale $f'$:
+
+```math
+\int x\sin x\,dx=\underbrace{x\cdot(-\cos x)}_{f\cdot g}-\int\underbrace{(-\cos x)\cdot1}_{g\cdot f'}\,dx=-x\cos x+\int\cos x\,dx.
+```
+
+4. L'ultimo integrale è in tabella: $-x\cos x+\sin x+c$.
+
+Con la scelta opposta ($f=\sin x$, $g'=x$) avrei dovuto integrare $x$ in $\frac{x^2}{2}$ e il nuovo integrale sarebbe peggiorato.
+
+**Esempio 2:** $\displaystyle\int\log x\thinspace dx$. Non sembra un prodotto, ma si scrive $1\cdot\log x$.
+
+1. Scelgo $f=\log x$ (non so integrarlo, ma so derivarlo) e $g'=1$.
+2. Calcolo $f'=\frac1x$ e $g=x$.
+3. Formula:
+
+```math
+\int\log x\,dx=\underbrace{x\log x}_{f\cdot g}-\int\underbrace{x\cdot\frac1x}_{g\cdot f'}\,dx=x\log x-\int1\,dx.
+```
+
+4. Risultato: $x\log x-x+c$.
+
+**Verifica.** Derivando il risultato devi ritrovare la funzione di partenza: $\big(-x\cos x+\sin x\big)'=-\cos x+x\sin x+\cos x=x\sin x$. ✓
 
 ## 6. Quale metodo usare
 
