@@ -70,10 +70,21 @@ Le **regole** di derivazione (prodotto, funzione composta) non si invertono legg
 \big(f(\varphi(x))\big)'=f'(\varphi(x))\cdot\varphi'(x).
 ```
 
+**La regola generale.** Prendi una qualsiasi primitiva $F$ della tabella (sezione 2) e metti dentro $\varphi$ al posto di $x$:
+
+```math
+\int f(\varphi(x))\cdot\varphi'(x)\,dx=F(\varphi(x))+c.
+```
+
+Vale per **ogni** riga della tabella: tutte le forme qui sotto sono casi particolari di questa regola.
+
 **La scorciatoia** è la stessa regola letta al contrario. $\varphi$ è una funzione qualsiasi, quella **interna**. Se nell'integrale c'è anche la sua derivata $\varphi'$ come fattore, si integra subito la funzione **esterna**:
 
 | Forma | Risultato | Esempio |
 | :--- | :--- | :--- |
+| $\sin(\varphi)\thinspace\varphi'$ | $-\cos\varphi+c$ | $\int3x^2\sin(x^3)\thinspace dx=-\cos(x^3)+c$ |
+| $\dfrac{\varphi'}{\cos^2\varphi}$ | $\tan\varphi+c$ | $\int\dfrac{2x}{\cos^2(x^2)}\thinspace dx=\tan(x^2)+c$ |
+| $\dfrac{\varphi'}{\sqrt{1-\varphi^2}}$ | $\arcsin\varphi+c$ | $\int\dfrac{e^x}{\sqrt{1-e^{2x}}}\thinspace dx=\arcsin(e^x)+c$ |
 | $\dfrac{\varphi'}{\varphi}$ | $\log\lvert\varphi\rvert+c$ | $\int\tan x\thinspace dx=\int\dfrac{\sin x}{\cos x}\thinspace dx=-\log\lvert\cos x\rvert+c$ |
 | $\varphi^\alpha\thinspace \varphi'$ | $\dfrac{\varphi^{\alpha+1}}{\alpha+1}+c$ | $\int\sin^2x\cos x\thinspace dx=\dfrac{\sin^3x}{3}+c$ |
 | $e^{\varphi}\thinspace \varphi'$ | $e^{\varphi}+c$ | $\int2x\thinspace e^{x^2}dx=e^{x^2}+c$ |
