@@ -253,7 +253,27 @@ f\ \text{pari}\ \Rightarrow\ \int_{-a}^{a}f(x)\,dx=2\int_0^{a}f(x)\,dx.
 
 Esempio (appello 07/02/24): $\int_{-2}^{2}x^{2024}\arctan(\sin x)\thinspace dx=0$, perché $x^{2024}$ è pari, $\arctan(\sin x)$ è dispari e il prodotto è dispari.
 
-**Modulo.** Con $\lvert\cdot\rvert$ nell'integranda si divide l'intervallo nei punti in cui l'argomento cambia segno, come nell'esempio delle lezioni $\int\lvert x^2+2x-3\rvert\thinspace dx$.
+**Modulo.** Con $\lvert\cdot\rvert$ nell'integranda si divide l'intervallo nei punti in cui l'argomento **cambia segno**, e in ogni pezzo si toglie il modulo: con il segno $+$ dove l'argomento è positivo, con il segno $-$ dove è negativo. Si usa l'additività (sezione 9).
+
+**Esempio (lezione 01/12):** $\displaystyle\int_0^2\lvert x^2+2x-3\rvert\thinspace dx$.
+
+1. **Dove cambia segno l'argomento.** $x^2+2x-3=(x+3)(x-1)$ si annulla in $x=-3$ e $x=1$. Dentro $[0,2]$ c'è solo $x=1$: si spezza lì.
+2. **Segno nei due pezzi.** È una parabola rivolta verso l'alto, negativa fra le radici: in $[0,1]$ è $\le0$, in $[1,2]$ è $\ge0$.
+3. **Tolgo il modulo** (cambiando segno dove è negativo) e integro. Una primitiva di $x^2+2x-3$ è $F(x)=\frac{x^3}{3}+x^2-3x$:
+
+```math
+\int_0^2\lvert x^2+2x-3\rvert\,dx=\int_0^1-(x^2+2x-3)\,dx+\int_1^2(x^2+2x-3)\,dx.
+```
+
+```math
+\int_0^1-(x^2+2x-3)\,dx=-\big(F(1)-F(0)\big)=-\Big(-\frac53-0\Big)=\frac53,
+\qquad
+\int_1^2(x^2+2x-3)\,dx=F(2)-F(1)=\frac23-\Big(-\frac53\Big)=\frac73.
+```
+
+4. **Sommo:** $\dfrac53+\dfrac73=4$.
+
+Controllo: l'integrale di un modulo è un'area, quindi deve venire **positivo**. Senza modulo avresti ottenuto $F(2)-F(0)=\frac23$, un numero diverso: le parti negative si sarebbero sottratte.
 
 ## 9. Proprietà dell'integrale
 
