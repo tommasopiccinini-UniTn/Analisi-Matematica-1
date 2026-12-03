@@ -265,10 +265,24 @@ Esempio (appello 07/02/24): $\int_{-2}^{2}x^{2024}\arctan(\sin x)\thinspace dx=0
 \int_0^2\lvert x^2+2x-3\rvert\,dx=\int_0^1-(x^2+2x-3)\,dx+\int_1^2(x^2+2x-3)\,dx.
 ```
 
+Ogni integrale definito si calcola con la formula fondamentale, $F(b)-F(a)$: valore della primitiva nell'estremo **superiore** meno valore nell'estremo **inferiore**. Calcolo prima $F$ nei tre punti che servono:
+
 ```math
-\int_0^1-(x^2+2x-3)\,dx=-\big(F(1)-F(0)\big)=-\Big(-\frac53-0\Big)=\frac53,
-\qquad
-\int_1^2(x^2+2x-3)\,dx=F(2)-F(1)=\frac23-\Big(-\frac53\Big)=\frac73.
+F(0)=0,\qquad
+F(1)=\frac13+1-3=\frac13-\frac63=-\frac53,\qquad
+F(2)=\frac83+4-6=\frac83-\frac63=\frac23.
+```
+
+Primo pezzo, da $a=0$ a $b=1$ (con il segno $-$ davanti, perché lì l'argomento è negativo):
+
+```math
+\int_0^1-(x^2+2x-3)\,dx=-\big(F(1)-F(0)\big)=-\Big(-\frac53-0\Big)=\frac53.
+```
+
+Secondo pezzo, da $a=1$ a $b=2$:
+
+```math
+\int_1^2(x^2+2x-3)\,dx=F(2)-F(1)=\frac23-\Big(-\frac53\Big)=\frac23+\frac53=\frac73.
 ```
 
 4. **Sommo:** $\dfrac53+\dfrac73=4$.
