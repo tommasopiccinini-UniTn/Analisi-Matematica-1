@@ -103,7 +103,7 @@ $$
 =\lim_{x\to0}\frac{x+o(x)}{x}=1.
 $$
 
-**5. E le derivate successive?** Non posso dire che esistono. Taylor va in una sola direzione, dalle derivate allo sviluppo; il contrario vale solo al primo ordine. Se il testo garantisce che esistono, allora $f^{(k)}(a)=k!\,c_k$.
+**5. E le derivate successive?** Non posso dire che esistono. Taylor va in una sola direzione, dalle derivate allo sviluppo; il contrario vale solo al primo ordine. Se il testo garantisce che esistono, allora $f^{(k)}(a)=k!\thinspace c_k$.
 
 ## Il centro e il punto in cui calcolo $f$
 
@@ -184,7 +184,7 @@ I coefficienti dello sviluppo sono le derivate nel centro divise per il fattoria
 f(x)=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\dots+\frac{f^{(n)}(a)}{n!}(x-a)^n+o\big((x-a)^n\big).
 ```
 
-Chiamo $c_k$ il numero che moltiplica $(x-a)^k$ nello sviluppo: $c$ sta per coefficiente e $k$ per il grado del termine. Per esempio in $3-x^2+5x^4$ si ha $c_0=3$, $c_2=-1$, $c_4=5$. Se dallo sviluppo leggo $c_k$, allora $f^{(k)}(a)=k!\,c_k$. Vale per ogni funzione e per ogni ordine: con la derivata quinta moltiplico per $5!$, con la terza per $3!$.
+Chiamo $c_k$ il numero che moltiplica $(x-a)^k$ nello sviluppo: $c$ sta per coefficiente e $k$ per il grado del termine. Per esempio in $3-x^2+5x^4$ si ha $c_0=3$, $c_2=-1$, $c_4=5$. Se dallo sviluppo leggo $c_k$, allora $f^{(k)}(a)=k!\thinspace c_k$. Vale per ogni funzione e per ogni ordine: con la derivata quinta moltiplico per $5!$, con la terza per $3!$.
 
 Lo sviluppo mi dice anche che tipo di punto è $a$ quando $f'(a)=0$: conta il primo termine non nullo dopo la costante. **La costante** è il primo termine, $f(a)$, che non contiene $x$. Per classificare $a$ confronto $f(x)$ con $f(a)$, cioè guardo il segno di $f(x)-f(a)$: la costante sparisce e decide il primo termine che resta. Con ordine pari ho un massimo o un minimo, con ordine dispari un flesso a tangente orizzontale. È la [regola della prima derivata non nulla](../Derivate/Derivate.md#33-prima-derivata-non-nulla), e il legame visto dalla parte delle derivate è in [Derivate e formula di Taylor](../Derivate/Derivate.md#34-derivate-e-formula-di-taylor).
 

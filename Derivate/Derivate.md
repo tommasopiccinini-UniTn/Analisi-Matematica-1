@@ -708,7 +708,7 @@ Se $s$ è continua su $[t_0,t_1]$ e derivabile su $(t_0,t_1)$, Lagrange garantis
 v(c)=v_{\mathrm{media}}.
 ```
 
-Per esempio, con una media di $120\,\mathrm{km/h}$ esiste un istante in cui la velocità è $120\,\mathrm{km/h}$. Se il limite è costante lungo il tratto e la media lo supera, la velocità in quell'istante supera lo stesso limite.
+Per esempio, con una media di $120\thinspace \mathrm{km/h}$ esiste un istante in cui la velocità è $120\thinspace \mathrm{km/h}$. Se il limite è costante lungo il tratto e la media lo supera, la velocità in quell'istante supera lo stesso limite.
 
 ## 23. Monotonia e segno della derivata
 
@@ -858,7 +858,7 @@ Siano $s_1(t)$ e $s_2(t)$ le posizioni di due auto lungo lo stesso percorso orie
 d'(t)=s_2'(t)-s_1'(t)=v_2(t)-v_1(t)=0.
 ```
 
-Il distacco è quindi costante. Se inizialmente vale $30\,\mathrm{m}$, vale $30\,\mathrm{m}$ per tutto l'intervallo, anche se la velocità comune cambia nel tempo.
+Il distacco è quindi costante. Se inizialmente vale $30\thinspace \mathrm{m}$, vale $30\thinspace \mathrm{m}$ per tutto l'intervallo, anche se la velocità comune cambia nel tempo.
 
 ## 25. Studio di una funzione razionale
 
@@ -974,7 +974,7 @@ Siano $a<b$ e $f,g:[a,b]\to\mathbb R$ continue su $[a,b]$ e derivabili su $(a,b)
 
 ### Dimostrazione
 
-Poniamo $A=f(b)-f(a)$ e $B=g(b)-g(a)$. Consideriamo la funzione $h(t)=A\,g(t)-B\,f(t)$, che è continua su $[a,b]$ e derivabile su $(a,b)$.
+Poniamo $A=f(b)-f(a)$ e $B=g(b)-g(a)$. Consideriamo la funzione $h(t)=A\thinspace g(t)-B\thinspace f(t)$, che è continua su $[a,b]$ e derivabile su $(a,b)$.
 
 ```math
 \begin{aligned}
@@ -990,7 +990,7 @@ Quindi $h(a)=h(b)$. Per Rolle esiste $c\in(a,b)$ tale che
 0=h'(c)=A\,g'(c)-B\,f'(c).
 ```
 
-Portando $B\,f'(c)$ a destra e sostituendo $A$ e $B$ si ottiene la formula di Cauchy.
+Portando $B\thinspace f'(c)$ a destra e sostituendo $A$ e $B$ si ottiene la formula di Cauchy.
 
 ### Forma in frazioni e significato geometrico
 
@@ -1401,7 +1401,7 @@ Il calcolo completo e il legame visto dalla parte di Taylor sono in [Taylor e le
 
 ## 35. Il lancio verticale e i teoremi
 
-Una pallina viene lanciata verso l'alto a $20\,\mathrm{m/s}$. Trascuriamo la resistenza dell'aria e arrotondiamo l'accelerazione di gravità a $10\,\mathrm{m/s^2}$. Se $t$ è il tempo in secondi, l'altezza in metri rispetto al punto di lancio è
+Una pallina viene lanciata verso l'alto a $20\thinspace \mathrm{m/s}$. Trascuriamo la resistenza dell'aria e arrotondiamo l'accelerazione di gravità a $10\thinspace \mathrm{m/s^2}$. Se $t$ è il tempo in secondi, l'altezza in metri rispetto al punto di lancio è
 
 ```math
 h(t)=20t-5t^2=5t(4-t),\qquad 0\le t\le4.
@@ -1576,7 +1576,7 @@ Per i limiti, il **teorema del confronto** permette di concludere $u(x)\to0$ se 
 | $x(\arctan x-\pi/2)$ | $x\to+\infty$ | $-1$, riscrivendo il prodotto come quoziente $0/0$. |
 | $\frac{e^x+1}{x}$ | $x\to0^+$ | $+\infty$, con numeratore che tende a $2$. |
 | $\frac{x+\sin x}{x}$ | $x\to+\infty$ | $1$, perché $\lvert\sin x/x\rvert\le1/x$. |
-| $\frac{x^{5/2}}{e^x}$ | $x\to+\infty$ | $0$, con de l’Hôpital fino a ottenere $\frac{15}{8\sqrt{x}\,e^x}$. |
+| $\frac{x^{5/2}}{e^x}$ | $x\to+\infty$ | $0$, con de l’Hôpital fino a ottenere $\frac{15}{8\sqrt{x}\thinspace e^x}$. |
 | $\frac{\sin x}{x}$ | $x\to0$ e $x\to+\infty$ | Rispettivamente $1$ per il limite notevole in radianti e $0$ per confronto. |
 
 ## Funzione inversa: punto e retta tangente
