@@ -104,13 +104,37 @@ Verifica derivando: $\big(\tfrac12\sin(x^2)\big)'=\tfrac12\cos(x^2)\cdot2x=x\cos
 \int f(\varphi(x))\,\varphi'(x)\,dx=\int f(t)\,dt,\qquad t=\varphi(x).
 ```
 
-Esempio: in $\int2x\thinspace e^{x^2}dx$ con $t=x^2$ si ha $dt=2x\thinspace dx$, quindi $\int e^t\thinspace dt=e^t+c=e^{x^2}+c$.
+**Esempio passo per passo:** $\displaystyle\int 2x\,e^{x^2}dx$.
+
+1. Il pezzo "scomodo" è l'esponente $x^2$: lo chiamo $t=x^2$.
+2. Derivo: $\dfrac{dt}{dx}=2x$, cioè $dt=2x\,dx$.
+3. Nell'integrale $e^{x^2}$ diventa $e^t$ e il pezzo $2x\,dx$ diventa $dt$:
+
+```math
+\int \underbrace{e^{x^2}}_{e^t}\,\underbrace{2x\,dx}_{dt}=\int e^t\,dt=e^t+c.
+```
+
+4. Rimetto $x$: $e^t+c=e^{x^2}+c$.
 
 **Integrali definiti.** Puoi cambiare anche gli **estremi**, da $a,b$ a $\varphi(a),\varphi(b)$, e non tornare a $x$:
 
 ```math
 \int_a^b f(\varphi(x))\,\varphi'(x)\,dx=\int_{\varphi(a)}^{\varphi(b)}f(t)\,dt.
 ```
+
+**Esempio con cambio di estremi:** $\displaystyle\int_0^2 2x\,e^{x^2}dx$.
+
+1. Stessa sostituzione: $t=x^2$, $dt=2x\,dx$.
+2. Gli estremi erano valori di $x$; li trasformo in valori di $t$ con $t=x^2$:
+   - $x=0\ \Rightarrow\ t=0^2=0$;
+   - $x=2\ \Rightarrow\ t=2^2=4$.
+3. Integro in $t$ con i nuovi estremi, senza tornare a $x$:
+
+```math
+\int_0^2 2x\,e^{x^2}dx=\int_0^4 e^t\,dt=e^4-e^0=e^4-1.
+```
+
+Controllo con l'altra strada: la primitiva è $e^{x^2}$, quindi $e^{2^2}-e^{0^2}=e^4-1$. Stesso risultato.
 
 ## 5. Integrazione per parti
 
