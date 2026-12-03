@@ -347,13 +347,6 @@ Se $w=0$, l'unica soluzione è $z=0$.
 
 <a href="grafici/circonferenza-formulario.svg"><img src="grafici/circonferenza-formulario.svg" alt="Circonferenza goniometrica con angoli notevoli" width="400"></a>
 
-**Arctan notevoli**:
-
-| | | | |
-| :--- | :--- | :--- | :--- |
-| $-\sqrt3\mapsto-\pi/3$ | $-1\mapsto-\pi/4$ | $-\sqrt3/3\mapsto-\pi/6$ | $0\mapsto0$ |
-| $\sqrt3/3\mapsto\pi/6$ | $1\mapsto\pi/4$ | $\sqrt3\mapsto\pi/3$ | |
-
 **Arco tangente:** $\arctan t\in(-\pi/2,\pi/2)$; $\displaystyle\lim_{x\to\pm\infty}\arctan x=\pm\frac\pi2$.
 
 ## 8 · Controesempi standard
