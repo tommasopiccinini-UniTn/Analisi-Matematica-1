@@ -92,15 +92,51 @@ Vale per **ogni** riga della tabella: tutte le forme qui sotto sono casi partico
 | $\dfrac{\varphi'}{1+\varphi^2}$ | $\arctan\varphi+c$ | $\int\dfrac{e^x}{1+e^{2x}}\thinspace dx=\arctan(e^x)+c$ |
 | $f(ax+b)$ | $\dfrac{F(ax+b)}{a}+c$ | $\int e^{3x}dx=\dfrac{e^{3x}}{3}+c$ |
 
-**Cosa cercare.** La derivata della funzione **interna**, non di quella esterna. In $\int x\cos(x^2)\thinspace dx$ la funzione interna è $x^2$ e la sua derivata è $2x$: c'è, a meno del $2$.
+**Attenzione.** Quasi mai l'integrale è già scritto nella forma $f(\varphi(x))\cdot\varphi'(x)$. Spesso c'è solo $f(\varphi(x))$, oppure c'è $\varphi'$ ma con una costante diversa. La procedura serve a **portarlo** in quella forma.
 
-**Se manca una costante, si aggiusta:**
+**Procedura.**
+
+1. **Trova la funzione interna** $\varphi(x)$: è quella "dentro" (sotto la radice, alla base della potenza, dentro $\sin$, all'esponente di $e$…). La funzione esterna $f$ è quella che le sta intorno.
+2. **Calcola** $\varphi'(x)$.
+3. **Guarda se $\varphi'(x)$ è moltiplicata nell'integrale:**
+   - c'è tutta → vai al passo 4;
+   - c'è **a meno di una costante**, oppure non c'è ma è una costante → moltiplica **dentro** e dividi **fuori** per quella costante, così compare;
+   - manca un pezzo con la $x$ → questo metodo non funziona: sostituzione (sezione 4) o per parti (sezione 5).
+4. Ora l'integrale è $\int f(\varphi(x))\cdot\varphi'(x)\thinspace dx$. **Integra solo la funzione esterna** con la tabella, come se $\varphi$ fosse $x$, e lascia $\varphi$ dentro: risultato $F(\varphi(x))+c$.
+5. **Verifica derivando.**
+
+**Esempio 1 — $\varphi'$ non si vede:** $\displaystyle\int\cos(5x)\thinspace dx$.
+
+1. Interna: $\varphi(x)=5x$. Esterna: $f=\cos$.
+2. $\varphi'(x)=5$.
+3. Il $5$ non c'è: è una costante, quindi lo faccio comparire moltiplicando dentro e dividendo fuori:
 
 ```math
-\int x\cos(x^2)\,dx=\frac12\int2x\cos(x^2)\,dx=\frac12\sin(x^2)+c.
+\int\cos(5x)\,dx=\frac15\int\cos(5x)\cdot5\,dx.
 ```
 
-Verifica derivando: $\big(\tfrac12\sin(x^2)\big)'=\tfrac12\cos(x^2)\cdot2x=x\cos(x^2)$. Si può aggiustare solo una **costante**, non una $x$.
+4. Adesso è nella forma $\int f(\varphi)\thinspace\varphi'$ con $f=\cos$, quindi $F=\sin$:
+
+```math
+\frac15\int\cos(5x)\cdot5\,dx=\frac15\sin(5x)+c.
+```
+
+5. Verifica: $\big(\tfrac15\sin(5x)\big)'=\tfrac15\cos(5x)\cdot5=\cos(5x)$ ✓
+
+**Esempio 2 — $\varphi'$ c'è a meno di una costante:** $\displaystyle\int x\cos(x^2)\thinspace dx$.
+
+1. Interna: $\varphi(x)=x^2$. Esterna: $f=\cos$.
+2. $\varphi'(x)=2x$.
+3. C'è $x$, manca il $2$: moltiplico dentro e divido fuori per $2$.
+4. Integro la funzione esterna:
+
+```math
+\int x\cos(x^2)\,dx=\frac12\int\cos(x^2)\cdot2x\,dx=\frac12\sin(x^2)+c.
+```
+
+5. Verifica: $\big(\tfrac12\sin(x^2)\big)'=\tfrac12\cos(x^2)\cdot2x=x\cos(x^2)$ ✓
+
+**Perché solo una costante.** Una costante può entrare e uscire dall'integrale ($\int k\thinspace g=k\int g$), una $x$ no. Per esempio in $\int\cos(x^2)\thinspace dx$ servirebbe un $2x$ che non c'è e non si può aggiungere: il metodo non funziona.
 
 ## 4. Sostituzione
 
