@@ -78,6 +78,8 @@ Le **regole** di derivazione (prodotto, funzione composta) non si invertono legg
 
 Vale per **ogni** riga della tabella: tutte le forme qui sotto sono casi particolari di questa regola.
 
+**Quella a sinistra è la forma che deve avere tutto ciò che sta dentro l'integrale** per usare la derivata nascosta: la funzione composta $f(\varphi(x))$ **moltiplicata per** la derivata della funzione interna, $\varphi'(x)$. La funzione composta da sola non basta. Per arrivare a questa forma puoi aggiungere solo **costanti**; se ti servirebbe aggiungere una $x$, questo metodo non funziona.
+
 **La scorciatoia** è la stessa regola letta al contrario. $\varphi$ è una funzione qualsiasi, quella **interna**. Se nell'integrale c'è anche la sua derivata $\varphi'$ come fattore, si integra subito la funzione **esterna**:
 
 | Forma | Risultato | Esempio |
