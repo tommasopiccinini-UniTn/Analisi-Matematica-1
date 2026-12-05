@@ -1,0 +1,254 @@
+{
+"asintoti": {
+"t": "Asintoti",
+"e": "Orizzontale: $\\lim_{x\\to\\pm\\infty}f=L$ finito. Verticale: $\\lim_{x\\to x_0}f=\\pm\\infty$. Obliquo $y=mx+q$: $m=\\lim\\frac{f(x)}x$ (finito, $\\ne0$), $q=\\lim(f(x)-mx)$."
+},
+"binomio": {
+"t": "Binomio di Newton",
+"e": "$(a+b)^n=\\sum_{k=0}^n\\binom nk a^{n-k}b^k$, con $\\binom nk=\\frac{n!}{k!(n-k)!}$."
+},
+"catena": {
+"t": "Derivata della composta",
+"e": "$(f(g(x)))'=f'(g(x))\\cdot g'(x)$."
+},
+"complesso_esp": {
+"t": "Forma esponenziale e De Moivre",
+"e": "$z=\\rho e^{i\\theta}$ con $\\rho=|z|$, $\\theta=\\arg z$. $z^n=\\rho^ne^{in\\theta}$. Prodotto: moduli moltiplicati, argomenti sommati."
+},
+"composizione": {
+"t": "Funzione composta",
+"e": "$f(g(x))$: prima si applica $g$, poi $f$. Il dominio richiede $x\\in\\mathrm{dom}\\,g$ e $g(x)\\in\\mathrm{dom}\\,f$."
+},
+"confronto": {
+"t": "Confronto",
+"e": "Se $0\\le a_n\\le b_n$: $\\sum b_n$ converge ⇒ $\\sum a_n$ converge; $\\sum a_n$ diverge ⇒ $\\sum b_n$ diverge."
+},
+"coniugato": {
+"t": "Coniugato",
+"e": "$\\overline{x+iy}=x-iy$. $z\\bar z=|z|^2$, $z+\\bar z=2\\mathrm{Re}\\,z$."
+},
+"continuita": {
+"t": "Continuità in un punto",
+"e": "$f$ è continua in $x_0$ se $\\lim_{x\\to x_0}f(x)=f(x_0)$. Per funzioni a tratti: limite sinistro = limite destro = valore."
+},
+"controesempi": {
+"t": "Controesempi",
+"e": "Per mostrare che un'affermazione \"per ogni $f$\" è falsa basta **una** funzione che rispetta le ipotesi e non la tesi. Classici: $|x|$, $x^4$, $\\frac1x$, $e^{-x^2}$, $\\sin x$, $1-e^{-x}$."
+},
+"convessita": {
+"t": "Convessità e flessi",
+"e": "$f''>0$: convessa ($f'$ crescente). $f''<0$: concava. Flesso: punto dove $f''$ cambia segno."
+},
+"criteri_serie": {
+"t": "Criteri per le serie",
+"e": "Termini positivi: confronto, confronto asintotico, rapporto $\\frac{a_{n+1}}{a_n}\\to L$, radice $\\sqrt[n]{a_n}\\to L$ ($L<1$ converge, $L>1$ diverge, $L=1$ nulla). Assoluta ⇒ semplice. Condizione necessaria: $a_n\\to0$."
+},
+"def_limite": {
+"t": "Definizione di limite",
+"e": "$\\lim_{x\\to x_0}f=L$: $\\forall\\varepsilon>0\\ \\exists\\delta>0:\\ 0<|x-x_0|<\\delta\\Rightarrow|f(x)-L|<\\varepsilon$. Per successioni: $\\forall\\varepsilon\\ \\exists N\\ \\forall n\\ge N:\\ |a_n-L|<\\varepsilon$. $+\\infty$: $\\forall M\\ \\exists\\delta:\\ \\dots\\Rightarrow f(x)>M$."
+},
+"derivabilita": {
+"t": "Derivabilità",
+"e": "$f$ derivabile in $x_0$ se esiste finito $\\lim_{h\\to0}\\frac{f(x_0+h)-f(x_0)}h$. Derivabile ⇒ continua (non viceversa: $|x|$). Per funzioni a tratti: continuità più derivate destra e sinistra uguali."
+},
+"derivata_inversa": {
+"t": "Derivata dell'inversa",
+"e": "Se $f(a)=b$ e $f'(a)\\ne0$: $(f^{-1})'(b)=\\frac1{f'(a)}$. Prima trova $a$!"
+},
+"derivata_nascosta": {
+"t": "Derivata nascosta",
+"e": "$\\int f(\\varphi(x))\\varphi'(x)\\,dx=F(\\varphi(x))+c$. Esempi: $\\int\\frac{\\varphi'}{\\varphi}=\\log|\\varphi|$, $\\int\\varphi'e^\\varphi=e^\\varphi$."
+},
+"dominio": {
+"t": "Dominio",
+"e": "Radice pari: argomento $\\ge0$. Logaritmo: argomento $>0$. Frazione: denominatore $\\ne0$."
+},
+"edo_lin1": {
+"t": "EDO lineari del primo ordine",
+"e": "$y'+a(x)y=b(x)$: moltiplica per $e^{A(x)}$ ($A'=a$), così $(e^{A}y)'=e^{A}b$. Separabili $y'=g(x)h(y)$: $\\int\\frac{dy}{h(y)}=\\int g\\,dx$. Si può sempre verificare un'opzione sostituendola."
+},
+"edo_lin2": {
+"t": "EDO lineari del secondo ordine",
+"e": "$y''+ay'+by=0$: caratteristica $r^2+ar+b=0$. Due radici reali: $c_1e^{r_1x}+c_2e^{r_2x}$. Doppia: $(c_1+c_2x)e^{rx}$. Complesse $\\alpha\\pm i\\beta$: $e^{\\alpha x}(c_1\\cos\\beta x+c_2\\sin\\beta x)$."
+},
+"eq2_complessa": {
+"t": "Equazioni in $\\mathbb C$",
+"e": "Formula risolutiva anche con $\\Delta<0$ ($\\sqrt\\Delta=\\pm i\\sqrt{|\\Delta|}$). Con $\\bar z$ o $|z|$: scrivi $z=x+iy$ e uguaglia parti reali e parti immaginarie."
+},
+"equivalenze": {
+"t": "Equivalenze asintotiche",
+"e": "Per $u\\to0$: $\\sin u\\sim u$, $\\tan u\\sim u$, $1-\\cos u\\sim\\frac{u^2}2$, $e^u-1\\sim u$, $\\log(1+u)\\sim u$, $(1+u)^a-1\\sim au$. Valgono solo nei prodotti e quozienti, non nelle somme che si cancellano."
+},
+"estremi": {
+"t": "Massimi e minimi",
+"e": "Su $[a,b]$ con $f$ continua (Weierstrass) max e min esistono: si cercano fra estremi dell'intervallo, punti con $f'=0$ e punti di non derivabilità. Relativo ≠ assoluto."
+},
+"fattoriali": {
+"t": "Fattoriali",
+"e": "$(n+1)!=(n+1)\\,n!$, quindi $\\frac{(n+k)!}{n!}=(n+1)\\cdots(n+k)$."
+},
+"fermat": {
+"t": "Teorema di Fermat",
+"e": "Se $x_0$ è un massimo o minimo interno e $f$ è derivabile in $x_0$, allora $f'(x_0)=0$."
+},
+"forma_1inf": {
+"t": "Forma $1^\\infty$",
+"e": "$a^b=e^{b\\log a}$. Se $a\\to1$: $\\log a\\sim a-1$, quindi il limite è $e^{\\lim b(a-1)}$. Classico: $(1+\\frac kn)^n\\to e^k$."
+},
+"funzione_integrale": {
+"t": "Funzione integrale (TFC)",
+"e": "$F(x)=\\int_a^xf(t)\\,dt$ con $f$ continua: $F'(x)=f(x)$. Con estremo $g(x)$: $F'(x)=f(g(x))\\,g'(x)$. $F(a)=0$."
+},
+"geometrica": {
+"t": "Serie geometrica",
+"e": "$\\sum_{n=0}^\\infty q^n=\\frac1{1-q}$ se $|q|<1$. Se parte da $n=k$: $\\frac{q^k}{1-q}$."
+},
+"gerarchia": {
+"t": "Gerarchia degli infiniti",
+"e": "$\\log n\\ll n^a\\ll b^n\\ll n!\\ll n^n$ (con $a>0$, $b>1$). In una somma conta il termine dominante."
+},
+"immagine": {
+"t": "Immagine",
+"e": "$\\mathrm{Im}(f)=\\{f(x):x\\in\\mathrm{dom}f\\}$. Per funzioni a tratti: unione delle immagini dei pezzi."
+},
+"implicazione": {
+"t": "Implicazione",
+"e": "\"$A\\Rightarrow B$\" equivale a \"non $A$ o $B$\". È falsa solo se $A$ è vera e $B$ falsa. Negazione: \"$A$ e non $B$\"."
+},
+"impropri": {
+"t": "Integrali impropri",
+"e": "Si calcola la primitiva e poi il limite. $\\int_1^\\infty\\frac{dx}{x^p}$ converge sse $p>1$; $\\int_0^1\\frac{dx}{x^p}$ converge sse $p<1$. Attenzione alle singolarità dentro l'intervallo."
+},
+"iniettiva": {
+"t": "Iniettiva, suriettiva, invertibile",
+"e": "Iniettiva: $x_1\\ne x_2\\Rightarrow f(x_1)\\ne f(x_2)$. Suriettiva: ogni valore del codominio è assunto. Invertibile ⇔ entrambe (biettiva). Strettamente monotona ⇒ iniettiva."
+},
+"integrabilita": {
+"t": "Integrabilità",
+"e": "Continua su $[a,b]$ ⇒ integrabile. Anche funzioni con un numero finito di salti sono integrabili. Derivabile ⇒ continua ⇒ integrabile."
+},
+"inversa": {
+"t": "Funzione inversa",
+"e": "$f^{-1}(y)$ è la $x$ tale che $f(x)=y$. Non va confusa con il reciproco $\\frac1{f}$."
+},
+"inverse_trig": {
+"t": "Funzioni trigonometriche inverse",
+"e": "$\\arctan:\\mathbb R\\to(-\\frac\\pi2,\\frac\\pi2)$, dispari. $\\arcsin:[-1,1]\\to[-\\frac\\pi2,\\frac\\pi2]$. $\\arccos:[-1,1]\\to[0,\\pi]$."
+},
+"lagrange": {
+"t": "Teorema di Lagrange",
+"e": "$f$ continua su $[a,b]$ e derivabile in $(a,b)$: esiste $c\\in(a,b)$ con $f'(c)=\\frac{f(b)-f(a)}{b-a}$."
+},
+"leibniz": {
+"t": "Criterio di Leibniz",
+"e": "$\\sum(-1)^nb_n$ con $b_n\\ge0$, decrescente e $b_n\\to0$: converge. Per l'assoluta studia $\\sum b_n$ a parte."
+},
+"limiti_notevoli": {
+"t": "Limiti notevoli",
+"e": "$\\frac{\\sin x}x\\to1$, $\\frac{1-\\cos x}{x^2}\\to\\frac12$, $\\frac{e^x-1}x\\to1$, $\\frac{\\log(1+x)}x\\to1$, $(1+\\frac1n)^n\\to e$."
+},
+"luoghi": {
+"t": "Luoghi nel piano complesso",
+"e": "$|z-a|=r$: circonferenza. $|z-a|=|z-b|$: retta (asse del segmento). $|z-a|+|z-b|=c$: ellisse. Distanza da un punto = distanza da una retta: parabola."
+},
+"modulo_complesso": {
+"t": "Modulo",
+"e": "$|x+iy|=\\sqrt{x^2+y^2}$. $|zw|=|z||w|$, $|z^n|=|z|^n$."
+},
+"monotona_limitata": {
+"t": "Successioni monotone",
+"e": "Una successione monotona ha sempre limite; se è anche limitata, il limite è finito."
+},
+"monotonia": {
+"t": "Monotonia",
+"e": "$f'>0$ su un intervallo ⇒ strettamente crescente. $f'\\ge0$ con zeri isolati ⇒ ancora strettamente crescente. Vale solo su intervalli."
+},
+"negazione": {
+"t": "Negare una frase",
+"e": "$\\forall$ diventa $\\exists$ e viceversa; la condizione finale si nega. \"$A\\Rightarrow B$\" negata diventa \"$A$ e non $B$\"."
+},
+"ordine_inf": {
+"t": "Ordine di infinitesimo",
+"e": "$f$ ha ordine $\\alpha$ se $f\\sim cx^\\alpha$ con $c\\ne0$. Allora $\\frac f{x^\\beta}\\to0$ per $\\beta<\\alpha$, $\\to c$ per $\\beta=\\alpha$, $\\to\\infty$ per $\\beta>\\alpha$."
+},
+"pari_dispari": {
+"t": "Pari e dispari",
+"e": "Pari: $f(-x)=f(x)$. Dispari: $f(-x)=-f(x)$. Pari·pari = pari, dispari·dispari = pari, pari·dispari = dispari. $\\int_{-a}^af=0$ se $f$ è dispari."
+},
+"parti": {
+"t": "Integrazione per parti",
+"e": "$\\int f\\,g'=fg-\\int f'g$. Si deriva il polinomio (o il logaritmo) e si integra l'altro fattore."
+},
+"ponte": {
+"t": "Teorema ponte",
+"e": "$\\lim_{x\\to x_0}f=L$ ⇔ per ogni successione $x_n\\to x_0$ ($x_n\\ne x_0$) si ha $f(x_n)\\to L$. Una sola successione non basta."
+},
+"potenze_i": {
+"t": "Potenze di $i$",
+"e": "$i^0=1$, $i^1=i$, $i^2=-1$, $i^3=-i$, poi si ripete: conta il resto dell'esponente diviso per 4."
+},
+"punto_angoloso": {
+"t": "Punto angoloso",
+"e": "Derivata destra e sinistra finite ma diverse (es. $|x|$ in $0$)."
+},
+"quantificatori": {
+"t": "Quantificatori",
+"e": "$\\forall$ = per ogni, $\\exists$ = esiste. L'ordine conta: $\\forall\\varepsilon\\exists\\delta$ significa che $\\delta$ dipende da $\\varepsilon$."
+},
+"radici_n": {
+"t": "Radici $n$-esime",
+"e": "$z^n=w$ ha $n$ soluzioni: $\\sqrt[n]{|w|}\\,e^{i\\frac{\\theta+2k\\pi}n}$, $k=0,\\dots,n-1$. Formano un poligono regolare e la loro somma è $0$ (per $n\\ge2$)."
+},
+"razionalizzare": {
+"t": "Razionalizzare",
+"e": "$\\sqrt A-\\sqrt B=\\frac{A-B}{\\sqrt A+\\sqrt B}$. Serve per le forme $\\infty-\\infty$ con radici."
+},
+"rolle": {
+"t": "Teorema di Rolle",
+"e": "$f$ continua su $[a,b]$, derivabile in $(a,b)$, $f(a)=f(b)$: esiste $c\\in(a,b)$ con $f'(c)=0$."
+},
+"serie_geom": {
+"t": "Serie geometrica",
+"e": "$\\sum q^n$ converge sse $|q|<1$, con somma $\\frac1{1-q}$ partendo da $n=0$."
+},
+"sostituzione": {
+"t": "Sostituzione",
+"e": "$x=\\varphi(t)$: $dx=\\varphi'(t)\\,dt$ e gli estremi diventano i corrispondenti valori di $t$. In alternativa $t=g(x)$, $dt=g'(x)\\,dx$."
+},
+"successioni_osc": {
+"t": "Successioni oscillanti",
+"e": "$(-1)^n$, $\\sin n$, $\\cos n$: non hanno limite. Moltiplicate per una successione che tende a $0$, tendono a $0$."
+},
+"sup_inf": {
+"t": "Sup e inf",
+"e": "$\\sup E$: il più piccolo maggiorante ($+\\infty$ se $E$ è illimitato). È massimo solo se appartiene a $E$."
+},
+"tangente": {
+"t": "Retta tangente",
+"e": "$y=f(x_0)+f'(x_0)(x-x_0)$."
+},
+"taylor": {
+"t": "Sviluppi di Taylor (in $0$)",
+"e": "$e^x=1+x+\\frac{x^2}2+\\frac{x^3}6$; $\\sin x=x-\\frac{x^3}6$; $\\cos x=1-\\frac{x^2}2+\\frac{x^4}{24}$; $\\log(1+x)=x-\\frac{x^2}2+\\frac{x^3}3$; $\\tan x=x+\\frac{x^3}3$; $\\arctan x=x-\\frac{x^3}3$. Sviluppa fino all'ordine del termine che non si cancella."
+},
+"taylor_derivate": {
+"t": "Derivate dal polinomio di Taylor",
+"e": "Se $f(x)=\\sum c_kx^k$ vicino a $0$, allora $f^{(k)}(0)=k!\\,c_k$. Se nello sviluppo $x^k$ non compare, $f^{(k)}(0)=0$."
+},
+"telescopica": {
+"t": "Serie telescopica",
+"e": "$\\sum_{n=1}^N(b_n-b_{n+1})=b_1-b_{N+1}$: la somma è $b_1-\\lim b_n$."
+},
+"tfc": {
+"t": "Teorema fondamentale del calcolo",
+"e": "$\\int_a^bf=F(b)-F(a)$ con $F$ primitiva; $\\frac{d}{dx}\\int_a^xf=f(x)$."
+},
+"weierstrass": {
+"t": "Weierstrass (anche generalizzato)",
+"e": "$f$ continua su $[a,b]$ ha massimo e minimo. Su intervalli illimitati o aperti: se i limiti agli estremi sono \"peggiori\" di un valore assunto, il massimo (o minimo) esiste comunque."
+},
+"zeri": {
+"t": "Teorema degli zeri e valori intermedi",
+"e": "$f$ continua su $[a,b]$ con $f(a)f(b)<0$: esiste uno zero. Più in generale assume ogni valore fra $f(a)$ e $f(b)$. Per l'unicità serve la monotonia."
+}
+}
