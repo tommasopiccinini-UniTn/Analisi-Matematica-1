@@ -11,11 +11,12 @@ Appunti di **Analisi Matematica 1** — taglio pratico: regole, scorciatoie e tr
 3. [La derivata nascosta](#3-la-derivata-nascosta)
 4. [Sostituzione](#4-sostituzione)
 5. [Integrazione per parti](#5-integrazione-per-parti)
-6. [Quale metodo usare](#6-quale-metodo-usare)
-7. [Funzione integrale e teorema fondamentale](#7-funzione-integrale-e-teorema-fondamentale)
-8. [Trucchi da test](#8-trucchi-da-test)
-9. [Proprietà dell'integrale](#9-proprietà-dellintegrale)
-10. [Prossimi argomenti](#10-prossimi-argomenti)
+6. [Fratti semplici](#6-fratti-semplici)
+7. [Quale metodo usare](#7-quale-metodo-usare)
+8. [Funzione integrale e teorema fondamentale](#8-funzione-integrale-e-teorema-fondamentale)
+9. [Trucchi da test](#9-trucchi-da-test)
+10. [Proprietà dell'integrale](#10-proprietà-dellintegrale)
+11. [Prossimi argomenti](#11-prossimi-argomenti)
 
 ## 1. Le due idee base
 
@@ -177,7 +178,7 @@ Il $2x$ dell'integrale si semplifica con il $2x$ di $dx$: per questo "sparisce" 
 | $\int x^3e^{x^2}dx$ | $x^3=t\cdot x$, quindi $t\thinspace x\cdot\dfrac{dt}{2x}=\dfrac12t\thinspace dt$ | $\frac12\int t\thinspace e^t\thinspace dt$, poi per parti ✓ |
 | $\int e^{x^2}dx$ | resta $\dfrac{1}{2x}=\dfrac{1}{2\sqrt t}$: non si semplifica | non funziona ✗ |
 
-L'ultimo non ha proprio una primitiva scritta con funzioni elementari: per questo negli esami $e^{-t^2}$ compare solo dentro una **funzione integrale** (sezione 7).
+L'ultimo non ha proprio una primitiva scritta con funzioni elementari: per questo negli esami $e^{-t^2}$ compare solo dentro una **funzione integrale** (sezione 8).
 
 **Integrali definiti.** Puoi cambiare anche gli **estremi**, da $a,b$ a $\varphi(a),\varphi(b)$, e non tornare a $x$:
 
@@ -249,13 +250,81 @@ Con la scelta opposta ($f=\sin x$, $g'=x$) avrei dovuto integrare $x$ in $\frac{
 
 **Verifica.** Derivando il risultato devi ritrovare la funzione di partenza: $\big(-x\cos x+\sin x\big)'=-\cos x+x\sin x+\cos x=x\sin x$. ✓
 
-## 6. Quale metodo usare
+## 6. Fratti semplici
+
+Servono a integrare una **frazione di polinomi** spezzandola in una **somma** di frazioni semplici, ciascuna delle quali dà un logaritmo. Qui c'è il caso con il denominatore fatto da **due fattori di primo grado diversi**.
+
+**Procedura.**
+
+1. **Condizione.** Il grado del numeratore deve essere minore di quello del denominatore. Se non lo è, prima fai la divisione tra polinomi.
+2. **Scomponi il denominatore** in due fattori di primo grado, per esempio $(x-1)(x+2)$.
+3. **Scrivi la frazione come somma**, con una frazione per ogni fattore e sopra un numero da trovare, $A$ e $B$. Sono **costanti** (numeri, senza $x$) **incognite** (non sai ancora quanto valgono):
+
+```math
+\frac{\text{numeratore}}{(x-1)(x+2)}=\frac{A}{x-1}+\frac{B}{x+2}.
+```
+
+4. **Uguaglia i numeratori.** Fai il denominatore comune a destra:
+
+```math
+\frac{A}{x-1}+\frac{B}{x+2}=\frac{A(x+2)+B(x-1)}{(x-1)(x+2)}.
+```
+
+   I due lati hanno lo stesso denominatore, quindi devono avere anche lo stesso numeratore:
+
+```math
+\text{numeratore}=A(x+2)+B(x-1).
+```
+
+5. **Trova $A$ e $B$.** L'uguaglianza del punto 4 deve valere **per ogni valore di $x$**, perché le due frazioni di partenza sono la stessa funzione. Puoi quindi scegliere tu dei valori di $x$ e sostituirli **in questa uguaglianza**, dove i denominatori non ci sono più, quindi va bene qualsiasi valore. Conviene il valore che **annulla uno dei due fattori**: così un termine sparisce e trovi l'altra costante. Poi ripeti con il valore che annulla l'altro fattore.
+6. **Integra.** Tieni la somma in un solo integrale: per linearità, ogni **addendo** si integra per conto suo. Ognuno è della forma $\dfrac{\varphi'}{\varphi}$ (derivata nascosta, sezione 3) e dà un logaritmo. Se $\varphi'$ è una costante che non compare, la fai comparire moltiplicando dentro e dividendo fuori.
+
+**Attenzione: addendi, non fattori.** Si integra un pezzo alla volta solo quando i pezzi sono **sommati**. Se sono **moltiplicati** non si può: $\int f\cdot g\thinspace dx\ne\left(\int f\thinspace dx\right)\cdot g$.
+
+**Esempio:** $\displaystyle\int\frac{1}{(x-1)(x+2)}\thinspace dx$.
+
+- **Punto 3:**
+
+```math
+\frac{1}{(x-1)(x+2)}=\frac{A}{x-1}+\frac{B}{x+2}.
+```
+
+- **Punto 4:** $1=A(x+2)+B(x-1)$.
+- **Punto 5:**
+  - con $x=1$ si annulla $B(x-1)$: $1=A\cdot3$, quindi $A=\frac13$;
+  - con $x=-2$ si annulla $A(x+2)$: $1=B\cdot(-3)$, quindi $B=-\frac13$;
+  - controllo: $\frac13(x+2)-\frac13(x-1)=\frac{x+2-x+1}{3}=1$ per ogni $x$ ✓
+- **Punto 6:**
+
+```math
+\int\frac{1}{(x-1)(x+2)}\,dx=\int\left(\frac{\frac13}{x-1}-\frac{\frac13}{x+2}\right)dx=\frac13\int\left(\frac{1}{x-1}-\frac{1}{x+2}\right)dx
+```
+
+  - addendo $\dfrac{1}{x-1}$: $\varphi=x-1$, $\varphi'=1$ c'è già, quindi dà $\log\lvert x-1\rvert$;
+  - addendo $\dfrac{1}{x+2}$: $\varphi=x+2$, $\varphi'=1$ c'è già, quindi dà $\log\lvert x+2\rvert$.
+
+```math
+=\frac13\big(\log|x-1|-\log|x+2|\big)+c.
+```
+
+**Se $\varphi'$ non è 1.** Con il fattore $1+2x$ si ha $\varphi'=2$. Per esempio in $\dfrac4x-\dfrac{8}{1+2x}$ si raccoglie $4$, così resta $\dfrac{2}{1+2x}$ e il $2$ al numeratore è proprio $\varphi'$:
+
+```math
+\int\left(\frac4x-\frac{8}{1+2x}\right)dx=4\int\left(\frac1x-\frac{2}{1+2x}\right)dx=4\log|x|-4\log|1+2x|+c.
+```
+
+Il numero raccolto fuori per quello lasciato dentro deve ridare il coefficiente di partenza: $4\cdot2=8$ ✓
+
+Ci sono anche altri casi (fattori ripetuti, fattori di secondo grado senza radici reali): si aggiungeranno quando servono.
+
+## 7. Quale metodo usare
 
 1. **È in tabella**, magari dopo averlo spezzato con la linearità? Integri direttamente.
 2. **C'è una funzione composta** e la derivata della parte interna come fattore? Derivata nascosta o sostituzione.
 3. **Non c'è una parte interna**, ma un prodotto di funzioni di tipo diverso? Per parti.
+4. **È una frazione di polinomi** con il denominatore che si scompone? Fratti semplici (sezione 6).
 
-## 7. Funzione integrale e teorema fondamentale
+## 8. Funzione integrale e teorema fondamentale
 
 Se $f$ è continua, la **funzione integrale**
 
@@ -279,7 +348,7 @@ Basta mettere $x$ al posto di $t$, **senza calcolare l'integrale**. Esempio (app
 
 Esempio (test del 22/01/25): $F(s)=\int_0^{s^2}g(t)\thinspace dt$ dà $F'(s)=2s\thinspace g(s^2)$.
 
-## 8. Trucchi da test
+## 9. Trucchi da test
 
 **Pari e dispari.** Si controlla $f(-x)$:
 
@@ -302,7 +371,7 @@ f\ \text{pari}\ \Rightarrow\ \int_{-a}^{a}f(x)\,dx=2\int_0^{a}f(x)\,dx.
 
 Esempio (appello 07/02/24): $\int_{-2}^{2}x^{2024}\arctan(\sin x)\thinspace dx=0$, perché $x^{2024}$ è pari, $\arctan(\sin x)$ è dispari e il prodotto è dispari.
 
-**Modulo.** Con $\lvert\cdot\rvert$ nell'integranda si divide l'intervallo nei punti in cui l'argomento **cambia segno**, e in ogni pezzo si toglie il modulo: con il segno $+$ dove l'argomento è positivo, con il segno $-$ dove è negativo. Si usa l'additività (sezione 9).
+**Modulo.** Con $\lvert\cdot\rvert$ nell'integranda si divide l'intervallo nei punti in cui l'argomento **cambia segno**, e in ogni pezzo si toglie il modulo: con il segno $+$ dove l'argomento è positivo, con il segno $-$ dove è negativo. Si usa l'additività (sezione 10).
 
 **Esempio (lezione 01/12):** $\displaystyle\int_0^2\lvert x^2+2x-3\rvert\thinspace dx$.
 
@@ -338,13 +407,13 @@ Secondo pezzo, da $a=1$ a $b=2$:
 
 Controllo: l'integrale di un modulo è un'area, quindi deve venire **positivo**. Senza modulo avresti ottenuto $F(2)-F(0)=\frac23$, un numero diverso: le parti negative si sarebbero sottratte.
 
-## 9. Proprietà dell'integrale
+## 10. Proprietà dell'integrale
 
 - **Additività:** $\displaystyle\int_a^b f=\int_a^c f+\int_c^b f$.
 - **Confronto:** se $f\le g$ allora $\displaystyle\int_a^b f\le\int_a^b g$.
 - **Valore assoluto:** $\displaystyle\Big\lvert\int_a^b f\Big\rvert\le\int_a^b\lvert f\rvert$.
 - **Media integrale:** se $f$ è continua, esiste $c\in[a,b]$ con $\displaystyle\int_a^b f(x)\thinspace dx=f(c)\thinspace (b-a)$.
 
-## 10. Prossimi argomenti
+## 11. Prossimi argomenti
 
-Negli appelli escono anche gli **integrali impropri** (estremi infiniti o funzione illimitata) e gli integrali delle **funzioni razionali**. Non sono ancora nelle lezioni caricate: si aggiungeranno qui quando arriveranno.
+Negli appelli escono anche gli **integrali impropri** (estremi infiniti o funzione illimitata) e gli altri casi delle **funzioni razionali** (fattori ripetuti, fattori di secondo grado). Non sono ancora nelle lezioni caricate: si aggiungeranno qui quando arriveranno.
