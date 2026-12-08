@@ -2,6 +2,8 @@
 
 Appunti di **Analisi Matematica 1** — taglio pratico: regole, scorciatoie e trucchi da test per gli integrali. Basati sulle lezioni del 25/11, 30/11 e 01/12.
 
+> Versione compatta: [Formulario_Integrali.md](Formulario_Integrali.md).
+
 > Integrare è **derivare al contrario**. Nessuna dimostrazione: solo quello che serve per fare i conti e rispondere ai test.
 
 ## Indice
