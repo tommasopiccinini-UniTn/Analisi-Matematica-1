@@ -78,7 +78,13 @@ Le caratterizzazioni con $\varepsilon$ valgono per estremi finiti. Se $\sup A\in
 | **Iperboliche:** $\sinh x=\frac{e^x-e^{-x}}2$ | $\cosh x=\frac{e^x+e^{-x}}2$ | $\cosh^2x-\sinh^2x=1$ |
 ## 5 Limiti · Forme indeterminate e procedure
 
-$\displaystyle\lim_{x\to+\infty}f(x)=L\iff\forall\varepsilon>0,\ \exists M>0:\ x>M\Rightarrow|f(x)-L|<\varepsilon$ (per $x$ nel dominio).
+| Limite | Definizione | Negazione |
+| :--- | :--- | :--- |
+| $\lim_{n\to+\infty}a_n=L$ | $\forall\varepsilon>0\ \exists N:\ \forall n\ge N\ \lvert a_n-L\rvert<\varepsilon$ | $\exists\varepsilon>0\ \forall N\ \exists n\ge N:\ \lvert a_n-L\rvert\ge\varepsilon$ |
+| $\lim_{x\to+\infty}f(x)=L$ | $\forall\varepsilon>0\ \exists M:\ \forall x>M\ \lvert f(x)-L\rvert<\varepsilon$ | $\exists\varepsilon>0\ \forall M\ \exists x>M:\ \lvert f(x)-L\rvert\ge\varepsilon$ |
+| $\lim_{x\to x_0}f(x)=L$ | $\forall\varepsilon>0\ \exists\delta>0:\ \forall x,\ 0<\lvert x-x_0\rvert<\delta\ \lvert f(x)-L\rvert<\varepsilon$ | $\exists\varepsilon>0\ \forall\delta>0\ \exists x:\ 0<\lvert x-x_0\rvert<\delta,\ \lvert f(x)-L\rvert\ge\varepsilon$ |
+
+**Negare:** $\forall\leftrightarrow\exists$ e si nega solo l'ultima disuguaglianza ($<\varepsilon$ diventa $\ge\varepsilon$). "$\forall n\ge N$" si può scrivere anche "$n\ge N\Rightarrow$": è la stessa cosa.
 
 **1.** Sostituzione diretta; **2.** se indeterminata, scegli il metodo; **3.** controlla dominio, segni e limiti laterali.
 
