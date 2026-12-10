@@ -2,6 +2,17 @@
 
 Basato sulla statistica delle domande di teoria di tutte le prove 2019–2026. Lo *zoccolo duro* (sezione 4) sono i tipi che escono ogni anno.
 
+## 0 · Strategia per le domande "quale è sicuramente vera"
+
+| Passo | Cosa fai |
+| :--- | :--- |
+| **1 · Testo** | evidenzia cosa ti dà dopo "Sia…": continua? derivabile? intervallo chiuso o aperto? valori? limiti? |
+| **2 · Risposte** | in ogni risposta evidenzia cosa **non** ti dà il testo |
+| **3 · Scarta** | parti da quelle: se trovi un controesempio (sez. 1), la risposta è falsa |
+| **4 · Conferma** | per quella che resta chiediti **quale teorema** la garantisce (sez. 3); se ne hai scartate tre, è quella |
+
+Una cosa che il testo non dice può essere vera solo se la ricavi con un teorema dalle ipotesi. Per le domande di calcolo (limiti, integrali, complessi) non serve: fai il conto.
+
 ## 1 · Controesempi e domande in cui servono
 
 | Controesempio | Domanda (prova) | Opzione falsa che smentisce |
@@ -25,19 +36,22 @@ Basato sulla statistica delle domande di teoria di tutte le prove 2019–2026. L
 | **Valore comodo** nelle opzioni: $x=0$, $n=1$, $z=1$, $z=i$ | **Segno:** integrale di una funzione positiva, quadrato e modulo sono $\ge0$ |
 | **Parità:** dispari su $[-a,a]$ ⇒ integrale $0$ | **Complessi:** prima modulo e argomento; $\lvert z^n\rvert=\lvert z\rvert^n$ |
 
-## 3 · Ipotesi, teoremi e controesempi
+## 3 · Teoremi: a parole e in formula
 
-| Ipotesi | Teorema | Garantisce | Controesempio se manca un'ipotesi |
+| Teorema | A parole | In formula | Controesempio se manca un'ipotesi |
 | :--- | :--- | :--- | :--- |
-| continua su $[a,b]$ | Weierstrass | massimo e minimo | $\frac1x$ (intervallo non chiuso) |
-| continua, $f(a)\thinspace f(b)<0$ | zeri | almeno uno zero | $e^{-x^2}$ (nessun cambio di segno) |
-| continua e strettamente monotona | zeri + monotonia | al massimo uno zero | — |
-| continua + derivabile + $f(a)=f(b)$ | Rolle | $f'(c)=0$ | $\lvert x\rvert$ (non derivabile) |
-| continua + derivabile | Lagrange | $f'(c)=\frac{f(b)-f(a)}{b-a}$ | $\lvert x\rvert$ |
-| continua, limiti agli estremi | Weierstrass generalizzato | massimo (o minimo) se i limiti sono più bassi (o più alti) di un valore assunto | $1-e^{-x}$ |
-| derivabile | — | continua | $\lvert x\rvert$ (il contrario è falso) |
-| continua | — | integrabile; $\left(\int_a^xf\right)'=f(x)$ | gradino (il contrario è falso) |
-| $\lvert f(x)\rvert\le x^2$ | — | $f(0)=0$, $f'(0)=0$, e nient'altro | $x^2$ sui razionali |
+| **Zeri** | se $f$ è continua e agli estremi ha segni opposti, si annulla almeno una volta in mezzo | $f$ continua su $[a,b]$, $f(a)\thinspace f(b)<0$ ⇒ $\exists c\in(a,b):\ f(c)=0$ | $e^{-x^2}$ (nessun cambio di segno) |
+| **Valori intermedi** | una funzione continua su un intervallo prende tutti i valori compresi fra due suoi valori | $f$ continua, $f(a)<y<f(b)$ ⇒ $\exists c:\ f(c)=y$ | — |
+| **Zeri + monotonia** | se in più è strettamente monotona, lo zero è uno solo | $f'>0$ (o $<0$) ⇒ al massimo uno zero | — |
+| **Weierstrass** | continua su un intervallo chiuso e limitato ⇒ ha il punto più alto e il più basso | $f$ continua su $[a,b]$ ⇒ $\exists\max,\ \exists\min$ | $\frac1x$ su $(0,1)$ (intervallo non chiuso) |
+| **Weierstrass generalizzato** | se agli estremi $f$ tende a valori più bassi di un valore che assume, il massimo c'è (con "più alti", il minimo) | $\lim_{\text{estremi}}f<f(x_0)$ ⇒ $\exists\max$ | $1-e^{-x}$ (il limite $1$ non è raggiunto) |
+| **Fermat** | in un massimo o minimo interno la tangente è orizzontale | $x_0$ estremo interno, $f$ derivabile ⇒ $f'(x_0)=0$ | $\lvert x\rvert$ (non derivabile in $0$) |
+| **Rolle** | se agli estremi vale lo stesso, in mezzo c'è un punto a tangente orizzontale | $f$ continua su $[a,b]$, derivabile in $(a,b)$, $f(a)=f(b)$ ⇒ $\exists c:\ f'(c)=0$ | $\lvert x\rvert$ su $[-1,1]$ |
+| **Lagrange** | in mezzo c'è un punto in cui la pendenza è quella della retta fra gli estremi | stesse ipotesi senza $f(a)=f(b)$ ⇒ $\exists c:\ f'(c)=\frac{f(b)-f(a)}{b-a}$ | $\lvert x\rvert$ |
+| **Monotonia** | il segno della derivata dice se sale o scende | $f'>0$ su un intervallo ⇒ $f$ strettamente crescente | — |
+| **Derivabile ⇒ continua** | se ha la derivata è anche continua, ma non viceversa | derivabile ⇒ continua | $\lvert x\rvert$: continua ma non derivabile |
+| **Fondamentale del calcolo** | la derivata della funzione integrale è la funzione dentro | $\left(\int_a^xf(t)\thinspace dt\right)'=f(x)$; con estremo $g(x)$: $f(g(x))\thinspace g'(x)$ | gradino: integrabile ma non continua |
+| **Stima con $x^2$** | se $f$ è schiacciata fra $-x^2$ e $x^2$, in $0$ vale $0$ e ha derivata $0$; altrove non si sa niente | $\lvert f(x)\rvert\le x^2$ ⇒ $f(0)=0$, $f'(0)=0$ | $x^2$ sui razionali, $0$ altrove |
 
 ## 4 · Zoccolo duro
 
