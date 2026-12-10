@@ -40,7 +40,7 @@ Una cosa che il testo non dice può essere vera solo se la ricavi con un teorema
 
 | Teorema | A parole | In formula | Controesempio se manca un'ipotesi |
 | :--- | :--- | :--- | :--- |
-| **Zeri** | se $f$ è continua e agli estremi ha segni opposti, si annulla almeno una volta in mezzo | $f$ continua su $[a,b]$, $f(a)\thinspace f(b)<0$ ⇒ $\exists c\in(a,b):\ f(c)=0$ | $e^{-x^2}$ (nessun cambio di segno) |
+| **Zeri** | se $f$ è continua e agli estremi ha segni opposti, si annulla almeno una volta in mezzo | $f$ continua su $[a,b]$, $f(a)\thinspace f(b)<0$ ⇒ $\exists c\in(a,b):\ f(c)=0$ | gradino: $-1$ per $x<0$, $1$ per $x\ge0$ (non continua: salta lo zero) · $e^{-x^2}$ (nessun cambio di segno) |
 | **Valori intermedi** | una funzione continua su un intervallo prende tutti i valori compresi fra due suoi valori | $f$ continua, $f(a)<y<f(b)$ ⇒ $\exists c:\ f(c)=y$ | — |
 | **Zeri + monotonia** | se in più è strettamente monotona, lo zero è uno solo | $f'>0$ (o $<0$) ⇒ al massimo uno zero | — |
 | **Weierstrass** | continua su un intervallo chiuso e limitato ⇒ ha il punto più alto e il più basso | $f$ continua su $[a,b]$ ⇒ $\exists\max,\ \exists\min$ | $\frac1x$ su $(0,1)$ (intervallo non chiuso) |
