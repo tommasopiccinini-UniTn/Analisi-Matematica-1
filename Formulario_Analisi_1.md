@@ -30,6 +30,13 @@ Per $A\subseteq\mathbb R$ non vuoto:
 
 Le caratterizzazioni con $\varepsilon$ valgono per estremi finiti. Se $\sup A\in A$, allora $\max A=\sup A$; se $\inf A\in A$, allora $\min A=\inf A$.
 
+| Punto | Definizione | Negazione |
+| :--- | :--- | :--- |
+| **$x_0$ di accumulazione per $A$** | $\forall r>0\ \exists x\in A\setminus\{x_0\}:\ \lvert x-x_0\rvert<r$ (ogni intorno di $x_0$ contiene punti di $A$ diversi da $x_0$) | $\exists r>0:\ \forall x\in A\setminus\{x_0\}\ \lvert x-x_0\rvert\ge r$ |
+| **$x_0\in A$ isolato** | $\exists r>0:\ A\cap(x_0-r,x_0+r)=\{x_0\}$ | è di accumulazione |
+
+$x_0$ di accumulazione non deve per forza stare in $A$: per esempio $0$ è di accumulazione per $\{\frac1n\}$.
+
 ## 3 · Valore assoluto
 
 **Attenzione:** $\sqrt{x^2}=\lvert x\rvert$.
