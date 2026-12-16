@@ -20,9 +20,11 @@ Versione essenziale. La spiegazione completa è in [Integrali.md](Integrali.md).
 | :--- | :--- | :--- |
 | $x^\alpha\to\frac{x^{\alpha+1}}{\alpha+1}$ | $\frac1x\to\log\lvert x\rvert$ | $e^x\to e^x$ |
 | $\sin x\to-\cos x$ | $\cos x\to\sin x$ | $\tan x\to-\log\lvert\cos x\rvert$ |
-| $\frac1{\cos^2x}\to\tan x$ | $\frac1{a^2+x^2}\to\frac1a\arctan\frac xa$ | $\frac1{\sqrt{1-x^2}}\to\arcsin x$ |
+| $\frac1{\cos^2x}\to\tan x$ | $\frac1{a^2+1\cdot x^2}\to\frac1a\arctan\frac xa$ | $\frac1{\sqrt{1-x^2}}\to\arcsin x$ |
 | $\log x\to x\log x-x$ | $a^x\to\frac{a^x}{\log a}$ | $f(ax+b)\to\frac1aF(ax+b)$ |
 | $\varphi^\alpha\varphi'\to\frac{\varphi^{\alpha+1}}{\alpha+1}$ | $\frac{\varphi'}{\varphi}\to\log\lvert\varphi\rvert$ | $e^\varphi\varphi'\to e^\varphi$ |
+
+**Tassativo:** l'argomento è $x$ con coefficiente $1$. Con $ax+b$ usi la riga $f(ax+b)$; con un $\varphi(x)$ qualsiasi serve $\varphi'$ (derivata nascosta); con $\frac1{a^2+kx^2}$ prima raccogli $k$: $\frac1k\cdot\frac{1}{\frac{a^2}k+x^2}$.
 
 ## Metodi
 
