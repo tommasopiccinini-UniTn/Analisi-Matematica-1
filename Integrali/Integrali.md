@@ -55,6 +55,12 @@ Qui la costante $c$ non serve: in $F(b)-F(a)$ si cancella.
 | $\dfrac{1}{1+x^2}$ | $\arctan x+c$ |
 | $\dfrac{1}{\sqrt{1-x^2}}$ | $\arcsin x+c$ |
 
+**Tassativo: argomento $x$ con coefficiente $1$.** Ogni riga della tabella vale con $x$ da solo. Se al posto di $x$ c'è $ax+b$ si divide per $a$ ($\int\cos(5x)\thinspace dx=\frac15\sin(5x)$); se c'è un $\varphi(x)$ qualsiasi serve $\varphi'$ (sezione 3). Per $\frac{1}{a^2+kx^2}$ si raccoglie prima $k$, così resta $x^2$ con coefficiente $1$:
+
+```math
+\int\frac{dx}{3x^2+2}=\frac13\int\frac{dx}{\frac23+x^2},\qquad a=\sqrt{\tfrac23}.
+```
+
 **Linearità.** Costanti fuori, somme spezzate:
 
 ```math
