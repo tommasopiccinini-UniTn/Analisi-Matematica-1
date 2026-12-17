@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integrali · Analisi 1</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/lib/marked.umd.js"></script>
+<style>
+  :root { --bg:#fbfbf8; --fg:#1d1d1f; --mut:#5b5b66; --box:#ffffff; --line:#c9cbd6; --acc:#2747c9; --call:#eef2ff; --head:#f1f3f9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14151a; --fg:#ececf1; --mut:#a3a6b4; --box:#1d1f26; --line:#3a3e4c; --acc:#8ea2ff; --call:#222842; --head:#252834; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:21px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:980px; margin:0 auto; padding:18px 14px 60px; }
+  h1 { font-size:1.9em; margin:.2em 0 .4em; }
+  h2 { font-size:1.35em; margin:0 0 .5em; padding-bottom:.25em; border-bottom:3px solid var(--acc); }
+  h3 { font-size:1.1em; margin:1em 0 .4em; padding-left:.5em; border-left:5px solid var(--acc); }
+  p { margin:.45em 0; }
+  a { color:var(--acc); }
+  hr { display:none; }
+  section.box { background:var(--box); border:2px solid var(--line); border-radius:14px; padding:16px 18px; margin:18px 0; }
+  blockquote { margin:.5em 0 .8em; padding:.55em .9em; background:var(--call); border:2px solid var(--acc); border-radius:10px; }
+  blockquote p { margin:.2em 0; }
+  table { border-collapse:collapse; width:100%; margin:.6em 0; display:block; overflow-x:auto; }
+  th, td { border:1.5px solid var(--line); padding:.4em .6em; vertical-align:middle; }
+  th { background:var(--head); }
+  td:first-child { font-weight:600; }
+  tr:nth-child(even) td { background:color-mix(in srgb, var(--head) 45%, transparent); }
+  .katex { font-size:1.06em; }
+  .katex-display { overflow-x:auto; overflow-y:hidden; padding:.3em 0; margin:.5em 0; }
+  .src { color:var(--mut); font-size:.75em; margin-top:2em; }
+  .err { color:#c0392b; }
+</style>
+</head>
+<body>
+<main id="out">Caricamento…</main>
+<script>
+const file = new URLSearchParams(location.search).get('f') || 'Integrali.md';
+const slug = t => t.toLowerCase().trim().replace(/<[^>]+>/g,'').replace(/[^\p{L}\p{N}\s-]/gu,'').replace(/\s/g,'-');
+async function go() {
+  const out = document.getElementById('out');
+  let md;
+  try { const r = await fetch(file, {cache:'no-cache'}); if (!r.ok) throw r.status; md = await r.text(); }
+  catch (e) { out.innerHTML = '<p class="err">Non riesco a caricare ' + file + '.</p>'; return; }
+  // metti da parte la matematica, così marked non la tocca
+  const math = [];
+  const keep = s => '@@M' + (math.push(s) - 1) + '@@';
+  md = md.replace(/```math\n([\s\S]*?)\n```/g, (_, m) => '\n' + keep('$$' + m + '$$') + '\n');
+  md = md.replace(/\$\$([\s\S]+?)\$\$/g, m => keep(m));
+  md = md.replace(/\$([^\$\n]+?)\$/g, m => keep(m));
+  let html = marked.parse(md, {gfm:true});
+  const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  html = html.replace(/@@M(\d+)@@/g, (_, i) => esc(math[+i]));
+  out.innerHTML = html;
+  // id ai titoli (come GitHub) e riquadri per sezione
+  out.querySelectorAll('h1,h2,h3').forEach(h => { h.id = slug(h.textContent); });
+  const kids = [...out.childNodes]; let box = null;
+  for (const n of kids) {
+    if (n.nodeType === 1 && n.tagName === 'H2') { box = document.createElement('section'); box.className = 'box'; out.insertBefore(box, n); }
+    if (box && n !== box) box.appendChild(n);
+  }
+  out.querySelectorAll('thead').forEach(t => { if (![...t.querySelectorAll('th')].some(th => th.textContent.trim())) t.remove(); });
+  out.querySelectorAll('a[href$=".md"]').forEach(a => { a.href = '?f=' + encodeURIComponent(a.getAttribute('href')); });
+  renderMathInElement(out, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}], throwOnError:false});
+  const s = document.createElement('p'); s.className = 'src';
+  s.innerHTML = 'Fonte: <a href="https://github.com/tommasopiccinini-UniTn/Analisi-Matematica-1/blob/main/Integrali/' + file + '">' + file + ' su GitHub</a>';
+  out.appendChild(s);
+  if (location.hash) { const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView(); }
+}
+window.addEventListener('load', go);
+</script>
+</body>
+</html>
