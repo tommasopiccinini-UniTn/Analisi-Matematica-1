@@ -34,6 +34,8 @@ Versione essenziale. La spiegazione completa è in [Integrali.md](Integrali.md).
 | **Sostituzioni tipiche** | $\sqrt[m]x,\sqrt[n]x$: $t=x^{1/\mathrm{mcm}}$ · $e^x$: $t=e^x$, $dx=\frac{dt}t$ · $\sin,\cos$: $t=\tan\frac x2$, $dx=\frac{2\thinspace dt}{1+t^2}$ |
 | **Per parti** | $\int f\thinspace g'=fg-\int g\thinspace f'$ · derivi il polinomio (con $e^x,\sin,\cos$), oppure $\log$ e $\arctan$ (con il polinomio o con $1$) |
 | **Fratti semplici** | $\frac{N}{(x-a)(x-b)}=\frac A{x-a}+\frac B{x-b}$ · $N=A(x-b)+B(x-a)$ · $x=a$ dà $A$, $x=b$ dà $B$ · $\int\frac A{ax+b}=\frac Aa\log\lvert ax+b\rvert$ |
+| **Divisione** | se $\deg N\ge\deg D$: $\frac ND=Q+\frac RD$ · trucco: numeratore $=$ denominatore $+$ resto, poi spezza · divisore $x-a$: Ruffini |
+| **Ruffini** (divisore $x-a$) | coefficienti in riga, $0$ per le potenze mancanti · abbassi il primo · "moltiplica per $a$ e somma" fino in fondo · ultimo numero $=$ resto, gli altri $=$ coefficienti del quoziente (grado $-1$) · es. $(x^3+2):(x-2)$: $1,0,0,2\to1,2,4\mid10$, cioè $x^2+2x+4$ resto $10$ |
 | **Trigonometria** | $\sin^2x=\frac{1-\cos2x}2$ · $\cos^2x=\frac{1+\cos2x}2$ |
 | **Werner** | $\sin a\cos b=\frac12[\sin(a+b)+\sin(a-b)]$ · $\sin a\sin b=\frac12[\cos(a-b)-\cos(a+b)]$ · $\cos a\cos b=\frac12[\cos(a-b)+\cos(a+b)]$ |
 
