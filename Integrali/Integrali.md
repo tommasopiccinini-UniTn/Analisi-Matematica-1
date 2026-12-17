@@ -260,70 +260,85 @@ Con la scelta opposta ($f=\sin x$, $g'=x$) avrei dovuto integrare $x$ in $\frac{
 
 ## 6. Fratti semplici
 
-Servono a integrare una **frazione di polinomi** spezzandola in una **somma** di frazioni semplici, ciascuna delle quali dà un logaritmo. Qui c'è il caso con il denominatore fatto da **due fattori di primo grado diversi**.
+**A cosa servono.** Per integrare una **frazione di polinomi** la si spezza in una **somma** di frazioni semplici, $\frac{A}{x-x_1}+\frac{B}{x-x_2}$, ognuna delle quali dà un logaritmo. Qui c'è il caso più comune: il denominatore si scompone in **due fattori di primo grado diversi**.
 
-**Procedura.**
+### Procedura
 
-1. **Condizione.** Il grado del numeratore deve essere minore di quello del denominatore. Se non lo è, prima fai la divisione tra polinomi.
-2. **Scomponi il denominatore** in due fattori di primo grado, per esempio $(x-1)(x+2)$.
-3. **Scrivi la frazione come somma**, con una frazione per ogni fattore e sopra un numero da trovare, $A$ e $B$. Sono **costanti** (numeri, senza $x$) **incognite** (non sai ancora quanto valgono):
+**Passo 1 · Confronta i gradi.** Se il grado del numeratore è **maggiore o uguale** a quello del denominatore, prima fai la **divisione**: ottieni quoziente $+\frac{\text{resto}}{\text{denominatore}}$. Il quoziente è un polinomio e si integra subito. I fratti si fanno solo sul resto.
+- Se il divisore è di primo grado ($x-a$), puoi usare **Ruffini**.
+- Altrimenti usa il trucco **"aggiungi e togli"**: riscrivi il numeratore come denominatore + qualcosa, poi spezza la frazione.
 
-```math
-\frac{\text{numeratore}}{(x-1)(x+2)}=\frac{A}{x-1}+\frac{B}{x+2}.
-```
+**Passo 2 · Scomponi il denominatore.** Risolvi denominatore $=0$ con la formula: con radici $x_1$ e $x_2$, il denominatore è $(x-x_1)(x-x_2)$.
 
-4. **Uguaglia i numeratori.** Fai il denominatore comune a destra:
+**Passo 3 · Scrivi la somma.** Una frazione per ogni fattore, con sopra un numero da trovare:
 
 ```math
-\frac{A}{x-1}+\frac{B}{x+2}=\frac{A(x+2)+B(x-1)}{(x-1)(x+2)}.
+\frac{\text{resto}}{(x-x_1)(x-x_2)}=\frac{A}{x-x_1}+\frac{B}{x-x_2}.
 ```
 
-   I due lati hanno lo stesso denominatore, quindi devono avere anche lo stesso numeratore:
+$A$ e $B$ sono **numeri** (non contengono $x$) che non conosci ancora.
+
+**Passo 4 · Togli i denominatori.** Moltiplica tutti e due i lati per $(x-x_1)(x-x_2)$. Resta un'uguaglianza senza frazioni:
 
 ```math
-\text{numeratore}=A(x+2)+B(x-1).
+\text{resto}=A(x-x_2)+B(x-x_1).
 ```
 
-5. **Trova $A$ e $B$.** L'uguaglianza del punto 4 deve valere **per ogni valore di $x$**, perché le due frazioni di partenza sono la stessa funzione. Puoi quindi scegliere tu dei valori di $x$ e sostituirli **in questa uguaglianza**, dove i denominatori non ci sono più, quindi va bene qualsiasi valore. Conviene il valore che **annulla uno dei due fattori**: così un termine sparisce e trovi l'altra costante. Poi ripeti con il valore che annulla l'altro fattore.
-6. **Integra.** Tieni la somma in un solo integrale: per linearità, ogni **addendo** si integra per conto suo. Ognuno è della forma $\dfrac{\varphi'}{\varphi}$ (derivata nascosta, sezione 3) e dà un logaritmo. Se $\varphi'$ è una costante che non compare, la fai comparire moltiplicando dentro e dividendo fuori.
+**Passo 5 · Trova $A$ e $B$.** Questa uguaglianza vale **per ogni $x$**, quindi puoi sostituire i valori che vuoi.
+- Metti $x=x_1$: il termine con $B$ diventa $0$ e resta un'equazione con solo $A$, che risolvi dividendo.
+- Metti $x=x_2$: sparisce il termine con $A$ e trovi $B$.
 
-**Attenzione: addendi, non fattori.** Si integra un pezzo alla volta solo quando i pezzi sono **sommati**. Se sono **moltiplicati** non si può: $\int f\cdot g\thinspace dx\ne\left(\int f\thinspace dx\right)\cdot g$.
-
-**Esempio:** $\displaystyle\int\frac{1}{(x-1)(x+2)}\thinspace dx$.
-
-- **Punto 3:**
+**Passo 6 · Integra ogni pezzo.** Ognuno è un logaritmo (derivata nascosta $\frac{\varphi'}{\varphi}$):
 
 ```math
-\frac{1}{(x-1)(x+2)}=\frac{A}{x-1}+\frac{B}{x+2}.
+\int\frac{A}{x-x_1}\,dx=A\log|x-x_1|+c.
 ```
 
-- **Punto 4:** $1=A(x+2)+B(x-1)$.
-- **Punto 5:**
-  - con $x=1$ si annulla $B(x-1)$: $1=A\cdot3$, quindi $A=\frac13$;
-  - con $x=-2$ si annulla $A(x+2)$: $1=B\cdot(-3)$, quindi $B=-\frac13$;
-  - controllo: $\frac13(x+2)-\frac13(x-1)=\frac{x+2-x+1}{3}=1$ per ogni $x$ ✓
-- **Punto 6:**
+Se il fattore è $ax+b$, dividi anche per $a$: $\int\frac{A}{ax+b}\thinspace dx=\frac Aa\log\lvert ax+b\rvert$.
+
+**Passo 7 · Controlla.** Deriva il risultato: devi ritrovare la frazione di partenza.
+
+### Esempio svolto: $\displaystyle\int\frac{x^2}{x^2-3x-4}\thinspace dx$ (VII tutoraggio, 1.(20))
+
+**Passo 1.** Numeratore e denominatore hanno lo **stesso grado** ($2$), quindi serve la divisione. Con il trucco "aggiungi e togli":
 
 ```math
-\int\frac{1}{(x-1)(x+2)}\,dx=\int\left(\frac{\frac13}{x-1}-\frac{\frac13}{x+2}\right)dx=\frac13\int\left(\frac{1}{x-1}-\frac{1}{x+2}\right)dx
+x^2=(x^2-3x-4)+(3x+4)\quad\Rightarrow\quad\frac{x^2}{x^2-3x-4}=\frac{x^2-3x-4}{x^2-3x-4}+\frac{3x+4}{x^2-3x-4}=1+\frac{3x+4}{x^2-3x-4}.
 ```
 
-  - addendo $\dfrac{1}{x-1}$: $\varphi=x-1$, $\varphi'=1$ c'è già, quindi dà $\log\lvert x-1\rvert$;
-  - addendo $\dfrac{1}{x+2}$: $\varphi=x+2$, $\varphi'=1$ c'è già, quindi dà $\log\lvert x+2\rvert$.
+Quoziente $1$, resto $3x+4$, che ha grado $1<2$: ora si possono fare i fratti.
+
+**Passo 2.** $x^2-3x-4=0$ dà $x=\frac{3\pm5}{2}$, cioè $x=4$ e $x=-1$. Quindi $x^2-3x-4=(x+1)(x-4)$.
+
+**Passo 3.**
 
 ```math
-=\frac13\big(\log|x-1|-\log|x+2|\big)+c.
+\frac{3x+4}{(x+1)(x-4)}=\frac{A}{x+1}+\frac{B}{x-4}.
 ```
 
-**Se $\varphi'$ non è 1.** Con il fattore $1+2x$ si ha $\varphi'=2$. Per esempio in $\dfrac4x-\dfrac{8}{1+2x}$ si raccoglie $4$, così resta $\dfrac{2}{1+2x}$ e il $2$ al numeratore è proprio $\varphi'$:
+**Passo 4.** Moltiplicando per $(x+1)(x-4)$:
 
 ```math
-\int\left(\frac4x-\frac{8}{1+2x}\right)dx=4\int\left(\frac1x-\frac{2}{1+2x}\right)dx=4\log|x|-4\log|1+2x|+c.
+3x+4=A(x-4)+B(x+1).
 ```
 
-Il numero raccolto fuori per quello lasciato dentro deve ridare il coefficiente di partenza: $4\cdot2=8$ ✓
+**Passo 5.**
+- Con $x=-1$: a sinistra $3(-1)+4=1$; a destra $A(-1-4)+B\cdot0=-5A$. Quindi $1=-5A$, cioè $A=-\frac15$.
+- Con $x=4$: a sinistra $3\cdot4+4=16$; a destra $A\cdot0+B(4+1)=5B$. Quindi $16=5B$, cioè $B=\frac{16}5$.
 
-Ci sono anche altri casi (fattori ripetuti, fattori di secondo grado senza radici reali): si aggiungeranno quando servono.
+**Passo 6.**
+
+```math
+\int\frac{x^2}{x^2-3x-4}\,dx=\int\left(1-\frac{1/5}{x+1}+\frac{16/5}{x-4}\right)dx=x-\frac15\log|x+1|+\frac{16}5\log|x-4|+c.
+```
+
+**Passo 7.** Derivando: $1-\frac{1}{5(x+1)}+\frac{16}{5(x-4)}=1+\frac{-(x-4)+16(x+1)}{5(x+1)(x-4)}=1+\frac{3x+4}{(x+1)(x-4)}$ ✓
+
+### Da ricordare
+
+- **Addendi, non fattori.** Si integra un pezzo alla volta solo quando i pezzi sono **sommati**. Se sono **moltiplicati** non si può: $\int f\cdot g\thinspace dx\ne\left(\int f\thinspace dx\right)\cdot g$.
+- **Numeratore di grado troppo alto:** sempre prima la divisione, altrimenti i fratti non tornano.
+- **Altri casi** (fattori ripetuti, fattori di secondo grado senza radici reali): si aggiungeranno quando servono.
 
 ## 7. Quale metodo usare
 
