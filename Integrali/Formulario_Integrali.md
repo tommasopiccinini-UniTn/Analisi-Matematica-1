@@ -32,6 +32,7 @@ Versione essenziale. La spiegazione completa è in [Integrali.md](Integrali.md).
 | :--- | :--- |
 | **Sostituzione** | $t=g(x)$: $dx=\frac{dt}{g'(x)}$ · $x=\varphi(t)$: $dx=\varphi'(t)\thinspace dt$ · trasforma integranda, $dx$ ed estremi |
 | **Sostituzioni tipiche** | $\sqrt[m]x,\sqrt[n]x$: $t=x^{1/\mathrm{mcm}}$ · $e^x$: $t=e^x$, $dx=\frac{dt}t$ · $\sin,\cos$: $t=\tan\frac x2$, $dx=\frac{2\thinspace dt}{1+t^2}$ |
+| **Formule parametriche** | $t=\tan\frac x2$ · $x=2\arctan t$ · $dx=\frac{2\thinspace dt}{1+t^2}$ · $\sin x=\frac{2t}{1+t^2}$ · $\cos x=\frac{1-t^2}{1+t^2}$ · estremi: $x\to\tan\frac x2$ · quando: frazione con solo $\sin$ e $\cos$ e nient'altro funziona · poi frazione di polinomi in $t$ |
 | **Per parti** | $\int f\thinspace g'=fg-\int g\thinspace f'$ · derivi il polinomio (con $e^x,\sin,\cos$), oppure $\log$ e $\arctan$ (con il polinomio o con $1$) |
 | **Fratti semplici** | $\frac{N}{(x-a)(x-b)}=\frac A{x-a}+\frac B{x-b}$ · $N=A(x-b)+B(x-a)$ · $x=a$ dà $A$, $x=b$ dà $B$ · $\int\frac A{ax+b}=\frac Aa\log\lvert ax+b\rvert$ |
 | **$\Delta<0$** (denominatore $x^2+bx+c$ che non si scompone) | ⚠️ **trova le costanti $\alpha$, $\beta$**: $Mx+N=\alpha(2x+b)+\beta$ con $\alpha=\frac M2$, $\beta=N-\alpha b$ ($M$ = coeff. di $x$, $N$ = termine noto) · $\alpha\log(x^2+bx+c)$ · completa il quadrato $\left(x+\frac b2\right)^2+k^2$ · $\frac\beta k\arctan\frac{x+b/2}{k}$ |
