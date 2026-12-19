@@ -25,7 +25,7 @@
 },
 "coniugato": {
 "t": "Coniugato",
-"e": "$\\overline{x+iy}=x-iy$. $z\\bar z=|z|^2$, $z+\\bar z=2\\mathrm{Re}\\,z$."
+"e": "$\\overline{x+iy}=x-iy$. $z\\overline{z}=|z|^2$, $z+\\overline{z}=2\\mathrm{Re}\\,z$."
 },
 "continuita": {
 "t": "Continuità in un punto",
@@ -73,7 +73,7 @@
 },
 "eq2_complessa": {
 "t": "Equazioni in $\\mathbb C$",
-"e": "Formula risolutiva anche con $\\Delta<0$ ($\\sqrt\\Delta=\\pm i\\sqrt{|\\Delta|}$). Con $\\bar z$ o $|z|$: scrivi $z=x+iy$ e uguaglia parti reali e parti immaginarie."
+"e": "Formula risolutiva anche con $\\Delta<0$ ($\\sqrt\\Delta=\\pm i\\sqrt{|\\Delta|}$). Con $\\overline{z}$ o $|z|$: scrivi $z=x+iy$ e uguaglia parti reali e parti immaginarie."
 },
 "equivalenze": {
 "t": "Equivalenze asintotiche",
