@@ -1,0 +1,81 @@
+# Serie · Formulario
+
+[Appunti ed esercizi](README.md) · $m$ è il primo indice, $n$ scorre, $k$ è l’ultimo indice incluso.
+
+## Somme parziali e convergenza
+
+$$
+S_k=\sum_{n=m}^{k}a_n,\qquad
+S=\lim_{k\to+\infty}S_k
+$$
+
+La serie converge se il limite di $S_k$ esiste ed è finito.
+
+| Controllo sul termine generale | Conclusione |
+| --- | --- |
+| $a_n\not\to 0$ | La serie non converge. |
+| $a_n\to 0$ | Condizione necessaria soddisfatta. La convergenza resta da verificare. |
+| $a_{n+T}=a_n$ per un intero $T>0$ e almeno un termine è diverso da zero | Quel valore si ripete infinite volte, quindi $a_n\not\to 0$. |
+
+## Serie geometrica
+
+$$
+a_{n+1}=q\,a_n,\qquad
+q=\frac{a_{n+1}}{a_n}\quad (a_n\ne 0)
+$$
+
+La ragione $q$ è costante. Con $a_m\ne 0$ la serie converge se e solo se $\lvert q\rvert<1$.
+
+$$
+\boxed{\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}}
+\qquad \lvert q\rvert<1
+$$
+
+Uso $a_m$ all’indice di partenza e conservo il segno di $q$ nel denominatore.
+
+## Serie telescopica
+
+**Scarto di un indice** · Restano un termine iniziale e uno finale.
+
+$$
+\sum_{n=m}^{k}(b_n-b_{n+1})=b_m-b_{k+1}
+$$
+
+**Scarto di due indici** · Restano due termini iniziali e due finali.
+
+$$
+\sum_{n=m}^{k}(b_n-b_{n+2})
+=b_m+b_{m+1}-b_{k+1}-b_{k+2}
+$$
+
+Dopo le cancellazioni si calcola $\lim_{k\to+\infty}S_k$.
+
+| Identità usate negli esercizi | Formula |
+| --- | --- |
+| Logaritmi per $n\ge 2$ | $\displaystyle\frac{\log(1+1/n)}{\log(n+1)\log n}=\frac1{\log n}-\frac1{\log(n+1)}$ |
+| Fratti semplici per $n\ge 1$ | $\displaystyle\frac1{n(n+2)}=\frac12\left(\frac1n-\frac1{n+2}\right)$ |
+
+## Decimali periodici
+
+| Blocco | Valore | Numero di cifre |
+| --- | --- | --- |
+| Antiperiodo | $a$ | $r$ |
+| Periodo | $p$ | $s$ |
+
+Per la parte periodica uso $n=1$ come indice iniziale.
+
+$$
+a_n=\frac{p}{10^{r+ns}},\qquad
+a_1=\frac{p}{10^{r+s}},\qquad q=10^{-s}
+$$
+
+$$
+S_{\mathrm{per}}=\frac{p}{10^r(10^s-1)}
+$$
+
+Se la parte intera è zero, aggiungo la frazione dell’antiperiodo.
+
+$$
+\boxed{x=\frac{a}{10^r}+S_{\mathrm{per}}
+=\frac{a(10^s-1)+p}{10^r(10^s-1)}}
+$$

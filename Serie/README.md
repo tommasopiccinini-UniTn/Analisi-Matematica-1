@@ -1,6 +1,6 @@
 # Serie numeriche
 
-[Somme parziali](#1-somme-parziali) · [Serie geometriche](#2-serie-geometriche) · [Serie telescopiche](#3-serie-telescopiche)
+**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria)
 
 ## 1. Somme parziali
 
@@ -55,7 +55,7 @@ $$
 =\frac{2}{3}
 $$
 
-### Esercizi già svolti
+### Esercizi 1, 2 e 3
 
 | Serie | Primo termine | Ragione $q$ | Somma $S$ |
 | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ $$
 
 Rimangono il primo addendo della prima parentesi e l’ultimo della parentesi finale, **ciascuno con il proprio segno**. Per ottenere la somma della serie si calcola il limite di $S_k$.
 
-### Esempio svolto con i logaritmi
+### Esercizio 4 · Logaritmi
 
 $$
 \sum_{n=2}^{+\infty}
@@ -134,6 +134,129 @@ $$
 
 Qui $\log$ indica il logaritmo naturale. Vale $\log e=1$, mentre $\log_2 2=1$ usa la base $2$.
 
+### Esercizio 5 · Quando compaiono $n$ e $n+2$
+
+$$
+\frac{1}{n^2+2n}=\frac{1}{n(n+2)}
+=\frac12\left(\frac1n-\frac1{n+2}\right)
+$$
+
+Qui la frazione negativa della prima parentesi si cancella con la positiva della **terza**. Per esempio, nella somma fino a $k=3$ si cancellano solo le due frazioni con denominatore $3$ dentro le parentesi.
+
+$$
+S_3=\frac12\left[
+\left(1-\frac13\right)
++\left(\frac12-\frac14\right)
++\left(\frac13-\frac15\right)
+\right]
+$$
+
+Con uno scarto di due indici restano **due termini iniziali e due finali**. Se mi fermo a $k$, gli ultimi due denominatori sono $k+1$ e $k+2$.
+
+$$
+S_k=\frac12\left(1+\frac12-\frac1{k+1}-\frac1{k+2}\right)
+$$
+
+Entrambe le frazioni finali tendono a zero. Vanno conservate finché si scrive la somma parziale.
+
+$$
+\sum_{n=1}^{+\infty}\frac{1}{n^2+2n}
+=\lim_{k\to+\infty}S_k=\boxed{\frac34}
+$$
+
+## 4. Decimali periodici
+
+### Esercizio 6 · Dal numero periodico alla frazione
+
+Nel numero $0{,}1\overline{23}$ la cifra $1$ compare una volta sola. Il blocco $23$ si ripete ogni due posizioni.
+
+$$
+0{,}1\overline{23}=\frac1{10}
++\frac{23}{10^3}+\frac{23}{10^5}+\frac{23}{10^7}+\cdots
+$$
+
+| Parte | Valore del blocco | Numero di cifre |
+| --- | --- | --- |
+| Antiperiodo, prima della ripetizione | $a=1$ | $r=1$ |
+| Periodo, blocco che si ripete | $p=23$ | $s=2$ |
+
+La parte che precede la ripetizione resta **fuori dalla sommatoria**. Gli esponenti $3,5,7,\ldots$ crescono di due a ogni termine.
+
+$$
+x=\frac1{10}+\sum_{n=1}^{+\infty}\frac{23}{10^{2n+1}}
+$$
+
+Il primo termine della parte periodica è $a_1=23/10^3$. Per calcolare la ragione sostituisco $n$ con $n+1$ in tutto l’esponente. Ottengo $2(n+1)+1=2n+3$, quindi $q=1/10^2$.
+
+$$
+x=\frac1{10}+\frac{23/1000}{1-1/100}
+=\frac1{10}+\frac{23}{990}
+=\boxed{\frac{61}{495}}
+$$
+
+**Formula generale per un decimale con parte intera zero.** Il primo blocco periodico termina alla cifra $r+s$. Ogni ripetizione sposta il blocco di altre $s$ posizioni.
+
+$$
+a_n=\frac{p}{10^{r+ns}},\qquad
+a_1=\frac{p}{10^{r+s}},\qquad q=\frac1{10^s}
+$$
+
+$$
+S_{\mathrm{per}}=\frac{a_1}{1-q}
+=\frac{p}{10^r(10^s-1)}
+$$
+
+Aggiungo l’antiperiodo. Al numeratore il fattore $a$ moltiplica tutta la parentesi, quindi $a(10^s-1)=a\,10^s-a$.
+
+$$
+\boxed{x=\frac{a}{10^r}+S_{\mathrm{per}}
+=\frac{a(10^s-1)+p}{10^r(10^s-1)}}
+$$
+
+La frazione ha numeratore e denominatore interi, con denominatore positivo. Questo spiega perché un decimale periodico è razionale.
+
+## 5. Condizione necessaria
+
+Per studiare il **carattere** della serie esamino il comportamento delle somme parziali $S_k$. Un primo controllo riguarda il singolo termine $a_n$.
+
+$$
+\sum_{n=m}^{+\infty}a_n\ \text{converge}
+\quad\Longrightarrow\quad
+\lim_{n\to+\infty}a_n=0
+$$
+
+| Comportamento di $a_n$ | Che cosa posso concludere? |
+| --- | --- |
+| Tende a un valore diverso da zero, tende a infinito oppure oscilla senza limite | La serie non converge. |
+| Tende a zero | La condizione necessaria è soddisfatta. Per stabilire la convergenza occorre un’altra verifica. |
+
+### Esercizio 7 · Termine generale periodico
+
+[Appello del 15 luglio 2024, esercizio 1, seconda serie](../Prove/SOLUZIONI%2015-07-2024.pdf)
+
+$$
+a_n=(-1)^n\cos\left(\frac{n\pi}{4}\right)
+$$
+
+Il solo fattore $(-1)^n$ non basta per decidere. Guardo il prodotto. Quando l’indice aumenta di $8$, il coseno compie un giro completo e il fattore $(-1)^n$ mantiene il segno.
+
+$$
+\frac{(n+8)\pi}{4}=\frac{n\pi}{4}+2\pi,
+\qquad (-1)^{n+8}=(-1)^n
+$$
+
+Quindi $a_{n+8}=a_n$. Una successione periodica che assume almeno un valore diverso da zero lo ripete infinite volte. Qui accade, per esempio, agli indici $8,16,24,\ldots$. Il termine generale non tende a zero e la serie non converge.
+
+### Esercizio 8 · Da svolgere
+
+[Appello del 15 luglio 2024, esercizio 1, prima serie](../Prove/SOLUZIONI%2015-07-2024.pdf)
+
+Determinare se la serie converge e giustificare la risposta.
+
+$$
+\sum_{n=2}^{+\infty}\frac{1}{n\log n}
+$$
+
 ---
 
-**Materiale del corso** · [9 dicembre, definizione di serie ed esempi](../Lezioni/Lezione_20261209.pdf) · [10 dicembre, slide 31, primi tre esercizi](../Lezioni/Lezione_20261210.pdf) · [Seconda prova parziale, quesito 8](../Esercitazioni_Analisi_Matematica_1/2PROVETTA_soluzioni.pdf)
+**Materiale del corso** · [9 dicembre, serie numeriche](../Lezioni/Lezione_20261209.pdf) · [10 dicembre, slide 31](../Lezioni/Lezione_20261210.pdf) · [Seconda prova parziale, quesito 8](../Esercitazioni_Analisi_Matematica_1/2PROVETTA_soluzioni.pdf)
