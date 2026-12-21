@@ -1,6 +1,6 @@
 # Serie numeriche
 
-**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria)
+**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Criterio integrale](#7-criterio-integrale) · [Esercizio 8](#esercizio-8-in-corso)
 
 ## 1. Somme parziali
 
@@ -32,6 +32,8 @@ Una serie è **geometrica** se ogni termine si ottiene moltiplicando il preceden
 $$
 a_{n+1}=q\,a_n
 $$
+
+Posso riconoscere una serie geometrica dalla forma $a_n=Cq^n$ con $C$ e $q$ costanti. Per esempio, $3^{-n}=(1/3)^n$.
 
 | Che cosa cerco? | Come lo trovo? |
 | --- | --- |
@@ -247,7 +249,39 @@ $$
 
 Quindi $a_{n+8}=a_n$. Una successione periodica che assume almeno un valore diverso da zero lo ripete infinite volte. Qui accade, per esempio, agli indici $8,16,24,\ldots$. Il termine generale non tende a zero e la serie non converge.
 
-### Esercizio 8 · Da svolgere
+## 6. Criterio del rapporto
+
+**La ragione è costante?** In una serie geometrica il rapporto fra termini consecutivi, quando è definito, vale sempre lo stesso numero $q$. Se il rapporto varia con $n$, posso comunque studiarne il limite in valore assoluto.
+
+Se $a_n\ne 0$ da un certo indice in poi, considero il limite
+
+$$
+L=\lim_{n\to+\infty}\left|\frac{a_{n+1}}{a_n}\right|.
+$$
+
+| Valore di $L$ se il limite esiste | Conclusione |
+| --- | --- |
+| $L<1$ | La serie converge assolutamente. |
+| $L>1$, compreso $L=+\infty$ | La serie non converge. |
+| $L=1$ | Il criterio è inconcludente. |
+
+**Attenzione al caso limite.** Anche se ogni rapporto è minore di $1$ in valore assoluto, il limite può essere $1$. Per concludere che la serie converge con questo criterio deve valere $L<1$.
+
+## 7. Criterio integrale
+
+[Lezione del 15 dicembre, slide 64](../Lezioni/Lezione_20261215.pdf)
+
+Pongo $a_n=f(n)$. Nella formulazione delle slide, per $x\ge m$ la funzione $f$ è non negativa, decrescente e tende a zero per $x\to+\infty$. Sotto queste ipotesi la serie e l’integrale improprio hanno lo stesso carattere.
+
+$$
+\sum_{n=m}^{+\infty}f(n)\ \text{converge}
+\quad\Longleftrightarrow\quad
+\int_m^{+\infty}f(x)\,dx\ \text{converge}
+$$
+
+Se l’integrale diverge, anche la serie diverge. Quando convergono, la somma della serie e il valore dell’integrale possono essere diversi.
+
+## Esercizio 8 in corso
 
 [Appello del 15 luglio 2024, esercizio 1, prima serie](../Prove/SOLUZIONI%2015-07-2024.pdf)
 
@@ -257,6 +291,32 @@ $$
 \sum_{n=2}^{+\infty}\frac{1}{n\log n}
 $$
 
+**Condizione necessaria.** Poiché $n\log n\to+\infty$, il termine $a_n=1/(n\log n)$ tende a zero. La domanda sulla convergenza resta aperta.
+
+**Rapporto tra termini consecutivi.** Per $n\ge 2$ i termini sono positivi. Il rapporto varia con $n$, quindi la serie non è geometrica.
+
+$$
+\frac{a_{n+1}}{a_n}
+=\frac{n\log n}{(n+1)\log(n+1)}
+=\frac{n}{n+1}\cdot\frac{\log n}{\log(n+1)}
+$$
+
+I due fattori tendono a $1$ perché $n+1\sim n$ e $\log(n+1)\sim\log n$. Il fatto che $n$ cresca più velocemente di $\log n$ da solo non permette di eliminare un fattore da un prodotto.
+
+$$
+L=\lim_{n\to+\infty}\frac{n\log n}{(n+1)\log(n+1)}=1
+$$
+
+Il criterio del rapporto è **inconcludente**.
+
+**Punto di ripresa.** Per il criterio integrale abbiamo individuato la funzione
+
+$$
+f(x)=\frac{1}{x\log x},\qquad x\ge 2.
+$$
+
+È positiva e continua su questo intervallo. Resta da verificare la monotonia. Come si dimostra che $f$ è decrescente?
+
 ---
 
-**Materiale del corso** · [9 dicembre, serie numeriche](../Lezioni/Lezione_20261209.pdf) · [10 dicembre, slide 31](../Lezioni/Lezione_20261210.pdf) · [Seconda prova parziale, quesito 8](../Esercitazioni_Analisi_Matematica_1/2PROVETTA_soluzioni.pdf)
+**Materiale del corso** · [9 dicembre, serie numeriche](../Lezioni/Lezione_20261209.pdf) · [10 dicembre, slide 28 e 31](../Lezioni/Lezione_20261210.pdf) · [Seconda prova parziale, quesito 8](../Esercitazioni_Analisi_Matematica_1/2PROVETTA_soluzioni.pdf)

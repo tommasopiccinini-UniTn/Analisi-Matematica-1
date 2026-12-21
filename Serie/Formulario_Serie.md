@@ -19,6 +19,8 @@ La serie converge se il limite di $S_k$ esiste ed è finito.
 
 ## Serie geometrica
 
+Una serie con $a_n=Cq^n$ e $C,q$ costanti è geometrica.
+
 $$
 a_{n+1}=q\,a_n,\qquad
 q=\frac{a_{n+1}}{a_n}\quad (a_n\ne 0)
@@ -32,6 +34,34 @@ $$
 $$
 
 Uso $a_m$ all’indice di partenza e conservo il segno di $q$ nel denominatore.
+
+## Criterio del rapporto
+
+Si applica quando $a_n\ne 0$ da un certo indice in poi ed esiste il limite
+
+$$
+\boxed{L=\lim_{n\to+\infty}\left|\frac{a_{n+1}}{a_n}\right|}
+$$
+
+| Limite | Esito |
+| --- | --- |
+| $L<1$ | Convergenza assoluta |
+| $L>1$ o $L=+\infty$ | La serie non converge |
+| $L=1$ | Criterio inconcludente |
+
+Conta il limite. I rapporti possono essere tutti minori di $1$ in valore assoluto e tendere a $1$.
+
+## Criterio integrale
+
+Nella versione delle slide, $a_n=f(n)$ con $f$ non negativa e decrescente su $[m,+\infty)$ e $\lim_{x\to+\infty}f(x)=0$.
+
+$$
+\sum_{n=m}^{+\infty} f(n)\ \text{converge}
+\quad\Longleftrightarrow\quad
+\int_m^{+\infty} f(x)\,dx\ \text{converge}
+$$
+
+Serie e integrale convergono insieme oppure divergono entrambi a $+\infty$.
 
 ## Serie telescopica
 
