@@ -49,11 +49,11 @@ $$
 
 Nel primo esercizio il rapporto si semplifica per ogni $n\ge 1$.
 
-$
+$$
 \frac{a_{n+1}}{a_n}
 =\frac{2^{n+1}}{3^{n+2}}\cdot\frac{3^{n+1}}{2^n}
 =\frac{2}{3}
-$
+$$
 
 ### Esercizi già svolti
 
