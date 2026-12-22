@@ -9,7 +9,7 @@
 | Consegna | Cosa riconoscere | Criterio | Formula |
 | --- | --- | --- | --- |
 | **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](#serie-geometrica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ con $\lvert q\rvert<1$ |
-| **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](#serie-telescopica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(\tilde{a}_m-\tilde{a}_{n+1})$ |
+| **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](#serie-telescopica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(a_m-a_{n+1})$ |
 | **Studiare il carattere** | Polinomi, radici, termini dominanti | [Confronto asintotico](README.md#8-confronto-asintotico) | $\displaystyle\lim_{n\to+\infty}\frac{a_n}{b_n}$ |
 | **Studiare il carattere** | Fattoriali, esponenziali, potenze $n^n$ | [Rapporto](#criterio-del-rapporto) | $\displaystyle\lim_{n\to+\infty}\left\lvert\frac{a_{n+1}}{a_n}\right\rvert$ |
 | **Studiare il carattere** | Logaritmi al denominatore, primitive riconoscibili | [Integrale](#criterio-integrale) | $\displaystyle\int_m^{+\infty}f(x)\,dx$ |
@@ -76,18 +76,18 @@ Serie e integrale convergono insieme oppure divergono entrambi a $+\infty$.
 
 ## Serie telescopica
 
+Nella tabella $a$ ha due significati. A sinistra indica il termine originale della serie, a destra i termini che restano dopo le cancellazioni.
+
 **Scarto di un indice** · Restano un termine iniziale e uno finale.
 
 $$
-a_n=\tilde{a}_n-\tilde{a}_{n+1}\qquad\Longrightarrow\qquad
-\sum_{n=m}^{k}a_n=\tilde{a}_m-\tilde{a}_{k+1}
+\sum_{n=m}^{k}(a_n-a_{n+1})=a_m-a_{k+1}
 $$
 
 **Scarto di due indici** · Restano due termini iniziali e due finali.
 
 $$
-a_n=\tilde{a}_n-\tilde{a}_{n+2}\qquad\Longrightarrow\qquad
-\sum_{n=m}^{k}a_n=\tilde{a}_m+\tilde{a}_{m+1}-\tilde{a}_{k+1}-\tilde{a}_{k+2}
+\sum_{n=m}^{k}(a_n-a_{n+2})=a_m+a_{m+1}-a_{k+1}-a_{k+2}
 $$
 
 Dopo le cancellazioni si calcola $\lim_{k\to+\infty}S_k$.
