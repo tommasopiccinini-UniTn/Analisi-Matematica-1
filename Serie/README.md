@@ -1,6 +1,6 @@
 # Serie numeriche
 
-**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico) · [Armonica generalizzata](#9-serie-armonica-generalizzata)
+**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico) · [Armonica generalizzata](#9-serie-armonica-generalizzata) · [Convergenza assoluta, semplice e Leibniz](#10-convergenza-assoluta-semplice-e-criterio-di-leibniz)
 
 **Esercizi collegati** · [8. Criterio integrale](#esercizio-8) · [9. Confronto con la serie precedente](#esercizio-9)
 
@@ -275,7 +275,7 @@ $$
 
 **Attenzione al caso limite.** Anche se ogni rapporto è minore di $1$ in valore assoluto, il limite può essere $1$. Per concludere che la serie converge con questo criterio deve valere $L<1$.
 
-**Convergenza assoluta.** Se converge $\sum \lvert a_n\rvert$, converge anche $\sum a_n$. Se invece converge $\sum a_n$ ma diverge $\sum \lvert a_n\rvert$, la convergenza è semplice ma non assoluta.
+Se $L<1$, la serie converge anche con i segni originali. Vedi [convergenza assoluta e semplice](#10-convergenza-assoluta-semplice-e-criterio-di-leibniz).
 
 ## 7. Criterio integrale
 
@@ -443,6 +443,41 @@ Per $b\to+\infty$, se $p>1$ l’esponente $1-p$ è negativo, quindi $b^{1-p}\to0
 Per $p\le 0$ basta la [condizione necessaria](#5-condizione-necessaria). Il termine $1/n^p$ non tende a zero e la serie a termini positivi diverge.
 
 Se il termine positivo è più complicato ma $a_n\sim 1/n^p$, il [confronto asintotico](#8-confronto-asintotico) dà lo stesso risultato.
+
+## 10. Convergenza assoluta, semplice e criterio di Leibniz
+
+Per la **convergenza semplice** studio la serie originale $\sum a_n$, mantenendo i segni. Per la **convergenza assoluta** studio $\sum \lvert a_n\rvert$.
+
+**Quando posso fermarmi?** Se la serie dei valori assoluti converge, anche la serie originale converge. Se la serie dei valori assoluti diverge, devo ancora stabilire che cosa succede con i segni originali.
+
+| Serie dei valori assoluti $\sum \lvert a_n\rvert$ | Serie originale $\sum a_n$ | Conclusione |
+| --- | --- | --- |
+| Converge | Converge automaticamente | Convergenza assoluta |
+| Diverge | Converge | Convergenza solo semplice |
+| Diverge | Non converge | Nessuna convergenza |
+
+### Criterio di Leibniz
+
+Per una serie a segni alterni scrivo
+
+$$
+a_n=(-1)^n b_n,\qquad b_n=\lvert a_n\rvert\ge 0.
+$$
+
+La stessa regola vale con il fattore $(-1)^{n+1}$.
+
+**Quando studio la serie e quando studio la successione?**
+
+| Obiettivo | Che cosa studio | Che cosa verifico |
+| --- | --- | --- |
+| Convergenza assoluta | La serie $\sum b_n$ | La somma è finita? |
+| Applicare Leibniz alla serie originale | La successione $b_n$ | $b_n\to 0$ e $b_{n+1}\le b_n$ da un certo indice in poi? |
+
+Se entrambe le condizioni di Leibniz sono soddisfatte, **la serie a segni alterni converge**. Le somme parziali di indice pari e quelle di indice dispari si avvicinano allo stesso valore. La distanza fra due somme parziali consecutive è $\lvert S_{n+1}-S_n\rvert=b_{n+1}$ e tende a zero.
+
+Se $b_n\not\to 0$, la serie non converge per la [condizione necessaria](#5-condizione-necessaria). Se $b_n\to 0$ ma manca la monotonia, Leibniz non dà una risposta.
+
+Il limite $b_n\to 0$ riguarda il singolo termine. La somma della serie è il limite delle [somme parziali](#1-somme-parziali) e può essere diversa da zero.
 
 ---
 
