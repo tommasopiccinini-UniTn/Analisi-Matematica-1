@@ -2,6 +2,19 @@
 
 [Appunti ed esercizi](README.md) · $m$ è il primo indice, $n$ scorre, $k$ è l’ultimo indice incluso.
 
+## Schema mentale per l’esame
+
+**Controllo preliminare.** Se il termine generale non tende a $0$, la serie non converge. Se tende a $0$, scegli il criterio in base alla consegna e alla forma della serie.
+
+| Consegna | Cosa riconoscere | Criterio | Formula |
+| --- | --- | --- | --- |
+| **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](#serie-geometrica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ con $\lvert q\rvert<1$ |
+| **Calcolare la somma** | Fratti semplici, differenze di termini consecutivi | [Telescopica](#serie-telescopica) | $\displaystyle\sum_{n=m}^{+\infty}(a_n-a_{n+1})=\lim_{n\to+\infty}(a_m-a_{n+1})$ |
+| **Studiare il carattere** | Polinomi, radici, termini dominanti | [Confronto asintotico](README.md#8-confronto-asintotico) | $\displaystyle\lim_{n\to+\infty}\frac{a_n}{b_n}$ |
+| **Studiare il carattere** | Fattoriali, esponenziali, potenze $n^n$ | [Rapporto](#criterio-del-rapporto) | $\displaystyle\lim_{n\to+\infty}\left\lvert\frac{a_{n+1}}{a_n}\right\rvert$ |
+| **Studiare il carattere** | Logaritmi al denominatore, primitive riconoscibili | [Integrale](#criterio-integrale) | $\displaystyle\int_m^{+\infty}f(x)\,dx$ |
+| **Studiare la convergenza assoluta** | Segni alterni, fattore $(-1)^n$ | Valore assoluto e criteri precedenti | $\displaystyle\sum_{n=m}^{+\infty}\lvert a_n\rvert$ |
+
 ## Somme parziali e convergenza
 
 $$
