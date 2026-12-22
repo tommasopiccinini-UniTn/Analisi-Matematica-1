@@ -86,6 +86,12 @@ $$
 
 Rimangono il primo addendo della prima parentesi e l’ultimo della parentesi finale, **ciascuno con il proprio segno**. Per ottenere la somma della serie si calcola il limite di $S_k$.
 
+Nella tabella del [formulario](Formulario_Serie.md) la lettera $a$ indica l’addendo originale a sinistra dell’uguale e i termini della scomposizione a destra. Se i termini della scomposizione hanno **due indici di scarto**, vale
+
+$$
+\sum_{n=m}^{k}(a_n-a_{n+2})=a_m+a_{m+1}-a_{k+1}-a_{k+2}
+$$
+
 ### Esercizio 4 · Logaritmi
 
 $$
