@@ -7,10 +7,10 @@
 | Consegna | Cosa riconoscere | Criterio | Formula |
 | --- | --- | --- | --- |
 | **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](README.md#2-serie-geometriche) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ con $\lvert q\rvert<1$ |
-| **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](#serie-telescopica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(a_m-a_{n+1})$ |
+| **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](README.md#3-serie-telescopiche) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(a_m-a_{n+1})$ |
 | **Studiare il carattere** | Polinomi, radici, termini dominanti | [Confronto asintotico](README.md#8-confronto-asintotico) | $\displaystyle\lim_{n\to+\infty}\frac{a_n}{b_n}$ |
 | **Studiare il carattere** | Fattoriali, esponenziali, potenze $n^n$ | [Rapporto](#criterio-del-rapporto) | $\displaystyle\lim_{n\to+\infty}\left\lvert\frac{a_{n+1}}{a_n}\right\rvert$ |
-| **Studiare il carattere** | Logaritmi al denominatore, primitive riconoscibili | [Integrale](#criterio-integrale) | $\displaystyle\int_m^{+\infty}f(x)\,dx$ |
+| **Studiare il carattere** | Logaritmi al denominatore, primitive riconoscibili | [Integrale](README.md#7-criterio-integrale) | $\displaystyle\int_m^{+\infty}f(x)\,dx$ |
 | **Studiare la convergenza assoluta** | Segni alterni, fattore $(-1)^n$ | Valore assoluto e criteri precedenti | $\displaystyle\sum_{n=m}^{+\infty}\lvert a_n\rvert$ |
 
 ## Criterio del rapporto
@@ -26,63 +26,3 @@ $$
 Nella tabella $b,c>0$, $k$ è un intero positivo e $\alpha,\beta$ sono reali.
 
 Conta il limite. I rapporti possono essere tutti minori di $1$ in valore assoluto e tendere a $1$.
-
-## Criterio integrale
-
-Nella versione delle slide, $a_n=f(n)$ con $f$ non negativa e decrescente su $[m,+\infty)$ e $\lim_{x\to+\infty}f(x)=0$.
-
-$$
-\sum_{n=m}^{+\infty} f(n)\ \text{converge}
-\quad\Longleftrightarrow\quad
-\int_m^{+\infty} f(x)\,dx\ \text{converge}
-$$
-
-Serie e integrale convergono insieme oppure divergono entrambi a $+\infty$.
-
-## Serie telescopica
-
-Nella tabella $a$ ha due significati. A sinistra indica il termine originale della serie, a destra i termini che restano dopo le cancellazioni.
-
-**Scarto di un indice** · Restano un termine iniziale e uno finale.
-
-$$
-\sum_{n=m}^{k}(a_n-a_{n+1})=a_m-a_{k+1}
-$$
-
-**Scarto di due indici** · Restano due termini iniziali e due finali.
-
-$$
-\sum_{n=m}^{k}(a_n-a_{n+2})=a_m+a_{m+1}-a_{k+1}-a_{k+2}
-$$
-
-Dopo le cancellazioni si calcola $\lim_{k\to+\infty}S_k$.
-
-| Identità usate negli esercizi | Formula |
-| --- | --- |
-| Logaritmi per $n\ge 2$ | $\displaystyle\frac{\log(1+1/n)}{\log(n+1)\log n}=\frac1{\log n}-\frac1{\log(n+1)}$ |
-| Fratti semplici per $n\ge 1$ | $\displaystyle\frac1{n(n+2)}=\frac12\left(\frac1n-\frac1{n+2}\right)$ |
-
-## Decimali periodici
-
-| Blocco | Valore | Numero di cifre |
-| --- | --- | --- |
-| Antiperiodo | $a$ | $r$ |
-| Periodo | $p$ | $s$ |
-
-Per la parte periodica uso $n=1$ come indice iniziale.
-
-$$
-a_n=\frac{p}{10^{r+ns}},\qquad
-a_1=\frac{p}{10^{r+s}},\qquad q=10^{-s}
-$$
-
-$$
-S_{\mathrm{per}}=\frac{p}{10^r(10^s-1)}
-$$
-
-Se la parte intera è zero, aggiungo la frazione dell’antiperiodo.
-
-$$
-\boxed{x=\frac{a}{10^r}+S_{\mathrm{per}}
-=\frac{a(10^s-1)+p}{10^r(10^s-1)}}
-$$
