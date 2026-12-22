@@ -448,6 +448,14 @@ Se il termine positivo è più complicato ma $a_n\sim 1/n^p$, il [confronto asin
 
 Per la **convergenza semplice** studio la serie originale $\sum a_n$, mantenendo i segni. Per la **convergenza assoluta** studio $\sum \lvert a_n\rvert$.
 
+### Quando usare il valore assoluto
+
+| Che cosa riconosco? | Come procedo? |
+| --- | --- |
+| La consegna chiede se la convergenza è assoluta o solo semplice. | Inizio da $\sum \lvert a_n\rvert$. |
+| Il termine $a_n$ cambia segno, per esempio per un fattore $(-1)^n$, $\sin n$ o $\cos n$. | Posso provare il valore assoluto se semplifica lo studio. Per esempio, $\lvert(-1)^n\rvert=1$ e $\lvert\sin n\rvert,\lvert\cos n\rvert\le 1$. |
+| I termini sono già non negativi. | Studio direttamente $\sum a_n$ perché $\lvert a_n\rvert=a_n$. |
+
 **Quando posso fermarmi?** Se la serie dei valori assoluti converge, anche la serie originale converge. Se la serie dei valori assoluti diverge, devo ancora stabilire che cosa succede con i segni originali.
 
 | Serie dei valori assoluti $\sum \lvert a_n\rvert$ | Serie originale $\sum a_n$ | Conclusione |
