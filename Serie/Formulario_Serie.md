@@ -9,7 +9,7 @@
 | Consegna | Cosa riconoscere | Criterio | Formula |
 | --- | --- | --- | --- |
 | **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](#serie-geometrica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ con $\lvert q\rvert<1$ |
-| **Calcolare la somma** | Fratti semplici, differenze di termini consecutivi | [Telescopica](#serie-telescopica) | $\displaystyle\sum_{n=m}^{+\infty}(a_n-a_{n+1})=\lim_{n\to+\infty}(a_m-a_{n+1})$ |
+| **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](#serie-telescopica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(A_m-A_{n+1})$ |
 | **Studiare il carattere** | Polinomi, radici, termini dominanti | [Confronto asintotico](README.md#8-confronto-asintotico) | $\displaystyle\lim_{n\to+\infty}\frac{a_n}{b_n}$ |
 | **Studiare il carattere** | Fattoriali, esponenziali, potenze $n^n$ | [Rapporto](#criterio-del-rapporto) | $\displaystyle\lim_{n\to+\infty}\left\lvert\frac{a_{n+1}}{a_n}\right\rvert$ |
 | **Studiare il carattere** | Logaritmi al denominatore, primitive riconoscibili | [Integrale](#criterio-integrale) | $\displaystyle\int_m^{+\infty}f(x)\,dx$ |
@@ -79,14 +79,15 @@ Serie e integrale convergono insieme oppure divergono entrambi a $+\infty$.
 **Scarto di un indice** · Restano un termine iniziale e uno finale.
 
 $$
-\sum_{n=m}^{k}(b_n-b_{n+1})=b_m-b_{k+1}
+a_n=A_n-A_{n+1}\qquad\Longrightarrow\qquad
+\sum_{n=m}^{k}a_n=A_m-A_{k+1}
 $$
 
 **Scarto di due indici** · Restano due termini iniziali e due finali.
 
 $$
-\sum_{n=m}^{k}(b_n-b_{n+2})
-=b_m+b_{m+1}-b_{k+1}-b_{k+2}
+a_n=A_n-A_{n+2}\qquad\Longrightarrow\qquad
+\sum_{n=m}^{k}a_n=A_m+A_{m+1}-A_{k+1}-A_{k+2}
 $$
 
 Dopo le cancellazioni si calcola $\lim_{k\to+\infty}S_k$.
