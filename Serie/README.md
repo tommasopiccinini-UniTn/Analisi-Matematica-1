@@ -1,6 +1,8 @@
 # Serie numeriche
 
-**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Criterio integrale](#7-criterio-integrale) · [Esercizio 8](#esercizio-8-in-corso)
+**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico)
+
+**Esercizi collegati** · [8. Criterio integrale](#esercizio-8) · [9. Confronto con la serie precedente](#esercizio-9)
 
 ## 1. Somme parziali
 
@@ -267,11 +269,21 @@ $$
 
 **Attenzione al caso limite.** Anche se ogni rapporto è minore di $1$ in valore assoluto, il limite può essere $1$. Per concludere che la serie converge con questo criterio deve valere $L<1$.
 
+**Convergenza assoluta.** Se converge $\sum \lvert a_n\rvert$, converge anche $\sum a_n$. Se invece converge $\sum a_n$ ma diverge $\sum \lvert a_n\rvert$, la convergenza è semplice ma non assoluta.
+
 ## 7. Criterio integrale
 
 [Lezione del 15 dicembre, slide 64](../Lezioni/Lezione_20261215.pdf)
 
-Pongo $a_n=f(n)$. Nella formulazione delle slide, per $x\ge m$ la funzione $f$ è non negativa, decrescente e tende a zero per $x\to+\infty$. Sotto queste ipotesi la serie e l’integrale improprio hanno lo stesso carattere.
+Scelgo una funzione $f$ tale che $f(n)=a_n$. Da un certo indice $m$ in poi verifico le tre ipotesi delle slide.
+
+| Ipotesi | Controllo |
+| --- | --- |
+| Non negativa | $f(x)\ge 0$ per $x\ge m$ |
+| Decrescente | Se $f$ è derivabile, basta verificare che $f'(x)\le 0$ sull’intervallo. |
+| Infinitesima | $\displaystyle\lim_{x\to+\infty}f(x)=0$ |
+
+Sotto queste ipotesi la serie e l’integrale improprio hanno lo stesso carattere.
 
 $$
 \sum_{n=m}^{+\infty}f(n)\ \text{converge}
@@ -281,7 +293,7 @@ $$
 
 Se l’integrale diverge, anche la serie diverge. Quando convergono, la somma della serie e il valore dell’integrale possono essere diversi.
 
-## Esercizio 8 in corso
+### Esercizio 8
 
 [Appello del 15 luglio 2024, esercizio 1, prima serie](../Prove/SOLUZIONI%2015-07-2024.pdf)
 
@@ -309,14 +321,85 @@ $$
 
 Il criterio del rapporto è **inconcludente**.
 
-**Punto di ripresa.** Per il criterio integrale abbiamo individuato la funzione
+**Criterio integrale.** Per $x\ge 2$ considero $f(x)=1/(x\log x)$. È positiva perché $x$ e $\log x$ sono positivi e tende a zero perché $x\log x\to+\infty$. Per verificare la monotonia derivo il denominatore e poi il reciproco.
 
 $$
-f(x)=\frac{1}{x\log x},\qquad x\ge 2.
+(x\log x)'=\log x+1,\qquad
+f'(x)=-\frac{\log x+1}{(x\log x)^2}<0
 $$
 
-È positiva e continua su questo intervallo. Resta da verificare la monotonia. Come si dimostra che $f$ è decrescente?
+Le tre ipotesi sono soddisfatte. Nell’integrale riconosco la derivata di $\log x$ al numeratore.
+
+$$
+\frac{1}{x\log x}=\frac{1/x}{\log x},
+\qquad F(x)=\log(\log x)
+$$
+
+$$
+\int_2^{+\infty}\frac{dx}{x\log x}
+=\lim_{b\to+\infty}\bigl[\log(\log b)-\log(\log 2)\bigr]
+=+\infty
+$$
+
+Il valore $F(2)=\log(\log 2)$ è una costante finita, circa $-0{,}3665$. È $F(b)$ a tendere a $+\infty$ quando $b\to+\infty$.
+
+**Conclusione.** Per il criterio integrale la serie diverge a $+\infty$.
+
+$$
+\boxed{\sum_{n=2}^{+\infty}\frac{1}{n\log n}=+\infty}
+$$
+
+## 8. Confronto asintotico
+
+[Lezione del 10 dicembre, slide 23–25](../Lezioni/Lezione_20261210.pdf)
+
+**Quando posso tenere solo i termini dominanti?** Per una serie a termini positivi, cerco un’espressione più semplice e verifico che il rapporto tra il termine originale e quello semplificato tenda a un numero positivo e finito.
+
+- $a_n$ è il termine della serie data.
+- $b_n$ è il termine della serie che scelgo per il confronto.
+
+Se $a_n,b_n>0$ da un certo indice in poi e
+
+$$
+\boxed{\lim_{n\to+\infty}\frac{a_n}{b_n}=L,\qquad 0<L<+\infty}
+$$
+
+allora $\sum a_n$ e $\sum b_n$ hanno **lo stesso carattere**. Se una converge, converge anche l’altra. Se una diverge a $+\infty$, diverge anche l’altra. In caso di convergenza le somme possono essere diverse.
+
+Quando $L=1$, i termini sono **asintoticamente equivalenti** e scrivo $a_n\sim b_n$.
+
+| Criterio | Che cosa confronto? | Se il limite vale $1$ |
+| --- | --- | --- |
+| Criterio del rapporto | $\lvert a_{n+1}/a_n\rvert$ tra termini consecutivi della stessa serie | Nessuna conclusione |
+| Confronto asintotico | $a_n/b_n$ tra termini di due serie allo stesso indice | Le due serie hanno lo stesso carattere |
+
+### Esercizio 9
+
+[Appello del 5 settembre 2024, esercizio 1, prima serie](../Prove/SOLUZIONI%2005-09-2024.pdf)
+
+$$
+\sum_{n=2}^{+\infty}\frac{n^3+\arctan(n)}{n^4\log n}
+$$
+
+**Scelta della serie di confronto.** Al numeratore domina $n^3$ perché $\arctan(n)\to\pi/2$. Semplificando le potenze di $n$ riconosco la serie dell’[esercizio 8](#esercizio-8).
+
+$$
+a_n=\frac{n^3+\arctan(n)}{n^4\log n},
+\qquad
+b_n=\frac{n^3}{n^4\log n}=\frac{1}{n\log n}
+$$
+
+**Verifica.** Entrambi i termini sono positivi per $n\ge 2$ e
+
+$$
+\frac{a_n}{b_n}
+=\frac{n^3+\arctan(n)}{n^3}
+=1+\frac{\arctan(n)}{n^3}
+\longrightarrow 1.
+$$
+
+**Come si combinano i due criteri?** Il confronto asintotico permette di passare da $\sum a_n$ a $\sum b_n$. Il criterio integrale ha già stabilito nell’esercizio 8 che $\sum b_n$ diverge a $+\infty$. Quindi anche la serie originale diverge a $+\infty$.
 
 ---
 
-**Materiale del corso** · [9 dicembre, serie numeriche](../Lezioni/Lezione_20261209.pdf) · [10 dicembre, slide 28 e 31](../Lezioni/Lezione_20261210.pdf) · [Seconda prova parziale, quesito 8](../Esercitazioni_Analisi_Matematica_1/2PROVETTA_soluzioni.pdf)
+**Materiale del corso** · [9 dicembre, serie numeriche](../Lezioni/Lezione_20261209.pdf) · [10 dicembre, slide 23–25, 28, 31 e 34](../Lezioni/Lezione_20261210.pdf) · [Seconda prova parziale, quesito 8](../Esercitazioni_Analisi_Matematica_1/2PROVETTA_soluzioni.pdf)
