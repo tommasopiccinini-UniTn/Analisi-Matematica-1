@@ -8,45 +8,12 @@
 
 | Consegna | Cosa riconoscere | Criterio | Formula |
 | --- | --- | --- | --- |
-| **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](#serie-geometrica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ con $\lvert q\rvert<1$ |
+| **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](README.md#2-serie-geometriche) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ con $\lvert q\rvert<1$ |
 | **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](#serie-telescopica) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(a_m-a_{n+1})$ |
 | **Studiare il carattere** | Polinomi, radici, termini dominanti | [Confronto asintotico](README.md#8-confronto-asintotico) | $\displaystyle\lim_{n\to+\infty}\frac{a_n}{b_n}$ |
 | **Studiare il carattere** | Fattoriali, esponenziali, potenze $n^n$ | [Rapporto](#criterio-del-rapporto) | $\displaystyle\lim_{n\to+\infty}\left\lvert\frac{a_{n+1}}{a_n}\right\rvert$ |
 | **Studiare il carattere** | Logaritmi al denominatore, primitive riconoscibili | [Integrale](#criterio-integrale) | $\displaystyle\int_m^{+\infty}f(x)\,dx$ |
 | **Studiare la convergenza assoluta** | Segni alterni, fattore $(-1)^n$ | Valore assoluto e criteri precedenti | $\displaystyle\sum_{n=m}^{+\infty}\lvert a_n\rvert$ |
-
-## Somme parziali e convergenza
-
-$$
-S_k=\sum_{n=m}^{k}a_n,\qquad
-S=\lim_{k\to+\infty}S_k
-$$
-
-La serie converge se il limite di $S_k$ esiste ed è finito.
-
-| Controllo sul termine generale | Conclusione |
-| --- | --- |
-| $a_n\not\to 0$ | La serie non converge. |
-| $a_n\to 0$ | Condizione necessaria soddisfatta. La convergenza resta da verificare. |
-| $a_{n+T}=a_n$ per un intero $T>0$ e almeno un termine è diverso da zero | Quel valore si ripete infinite volte, quindi $a_n\not\to 0$. |
-
-## Serie geometrica
-
-Una serie con $a_n=Cq^n$ e $C,q$ costanti è geometrica.
-
-$$
-a_{n+1}=q\,a_n,\qquad
-q=\frac{a_{n+1}}{a_n}\quad (a_n\ne 0)
-$$
-
-La ragione $q$ è costante. Con $a_m\ne 0$ la serie converge se e solo se $\lvert q\rvert<1$.
-
-$$
-\boxed{\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}}
-\qquad \lvert q\rvert<1
-$$
-
-Uso $a_m$ all’indice di partenza e conservo il segno di $q$ nel denominatore.
 
 ## Criterio del rapporto
 
