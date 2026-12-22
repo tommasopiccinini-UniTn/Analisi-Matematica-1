@@ -43,11 +43,9 @@ $$
 \boxed{L=\lim_{n\to+\infty}\left|\frac{a_{n+1}}{a_n}\right|}
 $$
 
-| Limite | Esito |
-| --- | --- |
-| $L<1$ | Convergenza assoluta |
-| $L>1$ o $L=+\infty$ | La serie non converge |
-| $L=1$ | Criterio inconcludente |
+<a href="./Criterio_del_rapporto_39_casi.pdf"><img src="./Criterio_del_rapporto_39_casi.png" width="420" alt="39 casi del criterio del rapporto. Ogni coppia di colonne mostra il termine e il limite L. Apri la tabella in PDF."></a>
+
+Nella tabella $b,c>0$, $k$ è un intero positivo e $\alpha,\beta$ sono reali.
 
 Conta il limite. I rapporti possono essere tutti minori di $1$ in valore assoluto e tendere a $1$.
 
