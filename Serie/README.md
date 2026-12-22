@@ -273,9 +273,28 @@ $$
 | $L>1$, compreso $L=+\infty$ | La serie non converge. |
 | $L=1$ | Il criterio è inconcludente. |
 
+**Perché con $L>1$ scrivo «non converge»?** Il rapporto in valore assoluto dà $\lvert a_n\rvert\to+\infty$, quindi il termine generale non tende a zero. Manca la [condizione necessaria](#5-condizione-necessaria).
+
+Per distinguere i casi guardo le somme parziali $S_k=\sum_{n=m}^{k}a_n$.
+
+| Comportamento di $S_k$ | Carattere della serie |
+| --- | --- |
+| $S_k\to+\infty$ oppure $S_k\to-\infty$ | Divergente a $+\infty$ oppure a $-\infty$ |
+| $S_k$ oscilla senza avere limite | Indeterminata (oscillante) |
+
+Il criterio del rapporto da solo non distingue questi casi. Se $L>1$ e i termini sono tutti positivi da un certo indice in poi, posso concludere che $S_k\to+\infty$. Se sono tutti negativi da un certo indice in poi, $S_k\to-\infty$.
+
 **Attenzione al caso limite.** Anche se ogni rapporto è minore di $1$ in valore assoluto, il limite può essere $1$. Per concludere che la serie converge con questo criterio deve valere $L<1$.
 
 Se $L<1$, la serie converge anche con i segni originali. Vedi [convergenza assoluta e semplice](#10-convergenza-assoluta-semplice-e-criterio-di-leibniz).
+
+**Serie con parametro.** Tengo $x$ fisso mentre $n\to+\infty$ e calcolo
+
+$$
+L(x)=\lim_{n\to+\infty}\left|\frac{a_{n+1}(x)}{a_n(x)}\right|.
+$$
+
+Cerco i valori di $x$ per cui $L(x)<1$ (convergenza assoluta) e quelli per cui $L(x)>1$ (non convergenza). Studio separatamente i valori per cui $L(x)=1$ e quelli esclusi dal calcolo del rapporto.
 
 ## 7. Criterio integrale
 
