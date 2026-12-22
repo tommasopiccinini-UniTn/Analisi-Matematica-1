@@ -1,6 +1,6 @@
 # Serie numeriche
 
-**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico)
+**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico) · [Armonica generalizzata](#9-serie-armonica-generalizzata)
 
 **Esercizi collegati** · [8. Criterio integrale](#esercizio-8) · [9. Confronto con la serie precedente](#esercizio-9)
 
@@ -405,6 +405,44 @@ $$
 $$
 
 **Come si combinano i due criteri?** Il confronto asintotico permette di passare da $\sum a_n$ a $\sum b_n$. Il criterio integrale ha già stabilito nell’esercizio 8 che $\sum b_n$ diverge a $+\infty$. Quindi anche la serie originale diverge a $+\infty$.
+
+## 9. Serie armonica generalizzata
+
+La riconosco quando il termine è $a_n=1/n^p$ con $p$ costante. Per decidere se la serie converge, confronto **l’esponente $p$ con $1$**.
+
+$$
+\sum_{n=1}^{+\infty}\frac{1}{n^p}
+$$
+
+| Esponente | Conclusione |
+| --- | --- |
+| $p>1$ | La serie converge. |
+| $p=1$ | È la **serie armonica**. Diverge a $+\infty$. |
+| $p<1$ | La serie diverge a $+\infty$. |
+
+**Perché il limite del termine non basta?** Sia $1/n$ sia $1/n^2$ tendono a zero. Cambia il comportamento delle somme parziali.
+
+$$
+\sum_{n=1}^{+\infty}\frac{1}{n}=+\infty
+\qquad\qquad
+\sum_{n=1}^{+\infty}\frac{1}{n^2}<+\infty
+$$
+
+**Perché la soglia è $1$?** Per $p>0$, la funzione $f(x)=1/x^p$ è positiva, decrescente e tende a zero. Posso usare il [criterio integrale](#7-criterio-integrale).
+
+$$
+\int_1^b \frac{dx}{x^p}=
+\begin{cases}
+\displaystyle\frac{b^{1-p}-1}{1-p} & p\ne 1,\\
+\log b & p=1.
+\end{cases}
+$$
+
+Per $b\to+\infty$, se $p>1$ l’esponente $1-p$ è negativo, quindi $b^{1-p}\to0$ e l’integrale ha limite finito. Se $0<p<1$, la potenza cresce all’infinito. Per $p=1$ cresce all’infinito il logaritmo.
+
+Per $p\le 0$ basta la [condizione necessaria](#5-condizione-necessaria). Il termine $1/n^p$ non tende a zero e la serie a termini positivi diverge.
+
+Se il termine positivo è più complicato ma $a_n\sim 1/n^p$, il [confronto asintotico](#8-confronto-asintotico) dà lo stesso risultato.
 
 ---
 
