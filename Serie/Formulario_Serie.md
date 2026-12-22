@@ -1,10 +1,8 @@
 # Serie · Formulario
 
-[Appunti ed esercizi](README.md) · $m$ è il primo indice, $n$ scorre, $k$ è l’ultimo indice incluso.
+[Appunti ed esercizi](README.md)
 
 ## Schema mentale per l’esame
-
-**Controllo preliminare.** Se il termine generale non tende a $0$, la serie non converge. Se tende a $0$, scegli il criterio in base alla consegna e alla forma della serie.
 
 | Consegna | Cosa riconoscere | Criterio | Formula |
 | --- | --- | --- | --- |
