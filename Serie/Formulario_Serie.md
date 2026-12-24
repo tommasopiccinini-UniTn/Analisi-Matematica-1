@@ -2,6 +2,46 @@
 
 [Appunti ed esercizi](README.md)
 
+## Percorso passo per passo
+
+**A · Quale criterio** (serie a termini positivi, in ordine)
+
+| Passo | Cosa vedo in $a_n$ | Criterio |
+| --- | --- | --- |
+| 0 | $a_n\not\to0$ | Condizione necessaria → **non converge** |
+| 1 | Esponenziali $b^n$, $n^n$, tutto alla $n$ | **Radice** |
+| 1 | Fattoriali $n!$, $(3n)!$ | **Rapporto** |
+| 2 | Potenze, radici, polinomi, Taylor: $a_n\sim\frac{c}{n^p}$ | **Confronto asintotico**: $p>1$ converge, $p\le1$ diverge |
+| 3 | $\sin n$, $\cos n$ (argomento $n$), log con $p\ne1$ | **Confronto semplice** (riquadro C) |
+| 4 | Log al denominatore con $p=1$: $\frac{1}{n\log n}$ | **Criterio integrale** |
+
+**B · Segni alterni** $\sum(-1)^n b_n$, $b_n\ge0$
+
+| Passo | Cosa fai | Esito |
+| --- | --- | --- |
+| 1 | Assoluta: $\lvert a_n\rvert=b_n$, studio $\sum b_n$ con il riquadro A | Converge → **converge assolutamente** (e semplicemente). Fine. |
+| 2 | Se $\sum b_n$ diverge → **Leibniz** su $b_n$: <br> (i) $b_n\to0$ (limite) <br> (ii) $b_n$ decrescente da un certo indice: $f'(x)<0$ con $x$ reale, oppure $b_{n+1}\le b_n$ | Valgono entrambe → **converge semplicemente, non assolutamente** |
+| ⚠️ | Leibniz guarda $b_n$, senza $(-1)^n$ | $b_n\not\to0$ → non converge |
+
+**C · Confronto semplice** ($a_n\ge0$, da un certo indice)
+
+| Passo | Cosa fai |
+| --- | --- |
+| 1 | Controllo $a_n\ge0$ (altrimenti lavoro su $\lvert a_n\rvert$) |
+| 2 | **Previsione**: tolgo log e funzioni limitate, leggo $p$ in $\frac{1}{n^p}$ |
+| 3 | $p>1$ → cerco $b_n$ **più grande** e convergente: $a_n\le b_n$ <br> $p\le1$ → cerco $b_n$ **più piccola** e divergente: $b_n\le a_n$ |
+| 4 | Dimostro la disuguaglianza (trasformo fino a una cosa vera) |
+| 5 | Concludo citando il criterio del confronto |
+
+| Disuguaglianze tipiche | Esempio |
+| --- | --- |
+| $\lvert\sin n\rvert\le1$, $\lvert\cos n\rvert\le1$ | $\frac{\lvert\sin n\rvert}{2^{n/2}}\le\frac{1}{2^{n/2}}$ → converge |
+| $\log n\ge1$ per $n\ge3$ | $\frac{\log n}{n}\ge\frac1n$ → diverge |
+| $\log n\le n$ | $\frac{1}{\log n}\ge\frac1n$ → diverge |
+| Togliere o maggiorare un pezzo | $\frac{1}{n-\sqrt n}>\frac1n$ → diverge |
+
+⚠️ Più grande e divergente, oppure più piccola e convergente → **nessuna conclusione**.
+
 ## Schema mentale per l’esame
 
 | Consegna | Cosa riconoscere | Criterio | Formula | Quando puoi concludere |
