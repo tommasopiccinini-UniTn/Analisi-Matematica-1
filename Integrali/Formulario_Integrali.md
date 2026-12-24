@@ -48,5 +48,6 @@ Versione essenziale. La spiegazione completa è in [Integrali.md](Integrali.md).
 | :--- | :--- |
 | **Valore** | $\int_a^bf=F(b)-F(a)$ · additività $\int_a^b=\int_a^c+\int_c^b$ |
 | **TFC** | $\frac d{dx}\int_{\alpha(x)}^{\beta(x)}f(t)\thinspace dt=f(\beta)\thinspace\beta'-f(\alpha)\thinspace\alpha'$ |
+| **Intervallo che si stringe** (limiti, serie) | estremi → un punto $c$ (es. $[0,\frac1k]$ con $k\to\infty$, $[0,x]$ con $x\to0$): **stima**, non calcolare · $f\approx f(c)$ o Taylor in $c$ · es. $\int_0^{1/k}\cos(x^2)\thinspace dx\approx\int_0^{1/k}1\thinspace dx=\frac1k$ (utile se $f$ non ha primitiva, come $\cos(x^2)$) · ⚠️ gli estremi vanno nella primitiva $F$, mai in $f$ · intervallo fisso → non vale |
 | **Impropri** | $\int_1^\infty\frac{dx}{x^p}$ converge se $p>1$ · $\int_0^1\frac{dx}{x^p}$ converge se $p<1$ |
 | **Controllo** | derivando il risultato ritrovi l'integranda |
