@@ -12,7 +12,7 @@
 | 1 | Segni alterni $(-1)^n b_n$, $b_n\ge0$ | Prima l'**assoluta**: $\lvert a_n\rvert=b_n$, studio $\sum b_n$ con i passi 2–5 | $\sum b_n$ converge → **converge assolutamente** (e semplicemente). Fine.<br> $\sum b_n$ diverge → passo 6 |
 | 2 | Esponenziali $b^n$, $n^n$, tutto alla $n$ | **Radice** | $L<1$ converge, $L>1$ diverge |
 | 2 | Fattoriali $n!$, $(3n)!$ | **Rapporto** | $L<1$ converge, $L>1$ diverge |
-| 3 | Potenze, radici, polinomi, Taylor: $a_n\sim\frac{c}{n^p}$ | **Confronto asintotico** (= criterio degli infinitesimi: $n^p a_n\to\ell\in(0,+\infty)$) | $p>1$ converge, $p\le1$ diverge |
+| 3 | Potenze, radici, polinomi, Taylor: $a_n\sim\frac{c}{n^p}$ | **Confronto asintotico** <br> uguale al criterio degli infinitesimi: $\displaystyle\lim_{n\to+\infty}n^p\thinspace a_n=\ell$ con $0<\ell<+\infty$ | $p>1$ converge, $p\le1$ diverge |
 | 4 | $\sin n$, $\cos n$ (argomento $n$), log con $p\ne1$ | **Confronto semplice** (riquadro B) | Secondo la direzione di $b_n$ |
 | 5 | Log al denominatore con $p=1$: $\frac{1}{n\log n}$ | **Criterio integrale** | $\int$ finito converge, infinito diverge |
 | 6 | Segni alterni con $\sum b_n$ divergente | **Leibniz** su $b_n$ (senza $(-1)^n$): <br> (i) $b_n\to0$ (limite) <br> (ii) $b_n$ decrescente da un certo indice: $f'(x)<0$ con $x$ reale, oppure $b_{n+1}\le b_n$ | Valgono entrambe → **converge semplicemente, non assolutamente** |
