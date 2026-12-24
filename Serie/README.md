@@ -1,6 +1,6 @@
 # Serie numeriche
 
-**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico) · [Armonica generalizzata](#9-serie-armonica-generalizzata) · [Convergenza assoluta, semplice e Leibniz](#10-convergenza-assoluta-semplice-e-criterio-di-leibniz)
+**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Radice n-esima](#6b-criterio-della-radice-n-esima) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico) · [Armonica generalizzata](#9-serie-armonica-generalizzata) · [Convergenza assoluta, semplice e Leibniz](#10-convergenza-assoluta-semplice-e-criterio-di-leibniz)
 
 **Esercizi collegati** · [8. Criterio integrale](#esercizio-8) · [9. Confronto con la serie precedente](#esercizio-9)
 
@@ -295,6 +295,50 @@ L(x)=\lim_{n\to+\infty}\left|\frac{a_{n+1}(x)}{a_n(x)}\right|.
 $$
 
 Cerco i valori di $x$ per cui $L(x)<1$ (convergenza assoluta) e quelli per cui $L(x)>1$ (non convergenza). Studio separatamente i valori per cui $L(x)=1$ e quelli esclusi dal calcolo del rapporto.
+
+## 6B. Criterio della radice n-esima
+
+Lezione del 10/12, slide 28. Se $a_n>0$ da un certo indice in poi, considero il limite
+
+$$
+L=\lim_{n\to+\infty}\sqrt[n]{a_n}=\lim_{n\to+\infty}a_n^{1/n}.
+$$
+
+| Valore di $L$ | Conclusione |
+| --- | --- |
+| $L<1$ | La serie converge. |
+| $L>1$ | La serie diverge. |
+| $L=1$ | Il criterio è inconcludente. |
+
+**Radice o rapporto?**
+
+| Nel termine $a_n$ vedo | Criterio |
+| --- | --- |
+| Tutto il termine elevato alla $n$: $b_n^{\thinspace n}$ | **Radice**, perché $\sqrt[n]{b_n^{\thinspace n}}=b_n$ |
+| $n$ all'esponente: $e^n$, $n^{\sqrt n}$, $n^{n/2}$ | **Radice**, perché la radice divide l'esponente per $n$: $\sqrt[n]{e^n}=e$ |
+| Fattoriali: $n!$, $(3n)!$ | **Rapporto**, perché $\frac{(n+1)!}{n!}=n+1$, mentre $\sqrt[n]{n!}$ non si calcola |
+
+**Regole da usare nei conti**
+
+| Regola | Perché |
+| --- | --- |
+| La radice si fa sul termine: $L=\lim\sqrt[n]{a_n}$, non $\sum\sqrt[n]{a_n}$ | Il criterio è un limite calcolato a parte, non cambia la serie. |
+| Con $L$ confronto con $1$, non con $0$ | $a_n\to0$ è solo la condizione necessaria. |
+| $n$ sia nella base sia all'esponente: $f^{\thinspace g}=e^{\thinspace g\log f}$, poi $\lim f^{\thinspace g}=e^{\lim g\log f}$ | L'esponente scende e moltiplica il log della base. Alla fine si rimette la $e$. |
+| $\frac{e^A}{e^B}=e^{A-B}$ e $\log\frac{N}{D}=\log N-\log D$ | Gli esponenti e i log di un quoziente si sottraggono, non si dividono. |
+| L'equivalenza "$\sim$" si usa sulla base, non dentro una potenza $n$ | $1+\frac1n\sim1$, ma $\left(1+\frac1n\right)^n\to e\ne1$. |
+| $\left(\frac{n}{n+1}\right)^{n/2}$ non tende a $1$ | È una forma $1^\infty$: $\left(1+\frac1n\right)^{-n/2}\to e^{-1/2}$. |
+| $\frac{e^{f}}{e^{g}}\to1$ se $f-g\to0$ | Conta la differenza degli esponenti, per esempio $\sqrt{n+1}-\sqrt n=\frac{1}{\sqrt{n+1}+\sqrt n}\to0$. |
+| $\log(1+u)\sim u$ solo per $u\to0$ | $\log(e^n+1)=n+\log(1+e^{-n})\sim n$. |
+| $(3n)!\ne3!\cdot n!$ | $\frac{(3n+3)!}{(3n)!}=(3n+3)(3n+2)(3n+1)$. |
+
+### Esercizi della lezione del 10/12 · slide 32
+
+| Serie | Criterio | Passaggio chiave | Risultato |
+| --- | --- | --- | --- |
+| $\displaystyle\sum_{n=1}^{\infty}\left(\frac{2n+\sqrt n}{3n+1}\right)^n$ | Radice | $\sqrt[n]{a_n}=\frac{2n+\sqrt n}{3n+1}\to\frac23$ | $L=\frac23<1$, converge |
+| $\displaystyle\sum_{n=0}^{\infty}\frac{n^{\sqrt{n+1}}}{e^n+1}$ | Radice | $\frac{e^{\frac{\sqrt{n+1}}{n}\log n}}{e^{\frac1n\log(e^n+1)}}\to\frac{e^0}{e^1}$ | $L=\frac1e<1$, converge |
+| $\displaystyle\sum_{n=1}^{\infty}\frac{e^{\sqrt n}\sqrt[6]{(3n)!}}{n^{n/2}}$ | Rapporto (c'è un fattoriale) | $e^{\sqrt{n+1}-\sqrt n}\cdot\left(\frac{n}{n+1}\right)^{n/2}\cdot\frac{\left((3n+3)(3n+2)(3n+1)\right)^{1/6}}{(n+1)^{1/2}}\to1\cdot e^{-1/2}\cdot\sqrt3$ | $L=\sqrt{3/e}>1$, diverge |
 
 ## 7. Criterio integrale
 
