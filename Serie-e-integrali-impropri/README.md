@@ -1,8 +1,10 @@
-# Serie numeriche
+# Serie numeriche e integrali impropri
 
-**[Formulario delle serie](Formulario_Serie.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Radice n-esima](#6b-criterio-della-radice-n-esima) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico) · [Armonica generalizzata](#9-serie-armonica-generalizzata) · [Convergenza assoluta, semplice e Leibniz](#10-convergenza-assoluta-semplice-e-criterio-di-leibniz)
+**[Formulario di serie e integrali impropri](Formulario_Serie_e_Integrali_impropri.md)** · [Somme parziali](#1-somme-parziali) · [Geometriche](#2-serie-geometriche) · [Telescopiche](#3-serie-telescopiche) · [Decimali periodici](#4-decimali-periodici) · [Condizione necessaria](#5-condizione-necessaria) · [Rapporto](#6-criterio-del-rapporto) · [Radice n-esima](#6b-criterio-della-radice-n-esima) · [Criterio integrale](#7-criterio-integrale) · [Confronto asintotico](#8-confronto-asintotico) · [Confronto](#8b-confronto) · [Armonica generalizzata](#9-serie-armonica-generalizzata) · [Convergenza assoluta, semplice e Leibniz](#10-convergenza-assoluta-semplice-e-criterio-di-leibniz)
 
 **Esercizi collegati** · [8. Criterio integrale](#esercizio-8) · [9. Confronto con la serie precedente](#esercizio-9)
+
+**Integrali impropri, in parallelo** · [Definizione e calcolo](#integrali-impropri--definizione-e-calcolo) · [Tendere a zero](#integrali-impropri--tendere-a-zero) · [Confronto asintotico](#integrali-impropri--confronto-asintotico) · [Confronto](#integrali-impropri--confronto) · [Funzione nota](#integrali-impropri--la-funzione-nota) · [Convergenza assoluta](#integrali-impropri--convergenza-assoluta)
 
 ## 1. Somme parziali
 
@@ -26,6 +28,40 @@ La serie **converge** se le somme parziali tendono a un numero finito. Quel nume
 $$
 \boxed{S=\sum_{n=m}^{+\infty}a_n=\lim_{k\to+\infty}S_k}
 $$
+
+### Integrali impropri · Definizione e calcolo
+
+[Lezione del 15 dicembre, slide 43–53](../Lezioni/Lezione_20261215.pdf)
+
+L’idea è la stessa delle somme parziali. Mi fermo prima del punto problematico, dove l’integrale è normale, e poi faccio il limite.
+
+| | Mi fermo prima | Faccio il limite |
+| --- | --- | --- |
+| Serie | $S_k=\sum_{n=m}^{k}a_n$ | $k\to+\infty$ |
+| Integrale con estremo $+\infty$ | $\int_a^{M}f(x)\thinspace dx$ | $M\to+\infty$ |
+| Integrale con $f$ illimitata in $a$ | $\int_{a+\varepsilon}^{b}f(x)\thinspace dx$ | $\varepsilon\to0^+$ |
+
+Limite finito → converge a quel valore. Limite $\pm\infty$ → diverge.
+
+**Dove sostituisco gli estremi?**
+
+| Sostituisco in | Che cosa capisco |
+| --- | --- |
+| $f$, l’integranda | Se l’integrale è improprio in quell’estremo |
+| $F$, la primitiva | Se converge e quanto vale |
+
+Con più di un punto problematico spezzo l’integrale. Converge solo se convergono tutti i pezzi.
+
+### Esercizi 10, 11 e 12
+
+| Integrale | Primitiva | Limite | Risultato |
+| --- | --- | --- | --- |
+| $\displaystyle\int_0^1\ln x\thinspace dx$ ([XII tutoraggio](../Integrali_impropri.PDF), es. 1.1) | $F(x)=x\ln x-x$ | $F(1)-F(\varepsilon)=-1-(\varepsilon\ln\varepsilon-\varepsilon)$ | $-1$, converge |
+| $\displaystyle\int_0^{+\infty}xe^{-x}\thinspace dx$ (appello del 19/06/26, test 6) | $F(x)=-e^{-x}(x+1)$ | $F(M)-F(0)=-\frac{M+1}{e^M}+1$ | $1$, converge |
+| $\displaystyle\int_e^{+\infty}\frac{dx}{x(\log x)^2}$ (appello del 14/07/26, test 8) | $t=\log x$, $F(t)=-\frac1t$ | $F(M)-F(1)=-\frac1M+1$ | $1$, converge |
+
+- Nel primo, $\varepsilon\ln\varepsilon$ è una forma $0\cdot(-\infty)$. La riscrivo come $\frac{\ln\varepsilon}{1/\varepsilon}\to0$.
+- Nel terzo, cambio anche gli estremi: $x=e$ diventa $t=1$, quindi non serve tornare a $x$.
 
 ## 2. Serie geometriche
 
@@ -86,7 +122,7 @@ $$
 
 Rimangono il primo addendo della prima parentesi e l’ultimo della parentesi finale, **ciascuno con il proprio segno**. Per ottenere la somma della serie si calcola il limite di $S_k$.
 
-Nella tabella del [formulario](Formulario_Serie.md) la lettera $a$ indica l’addendo originale a sinistra dell’uguale e i termini della scomposizione a destra. Se i termini della scomposizione hanno **due indici di scarto**, vale
+Nella tabella del [formulario](Formulario_Serie_e_Integrali_impropri.md) la lettera $a$ indica l’addendo originale a sinistra dell’uguale e i termini della scomposizione a destra. Se i termini della scomposizione hanno **due indici di scarto**, vale
 
 $$
 \sum_{n=m}^{k}(a_n-a_{n+2})=a_m+a_{m+1}-a_{k+1}-a_{k+2}
@@ -240,6 +276,17 @@ $$
 | Tende a un valore diverso da zero, tende a infinito oppure oscilla senza limite | La serie non converge. |
 | Tende a zero | La condizione necessaria è soddisfatta. Per stabilire la convergenza occorre un’altra verifica. |
 
+### Integrali impropri · Tendere a zero
+
+Per gli integrali la condizione necessaria **non vale**.
+
+| | Serie | Integrale a $+\infty$ |
+| --- | --- | --- |
+| Tende a zero | Nessuna conclusione | Nessuna conclusione |
+| Non tende a zero | Non converge | Nessuna conclusione |
+
+$f\to0$ **non basta** per la convergenza: $\frac1x\to0$, ma $\int_1^{+\infty}\frac1x\thinspace dx=+\infty$.
+
 ### Esercizio 7 · Termine generale periodico
 
 [Appello del 15 luglio 2024, esercizio 1, seconda serie](../Prove/SOLUZIONI%2015-07-2024.pdf)
@@ -295,6 +342,10 @@ L(x)=\lim_{n\to+\infty}\left|\frac{a_{n+1}(x)}{a_n(x)}\right|.
 $$
 
 Cerco i valori di $x$ per cui $L(x)<1$ (convergenza assoluta) e quelli per cui $L(x)>1$ (non convergenza). Studio separatamente i valori per cui $L(x)=1$ e quelli esclusi dal calcolo del rapporto.
+
+**Tabella dei limiti già calcolati** · [39 casi del criterio del rapporto](Criterio_del_rapporto_39_casi.pdf)
+
+Il rapporto e la radice valgono solo per le serie. Per gli integrali impropri non ci sono.
 
 ## 6B. Criterio della radice n-esima
 
@@ -469,6 +520,65 @@ $$
 
 **Come si combinano i due criteri?** Il confronto asintotico permette di passare da $\sum a_n$ a $\sum b_n$. Il criterio integrale ha già stabilito nell’esercizio 8 che $\sum b_n$ diverge a $+\infty$. Quindi anche la serie originale diverge a $+\infty$.
 
+### Integrali impropri · Confronto asintotico
+
+[Lezione del 15 dicembre, slide 58–59](../Lezioni/Lezione_20261215.pdf)
+
+Se $f,g>0$ e $f\sim g$ **nel punto problematico**, i due integrali hanno lo stesso carattere. I passi sono sempre tre.
+
+| Passo | Domanda |
+| --- | --- |
+| 1 | Dove è il problema? |
+| 2 | A cosa somiglia $f$ lì? Leggo $\alpha$ al denominatore. |
+| 3 | Che regola vale in quel punto? Vedi [la funzione nota](#integrali-impropri--la-funzione-nota). |
+
+### Esercizi 13, 14 e 15
+
+| Integrale | Problema | A cosa somiglia | Risultato |
+| --- | --- | --- | --- |
+| $\displaystyle\int_0^1\frac{1-\cos x}{x^{5/2}}\thinspace dx$ (appello del 10/01/22, es. 4, primo pezzo) | $x\to0^+$ | $\frac{x^2}{2x^{5/2}}=\frac{1}{2x^{1/2}}$ | $\alpha=\frac12<1$, converge |
+| $\displaystyle\int_1^2\frac{1}{\sqrt[4]{x^4-1}}\thinspace dx$ (appello del 05/09/24, es. 4) | $x\to1^+$ | $\frac{1}{\sqrt[4]{4}\thinspace(x-1)^{1/4}}$ | $\alpha=\frac14<1$, converge |
+| $\displaystyle\int_{-\infty}^{-2}\frac{x^2+5x+8}{x^6-1}\thinspace dx$ ([XII tutoraggio](../Integrali_impropri.PDF), es. 4.12) | $x\to-\infty$ | $\frac{x^2}{x^6}=\frac{1}{x^4}$ | $\alpha=4>1$, converge |
+
+- **Positività.** Nel terzo, $x^2+5x+8>0$ sempre perché $\Delta=25-32<0$, e $x^6-1>0$ per $x\le-2$.
+- **Scomposizione.** Nel secondo, $x^4-1=(x-1)(x+1)(x^2+1)\sim4(x-1)$ per $x\to1$.
+- **Non elevare sopra e sotto.** $\frac{x^2}{x^{5/2}}=x^{2-\frac52}=\frac{1}{x^{1/2}}$, non $\frac{x^4}{x^5}$.
+
+## 8B. Confronto
+
+Quando il termine oscilla ($\sin$, $\cos$) l’asintotico non si può fare. Uso una **disuguaglianza**, da un certo indice in poi.
+
+| Se $0\le a_n\le b_n$ | Conclusione |
+| --- | --- |
+| $\sum b_n$ converge | $\sum a_n$ converge |
+| $\sum a_n$ diverge | $\sum b_n$ diverge |
+| Negli altri casi | Nessuna conclusione |
+
+### Integrali impropri · Confronto
+
+[Lezione del 15 dicembre, slide 55–56](../Lezioni/Lezione_20261215.pdf)
+
+Vale la stessa tabella con $0\le f\le g$ vicino al punto problematico.
+
+### Esercizio 16
+
+[Appello del 10 gennaio 2022, esercizio 4](../Prove/Primo%20appello%2010_01_2022%20CORREZIONE.pdf)
+
+$$
+\int_0^{+\infty}\frac{1-\cos x}{x^{5/2}}\thinspace dx
+$$
+
+È improprio in $0$ e a $+\infty$, quindi lo spezzo in $\int_0^1+\int_1^{+\infty}$.
+
+| Pezzo | Criterio | Risultato |
+| --- | --- | --- |
+| $\int_0^1$ | Confronto asintotico, [esercizio 13](#esercizi-13-14-e-15) | Converge |
+| $\int_1^{+\infty}$ | Confronto: $0\le1-\cos x\le2$, quindi $0\le f(x)\le\frac{2}{x^{5/2}}$ | $\alpha=\frac52>1$, converge |
+
+Convergono entrambi i pezzi, quindi l’integrale **converge**.
+
+A $+\infty$ non posso sostituire $1-\cos x$ con $1$, perché continua a oscillare tra $0$ e $2$. Vicino a $0$ il confronto con $\frac{2}{x^{5/2}}$ non serve, perché lì $\int_0^1\frac{2}{x^{5/2}}\thinspace dx$ diverge.
+
 ## 9. Serie armonica generalizzata
 
 La riconosco quando il termine è $a_n=1/n^p$ con $p$ costante. Per decidere se la serie converge, confronto **l’esponente $p$ con $1$**.
@@ -507,6 +617,37 @@ Per $p\le 0$ basta la [condizione necessaria](#5-condizione-necessaria). Il term
 
 Se il termine positivo è più complicato ma $a_n\sim 1/n^p$, il [confronto asintotico](#8-confronto-asintotico) dà lo stesso risultato.
 
+### Integrali impropri · La funzione nota
+
+[Lezione del 15 dicembre, slide 46–54](../Lezioni/Lezione_20261215.pdf)
+
+A $\pm\infty$ la regola è quella dell’armonica generalizzata. In un **numero** $x_0$, anche $0$, è **al contrario**.
+
+| Problema | Funzione | Converge | Diverge |
+| --- | --- | --- | --- |
+| A $\pm\infty$ | $\frac{1}{\lvert x\rvert^\alpha}$ | $\alpha>1$ | $\alpha\le1$ |
+| In un numero $x_0$ | $\frac{1}{(x-x_0)^\alpha}$ | $\alpha<1$ | $\alpha\ge1$ |
+
+Con $\alpha=1$ diverge sempre. Per ricordarlo penso al grafico: a $+\infty$ la funzione deve scendere in fretta, vicino a $x_0$ deve salire piano.
+
+### Esercizio 17 · Perché in 0 è al contrario
+
+$$
+\int_\varepsilon^1\frac{dx}{x^\alpha}=
+\begin{cases}
+\displaystyle\frac{1-\varepsilon^{1-\alpha}}{1-\alpha} & \alpha\ne 1,\\
+-\log\varepsilon & \alpha=1.
+\end{cases}
+$$
+
+Si muove solo $\varepsilon$. La lettera $\alpha$ è un numero fisso e conta solo il segno di $1-\alpha$.
+
+| Caso | $\varepsilon^{1-\alpha}$ per $\varepsilon\to0^+$ | Risultato |
+| --- | --- | --- |
+| $0<\alpha<1$ | Tende a $0$ | Converge a $\frac{1}{1-\alpha}$ |
+| $\alpha=1$ | Compare $-\log\varepsilon\to+\infty$ | Diverge |
+| $\alpha>1$ | Tende a $+\infty$ | Diverge |
+
 ## 10. Convergenza assoluta, semplice e criterio di Leibniz
 
 Per la **convergenza semplice** studio la serie originale $\sum a_n$, mantenendo i segni. Per la **convergenza assoluta** studio $\sum \lvert a_n\rvert$.
@@ -526,6 +667,28 @@ Per la **convergenza semplice** studio la serie originale $\sum a_n$, mantenendo
 | Converge | Converge automaticamente | Convergenza assoluta |
 | Diverge | Converge | Convergenza solo semplice |
 | Diverge | Non converge | Nessuna convergenza |
+
+### Integrali impropri · Convergenza assoluta
+
+[Lezione del 15 dicembre, slide 60](../Lezioni/Lezione_20261215.pdf)
+
+Se $f$ cambia segno studio $\lvert f\rvert$. Se $\int\lvert f\rvert$ converge, converge anche $\int f$. Se diverge non concludo niente. Per gli integrali il criterio di Leibniz non c’è.
+
+### Esercizio 18
+
+[XII tutoraggio, esercizio 4, punto 17](../Integrali_impropri.PDF)
+
+$$
+\int_0^{+\infty}\frac{\sin x}{1+x\sqrt x}\thinspace dx
+$$
+
+In $0$ non c’è nessun problema. A $+\infty$ la funzione cambia segno, quindi passo al valore assoluto e uso $\lvert\sin x\rvert\le1$.
+
+$$
+0\le\frac{\lvert\sin x\rvert}{1+x^{3/2}}\le\frac{1}{1+x^{3/2}}\sim\frac{1}{x^{3/2}}
+$$
+
+Poiché $\alpha=\frac32>1$, $\int\lvert f\rvert$ converge. Quindi **converge** anche l’integrale di partenza.
 
 ### Criterio di Leibniz
 
@@ -552,4 +715,4 @@ Il limite $b_n\to 0$ riguarda il singolo termine. La somma della serie è il lim
 
 ---
 
-**Materiale del corso** · [9 dicembre, serie numeriche](../Lezioni/Lezione_20261209.pdf) · [10 dicembre, slide 23–25, 28, 31 e 34](../Lezioni/Lezione_20261210.pdf) · [Seconda prova parziale, quesito 8](../Esercitazioni_Analisi_Matematica_1/2PROVETTA_soluzioni.pdf)
+**Materiale del corso** · [15 dicembre, integrali impropri](../Lezioni/Lezione_20261215.pdf) · [XII tutoraggio, integrali impropri](../Integrali_impropri.PDF) · [9 dicembre, serie numeriche](../Lezioni/Lezione_20261209.pdf) · [10 dicembre, slide 23–25, 28, 31 e 34](../Lezioni/Lezione_20261210.pdf) · [Seconda prova parziale, quesito 8](../Esercitazioni_Analisi_Matematica_1/2PROVETTA_soluzioni.pdf)
