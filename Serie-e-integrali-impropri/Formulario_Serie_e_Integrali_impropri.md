@@ -16,6 +16,7 @@
 | Cosa vedo | Criterio | Serie $\sum a_n$ | Integrali $\int f$ |
 | --- | --- | --- | --- |
 | **Dove è il problema?** | | Sempre $n\to+\infty$ | Un estremo, un punto qualsiasi $f\to\pm\infty$ (🔵 **lim** di $f$): denominatore $\to0$, $\log$ di qualcosa $\to0^+$.<br>Più di uno → spezzo. Converge solo se convergono **tutti** i pezzi |
+| $a_n=\int f\thinspace dx$, con $n$ negli estremi | **Tolgo l'integrale**, poi criteri tabella | **Estremi coincidono** per $n\to+\infty$: $f\sim g$ → primitiva di $g$ → estremi<br>**Non coincidono**: 🔵 **lim** di $a_n$<br>• $\ne0$ → **non converge**<br>• $=0$ → primitiva di $f$ → estremi | Non c'è |
 | Non tende a $0$ | **Condizione necessaria**<br>🔵 **lim** di $a_n$ | **Non converge** | ⚠️ Non vale: nessuna conclusione |
 | Cambia segno | **Assoluta**: studio $\lvert a_n\rvert$ o $\lvert f\rvert$ con le righe sotto | Converge → **converge assolutamente**.<br>Diverge → se i segni sono alterni, Leibniz (ultima riga) | Converge → converge $\int f$.<br>Diverge → nessuna conclusione |
 | Esponenziali $b^n$, $n^n$, tutto alla $n$ | **Radice**, $a_n\ge0$<br>🔵 **lim** di $\sqrt[n]{a_n}$, dà $L$ | $L<1$ converge, $L>1$ diverge, $L=1$ nessuna conclusione | Non c'è. Con $e^{-x}$ a $+\infty$: confronto con $\frac{1}{x^2}$ |
