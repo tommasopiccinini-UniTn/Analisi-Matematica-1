@@ -16,6 +16,7 @@
 | Cosa vedo | Criterio | Serie $\sum a_n$ | Integrali $\int f$ |
 | --- | --- | --- | --- |
 | **Dove è il problema?** | | Sempre $n\to+\infty$ | Un estremo, un punto qualsiasi $f\to\pm\infty$ (🔵 **lim** di $f$): denominatore $\to0$, $\log$ di qualcosa $\to0^+$.<br>Più di uno → spezzo. Converge solo se convergono **tutti** i pezzi |
+| Un integrale come termine: $a_n=\int_0^{1/n}f(x)\thinspace dx$ | **Tolgo l'integrale**, poi continuo con le righe sotto | (1) **Guardo gli estremi**: $\frac1n\to0$, quindi $x\to0$ e semplifico $f\sim g$ (con $f>0$)<br>(2) **Trovo la primitiva** $G$ di $g$<br>(3) **Metto gli estremi**: $G(\frac1n)-G(0)$<br>(4) **Lo scrivo nella serie al posto dell'integrale**: $a_n\sim G(\frac1n)-G(0)$<br>Es. $\int_0^{1/n}\cos(x^2)\thinspace dx\sim\int_0^{1/n}1\thinspace dx=\frac1n$ → $\sum\frac1n$ diverge | Non c'è |
 | Non tende a $0$ | **Condizione necessaria**<br>🔵 **lim** di $a_n$ | **Non converge** | ⚠️ Non vale: nessuna conclusione |
 | Cambia segno | **Assoluta**: studio $\lvert a_n\rvert$ o $\lvert f\rvert$ con le righe sotto | Converge → **converge assolutamente**.<br>Diverge → se i segni sono alterni, Leibniz (ultima riga) | Converge → converge $\int f$.<br>Diverge → nessuna conclusione |
 | Esponenziali $b^n$, $n^n$, tutto alla $n$ | **Radice**, $a_n\ge0$<br>🔵 **lim** di $\sqrt[n]{a_n}$, dà $L$ | $L<1$ converge, $L>1$ diverge, $L=1$ nessuna conclusione | Non c'è. Con $e^{-x}$ a $+\infty$: confronto con $\frac{1}{x^2}$ |
