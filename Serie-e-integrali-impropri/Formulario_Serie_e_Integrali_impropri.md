@@ -8,7 +8,7 @@
 
 | Consegna | Serie | Integrali |
 | --- | --- | --- |
-| **"Calcolare"** | **Geometrica** $Cq^n$: $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ se $\lvert q\rvert<1$<br>**Telescopica** · 🔵 **lim**: $\displaystyle\lim_{n\to+\infty}(a_m-a_{n+1})$ | 🔵 **lim** della primitiva $F$: metto $\varepsilon$ o $M$ al posto dell'estremo problematico e faccio il limite.<br>Finito → converge a quel valore. $\pm\infty$ → diverge |
+| **"Calcolare"** | **Geometrica** $Cq^n$: $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ se $\lvert q\rvert<1$<br>**Telescopica** · 🔵 **lim**: $\displaystyle\lim_{n\to+\infty}(a_m-a_{n+1})$ | Convergenza punti problematici → primitiva → calcolo integrale spezzato su 🔵 **lim** punti problematici.<br>Finito → converge a quel valore. $\pm\infty$ → diverge |
 | **"Studiare il carattere"**, "la convergenza" | Riquadro B | Riquadro B, niente primitiva |
 
 **B · Quale criterio** (in ordine)
