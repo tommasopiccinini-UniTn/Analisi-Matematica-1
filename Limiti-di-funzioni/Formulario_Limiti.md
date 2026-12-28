@@ -12,20 +12,20 @@
 | **Non sviluppare** | $(n+1)^n$ | ⚠️ non è $n^n+\dots+1$: accoppia |
 | **$\sim$ solo nei prodotti** | un fattore va a un numero $\ne0$ | lo sostituisco con quel numero.<br>⚠️ Mai dentro una potenza alla $n$ o in una somma che si cancella |
 | **Chi vince** | $\dfrac\infty\infty$ a $+\infty$ | $\log n\ll n^\alpha\ll a^n\ll n!\ll n^n$ ($\alpha>0$, $a>1$).<br>⚠️ Vicino a un numero questa classifica non vale |
-| **Segno di $x$** | $x\to-\infty$ | $e^{2x}\to0$: il meno è già nella $x$, non scrivo $\dfrac{1}{e^{2x}}$.<br>Se mi confonde, $t=-x$ |
-| **Sostituire tutto** | pongo $t=\dots$ | cambio ogni $x$ e anche dove tende:<br>$t=2+\dfrac ex$, $x\to+\infty$ diventa $t\to2$ |
+| **Segno di $x$** | $x\to-\infty$ | $e^{2x}\to0$: il meno è già nella $x$, non scrivo $\frac{1}{e^{2x}}$.<br>Se mi confonde, $t=-x$ |
+| **Sostituire tutto** | pongo $t=\dots$ | cambio ogni $x$ e anche dove tende:<br>$t=2+\frac ex$, $x\to+\infty$ diventa $t\to2$ |
 | **$\log$ in $0$** | $\log x$ per $x\to0^+$ | va a $-\infty$, non a $0$.<br>Però $x^\alpha\log x\to0$ ($\alpha>0$) |
 | **Fattoriale** | $n\to n+1$ dentro $(2n)!$ | parentesi:<br>$(2(n+1))!=(2n+2)(2n+1)(2n)!$ |
 | **Coniugato** | radici con $+$ o $-$ | moltiplico sopra e sotto cambiando il segno in mezzo |
-| **Seno piccolo o che oscilla?** | $\sin(\dots)$ | argomento $\to0$: $\sin\dfrac en\sim\dfrac en$<br>Argomento $\to\infty$: oscilla, uso $\lvert\sin\rvert\le1$ |
+| **Seno piccolo o che oscilla?** | $\sin(\dots)$ | argomento $\to0$: $\sin\frac en\sim\frac en$<br>Argomento $\to\infty$: oscilla, uso $\lvert\sin\rvert\le1$ |
 
 ## Forme indeterminate e procedure
 
-| Limite | Definizione | Negazione |
-| :--- | :--- | :--- |
-| $\lim_{n\to+\infty}a_n=L$ | $\forall\varepsilon>0\ \exists N:\ \forall n\ge N\ \lvert a_n-L\rvert<\varepsilon$ | $\exists\varepsilon>0\ \forall N\ \exists n\ge N:\ \lvert a_n-L\rvert\ge\varepsilon$ |
-| $\lim_{x\to+\infty}f(x)=L$ | $\forall\varepsilon>0\ \exists M:\ \forall x>M\ \lvert f(x)-L\rvert<\varepsilon$ | $\exists\varepsilon>0\ \forall M\ \exists x>M:\ \lvert f(x)-L\rvert\ge\varepsilon$ |
-| $\lim_{x\to x_0}f(x)=L$ | $\forall\varepsilon>0\ \exists\delta>0:\ \forall x,\ 0<\lvert x-x_0\rvert<\delta\ \lvert f(x)-L\rvert<\varepsilon$ | $\exists\varepsilon>0\ \forall\delta>0\ \exists x:\ 0<\lvert x-x_0\rvert<\delta,\ \lvert f(x)-L\rvert\ge\varepsilon$ |
+| Limite | Definizione e negazione |
+| :--- | :--- |
+| $\lim_{n\to+\infty}a_n=L$ | $\forall\varepsilon>0\ \exists N:\ \forall n\ge N\ \lvert a_n-L\rvert<\varepsilon$<br>**Non vale:** $\exists\varepsilon>0\ \forall N\ \exists n\ge N:\ \lvert a_n-L\rvert\ge\varepsilon$ |
+| $\lim_{x\to+\infty}f(x)=L$ | $\forall\varepsilon>0\ \exists M:\ \forall x>M\ \lvert f(x)-L\rvert<\varepsilon$<br>**Non vale:** $\exists\varepsilon>0\ \forall M\ \exists x>M:\ \lvert f(x)-L\rvert\ge\varepsilon$ |
+| $\lim_{x\to x_0}f(x)=L$ | $\forall\varepsilon>0\ \exists\delta>0:\ \forall x,\ 0<\lvert x-x_0\rvert<\delta\ \lvert f(x)-L\rvert<\varepsilon$<br>**Non vale:** $\exists\varepsilon>0\ \forall\delta>0\ \exists x:\ 0<\lvert x-x_0\rvert<\delta,\ \lvert f(x)-L\rvert\ge\varepsilon$ |
 
 **Negare:** $\forall\leftrightarrow\exists$ e si nega solo l'ultima disuguaglianza ($<\varepsilon$ diventa $\ge\varepsilon$). Scrivere $\forall n\ge N$ oppure $n\ge N\Rightarrow$ è la stessa cosa.
 
@@ -134,7 +134,7 @@ Per $\log_a$ si assume $a>0,\ a\ne1$.
 | :--- | :--- |
 | $\lim(f\pm g)=\lim f\pm\lim g$ | $\lim(fg)=(\lim f)(\lim g)$ |
 | $\displaystyle\lim(f/g)=\frac{\lim f}{\lim g}$, $\lim g\neq0$ | $\lim[f(x)]^\alpha=(\lim f)^\alpha$ (se definita) |
-| **Parte intera:** $\lfloor x\rfloor=\max\{n\in\mathbb Z:n\le x\}$ | **Proprietà:** $\lfloor x\rfloor\le x<\lfloor x\rfloor+1$ |
+| **Parte intera:** $\lfloor x\rfloor=\max\lbrace n\in\mathbb Z:n\le x\rbrace$ | **Proprietà:** $\lfloor x\rfloor\le x<\lfloor x\rfloor+1$ |
 
 **Sottosuccessioni:** se due sottosuccessioni hanno limiti diversi, il limite della successione non esiste.
 
