@@ -2,7 +2,7 @@
 
 [Appunti ed esercizi](README.md)
 
-🔵 = **lim**: qui devi scrivere il limite, e accanto (o nella formula) c'è di cosa. Dove non c'è il segno, non lo scrivi.
+🔵 = lim
 
 **A · Cosa chiede il testo**
 
