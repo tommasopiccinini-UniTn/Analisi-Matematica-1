@@ -24,7 +24,7 @@
 | Potenze, radici, polinomi, Taylor | **Confronto asintotico**, termini $>0$: stesso carattere<br>Con $\sim$ già noto: niente limite.<br>Altrimenti 🔵 **lim** di $\frac{a_n}{b_n}$ o $\frac{f}{g}$ | $a_n\sim\frac{c}{n^p}$:<br>$p>1$ converge, $p\le1$ diverge | A $\pm\infty$, $f\sim\frac{c}{\lvert x\rvert^\alpha}$:<br>$\alpha>1$ converge, $\alpha\le1$ diverge.<br>In un **numero** $x_0$, $f\sim\frac{c}{(x-x_0)^\alpha}$, **al contrario**:<br>$\alpha<1$ converge, $\alpha\ge1$ diverge |
 | $\sin$, $\cos$ che oscillano, $\log$ con $p\ne1$ | **Confronto**, $0\le a_n\le b_n$ oppure $0\le f\le g$ | Riquadro C | Riquadro C |
 | $\log$ al denominatore con $p=1$ | **Criterio integrale**: $a_n=f(n)$, $f\ge0$, decrescente, $f\to0$ | $\int f$ converge → converge.<br>$\int f$ diverge → diverge | 🔵 **lim** della primitiva, con $t=\log x$:<br>$\frac{1}{x(\log x)^\beta}$ a $+\infty$ converge se $\beta>1$, diverge se $\beta\le1$ |
-| Segni alterni $(-1)^nb_n$ con $\sum b_n$ divergente | **Leibniz**: $b_n\ge0$, $b_n\to0$, $b_n$ decrescente<br>🔵 **lim** di $b_n$ | **Converge semplicemente**, non assolutamente | Non c'è |
+| Segni alterni $(-1)^nb_n$ con $\sum b_n$ divergente | **Leibniz**: $b_n\ge0$, $b_n$ 🔵 $0$, $b_n$ decrescente | **Converge semplicemente**, non assolutamente | Non c'è |
 
 **C · Confronto** (da un certo punto in poi, o vicino al problema)
 
