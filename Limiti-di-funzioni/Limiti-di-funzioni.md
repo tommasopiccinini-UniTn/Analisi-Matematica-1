@@ -1,5 +1,7 @@
 # Limiti di funzioni
 
+**[Formulario dei limiti](Formulario_Limiti.md)**
+
 Appunti della **lezione del 12/10/2026**, confrontati con i **limiti di successioni** delle lezioni precedenti.
 
 Le due colonne affiancano gli stessi concetti, **quando il parallelismo è corretto**. Le formule sono mantenute brevi per facilitare la lettura su GitHub.
