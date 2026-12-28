@@ -28,12 +28,29 @@
 
 **C · Confronto** (da un certo punto in poi, o vicino al problema)
 
+<table>
+<tr>
+<td valign="top">
+
 | Cosa faccio | |
 | --- | --- |
 | Controllo il segno | $a_n\ge0$ o $f\ge0$, altrimenti valore assoluto |
 | **Previsione** | Tolgo $\log$ e funzioni limitate, leggo $p$ o $\alpha$ e uso la regola del riquadro B |
 | Prevedo che **converge** | Cerco una funzione **più grande** che converge |
 | Prevedo che **diverge** | Cerco una funzione **più piccola** che diverge |
+
+</td>
+<td valign="top">
+
+| Pezzi da sostituire | Converge: più grande | Diverge: più piccola |
+| --- | --- | --- |
+| $\lvert\sin x\rvert$, $\lvert\cos x\rvert$ | $\le1$ | |
+| $\log x$ a $+\infty$ | $\le\sqrt x$ | $\ge1$ |
+| $\lvert\log x\rvert$ in $0$ | $\le\frac{1}{\sqrt x}$ | $\ge1$ |
+
+</td>
+</tr>
+</table>
 
 | Disuguaglianze tipiche | Esempio |
 | --- | --- |
