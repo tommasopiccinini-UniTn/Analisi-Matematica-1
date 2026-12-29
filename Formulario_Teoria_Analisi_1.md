@@ -17,17 +17,17 @@ Una cosa che il testo non dice può essere vera solo se la ricavi con un teorema
 
 | Controesempio | Domanda (prova) | Opzione falsa che smentisce |
 | :--- | :--- | :--- |
-| $\lvert x\rvert$ | "$f$ limitata su $[0,1]$: quale è corretta?" (27/06/24) | continua ⇒ derivabile |
-| $x^4$ | "$f\in C^2$, $x_0$ unico punto di minimo relativo" (27/06/24) | $f''(x_0)>0$ |
-| $\frac1x$ | "$f$ continua e illimitata su $(0,+\infty)$" (10/02/26) | se il limite a $+\infty$ esiste, non è finito |
-| $1-e^{-x}$ | "$f$ continua su $[0,+\infty)$, $f(0)=0$, limite $1$" (22/01/25) | ha massimo e minimo |
-| $e^{-x^2}$ | "$f$ continua, limiti $0$ a $\pm\infty$" (18/02/25) | $f(x)=0$ ha una soluzione |
-| $\cos x$ | "$f$ pari, limitata, non costante" (06/11/26) | esiste il limite a $\infty$ |
-| costante | "$f:[0,1]\to[0,1]$ non invertibile" (27/06/24) | $f$ non è continua |
-| gradino | "$f$ limitata e monotona" (31/10/25) | $f$ è continua |
-| $x^2$ sui razionali, $0$ altrove | "$\lvert f(x)\rvert\le x^2$ su $(-1,1)$" (22/01/25) | $f$ continua o derivabile su $(-1,1)$ |
-| $(-1)^n$ | "$a_n$ convergente, $b_n\to+\infty$: come è $(-1)^na_nb_n$?" (15/07/24) | che non possa essere limitata e non convergente |
-| $\frac1n$ | "$a_n>0$: quale è vera?" (27/06/24) | $\sum a_n^2$ converge ⇒ $\sum a_n$ converge |
+| $\lvert x\rvert$ | $f$ limitata su $[0,1]$: quale è corretta? (27/06/24) | continua ⇒ derivabile |
+| $x^4$ | $f\in C^2$, $x_0$ unico punto di minimo relativo (27/06/24) | $f''(x_0)>0$ |
+| $\frac1x$ | $f$ continua e illimitata su $(0,+\infty)$ (10/02/26) | se il limite a $+\infty$ esiste, non è finito |
+| $1-e^{-x}$ | $f$ continua su $[0,+\infty)$, $f(0)=0$, limite $1$ (22/01/25) | ha massimo e minimo |
+| $e^{-x^2}$ | $f$ continua, limiti $0$ a $\pm\infty$ (18/02/25) | $f(x)=0$ ha una soluzione |
+| $\cos x$ | $f$ pari, limitata, non costante (06/11/26) | esiste il limite a $\infty$ |
+| costante | $f:[0,1]\to[0,1]$ non invertibile (27/06/24) | $f$ non è continua |
+| gradino | $f$ limitata e monotona (31/10/25) | $f$ è continua |
+| $x^2$ sui razionali, $0$ altrove | $\lvert f(x)\rvert\le x^2$ su $(-1,1)$ (22/01/25) | $f$ continua o derivabile su $(-1,1)$ |
+| $(-1)^n$ | $a_n$ convergente, $b_n\to+\infty$: come è $(-1)^na_nb_n$? (15/07/24) | che non possa essere limitata e non convergente |
+| $\frac1n$ | $a_n>0$: quale è vera? (27/06/24) | $\sum a_n^2$ converge ⇒ $\sum a_n$ converge |
 
 ## 2 · Controlli veloci
 
@@ -77,7 +77,7 @@ Una cosa che il testo non dice può essere vera solo se la ricavi con un teorema
 | $\frac00$ con somme che si cancellano | Taylor fino al primo termine non nullo | rapporto | $\frac{a_{n+1}}{a_n}\to L$: $L<1$ ⇒ $0$, $L>1$ ⇒ $\infty$ |
 | $\frac\infty\infty$ | termini dominanti | $1^\infty$ | $\left(1+\frac an\right)^n\to e^a$ |
 | $\infty-\infty$ con radici | $\sqrt A-\sqrt B=\frac{A-B}{\sqrt A+\sqrt B}$ | argomento $\frac1n\to0$ | $n\sin\frac1n\to1$ (equivalenze) |
-| $f^g$, $1^\infty$ | $e^{g\log f}$, $\;e^{\lim g(f-1)}$ | binomiali | $\binom nk\sim\frac{n^k}{k!}$ |
+| $f^g$, $1^\infty$ | $e^{g\log f}$, $e^{\lim g(f-1)}$ | binomiali | $\binom nk\sim\frac{n^k}{k!}$ |
 | parametro $\alpha$ | $f\sim cx^k$: $\frac{f}{x^\alpha}\to0$ se $\alpha<k$, $c$ se $\alpha=k$, $\infty$ se $\alpha>k$ | oscillanti | $(-1)^n\cdot(\text{qualcosa}\to0)\to0$ |
 
 | Complessi: potenze | | Complessi: equazioni | |
