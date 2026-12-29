@@ -8,7 +8,7 @@
 
 | Consegna | Serie | Integrali |
 | --- | --- | --- |
-| **Definizione** (integrale generalizzato) | | $f$ integrabile in $[a,M]$ per ogni $M>a$:<br>$\displaystyle\int_a^{+\infty}f\thinspace dx$ = 🔵 per $M\to+\infty$ di $\displaystyle\int_a^Mf\thinspace dx$<br>Esiste finito → 🟢, cioè $f$ è integrabile in senso generalizzato |
+| **Integrale generalizzato** | | **🟢** se il totale è un numero finito $I$:<br>$\displaystyle\int_a^{M}f\thinspace dx\to I$ per $M\to+\infty$<br>**Allora il pezzo che resta va a $0$**:<br>$\displaystyle\int_M^{+\infty}f\thinspace dx=I-\int_a^{M}f\thinspace dx\to I-I=0$ |
 | **"Calcolare"** | **Geometrica** $Cq^n$: $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ se $\lvert q\rvert<1$ → 🟢<br>$q=\dfrac{a_{n+1}}{a_n}$<br>**Telescopica** · 🔵 di $a_m-a_{n+1}$ | Convergenza punti problematici → primitiva → calcolo integrale spezzato su 🔵 punti problematici.<br>Finito → 🟢 a quel valore. $\pm\infty$ → 🔴 |
 | **"Studiare il carattere"**, "la convergenza" | Riquadro B | Riquadro B, niente primitiva |
 
