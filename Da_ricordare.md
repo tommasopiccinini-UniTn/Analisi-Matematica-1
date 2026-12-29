@@ -13,6 +13,6 @@
 | **Esponenti** | $e^{-t^2}\ne e^{-2t}$ |
 | **Geometrica** | $q=\dfrac{a_{n+1}}{a_n}$, somma $=\dfrac{\text{primo termine}}{1-q}$ se $\lvert q\rvert<1$ |
 | **Telescopica** | $\sum(a_n-a_{n+1})$ = primo $a_n$ − 🔵 $a_n$. Con $\sum(a_{n+1}-a_n)$ il segno si inverte |
-| **$a_n$ nella telescopica** | è solo il primo pezzo, non tutta la parentesi |
+| **$a_n$ nella telescopica** | è solo il pezzo con $n$, non tutta la parentesi |
 
 🔵 = lim
