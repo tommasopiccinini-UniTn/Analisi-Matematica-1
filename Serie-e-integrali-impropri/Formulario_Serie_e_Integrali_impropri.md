@@ -15,9 +15,9 @@
 
 | Cosa vedo | Criterio | Serie $\sum a_n$ | Integrali $\int f$ |
 | --- | --- | --- | --- |
-| **Dove è il problema?** | | Sempre $n\to+\infty$ | Un estremo, un punto qualsiasi $f\to\pm\infty$ (🔵 di $f$): denominatore $\to0$, $\log$ di qualcosa $\to0^+$.<br>Più di uno → spezzo. 🟢 solo se convergono **tutti** i pezzi |
-| $a_n=\int f\thinspace dx$, con $n$ negli estremi | **Tolgo l'integrale**, poi criteri tabella | **Estremi coincidono** per $n\to+\infty$: $f\sim g$ → primitiva di $g$ → estremi<br>**Non coincidono**: 🔵 di $a_n$<br>• $\ne0$ → **non converge**<br>• $=0$ → primitiva di $f$ → estremi | Non c'è |
-| Non tende a $0$ | **Condizione necessaria**<br>🔵 di $a_n$ | **Non converge** | ⚠️ Non vale: nessuna conclusione |
+| **Dove è il problema?** | | Sempre $n\to+\infty$ | Un estremo, un punto qualsiasi $f\to\pm\infty$ (🔵 di $f$): denominatore $\to0$, $\log$ di qualcosa $\to0^+$.<br>Più di uno → spezzo. 🟢 solo se 🟢 **tutti** i pezzi |
+| $a_n=\int f\thinspace dx$, con $n$ negli estremi | **Tolgo l'integrale**, poi criteri tabella | **Estremi coincidono** per $n\to+\infty$: $f\sim g$ → primitiva di $g$ → estremi<br>**Non coincidono**: 🔵 di $a_n$<br>• $\ne0$ → **non 🟢**<br>• $=0$ → primitiva di $f$ → estremi | Non c'è |
+| Non tende a $0$ | **Condizione necessaria**<br>🔵 di $a_n$ | **Non 🟢** | ⚠️ Non vale: nessuna conclusione |
 | Cambia segno | **Assoluta**: studio $\lvert a_n\rvert$ o $\lvert f\rvert$ con le righe sotto | 🟢 → **🟢 assolutamente**.<br>Diverge → se i segni sono alterni, Leibniz (ultima riga) | 🟢 → 🟢 $\int f$.<br>Diverge → nessuna conclusione |
 | Esponenziali $b^n$, $n^n$, tutto alla $n$ | **Radice**, $a_n\ge0$<br>🔵 di $\sqrt[n]{a_n}$, dà $L$ | $L<1$ 🟢, $L>1$ diverge, $L=1$ nessuna conclusione | Non c'è. Con $e^{-x}$ a $+\infty$: confronto con $\frac{1}{x^2}$ |
 | Fattoriali $n!$, $(3n)!$ | **Rapporto**, $a_n>0$<br>🔵 di $\frac{a_{n+1}}{a_n}$, dà $L$ | $L<1$ 🟢, $L>1$ diverge, $L=1$ nessuna conclusione | Non c'è |
@@ -59,22 +59,22 @@
 | $\log n\le n$ | $\frac{1}{\log n}\ge\frac1n$ → diverge |
 | Togliere o maggiorare un pezzo | $\frac{1}{n-\sqrt n}>\frac1n$ → diverge |
 
-⚠️ Più grande e divergente, oppure più piccola e convergente → **nessuna conclusione**.
+⚠️ Più grande e divergente, oppure più piccola e 🟢 → **nessuna conclusione**.
 
-⚠️ Tendere a $0$ **non basta** per convergere: $\frac1n\to0$ e $\frac1x\to0$, ma $\sum\frac1n$ e $\int_1^{+\infty}\frac1x\thinspace dx$ divergono.
+⚠️ Tendere a $0$ **non basta** per 🟢: $\frac1n\to0$ e $\frac1x\to0$, ma $\sum\frac1n$ e $\int_1^{+\infty}\frac1x\thinspace dx$ divergono.
 
 ## Schema mentale per l’esame
 
 | Consegna | Cosa riconoscere | Criterio | Formula | Quando puoi concludere |
 | --- | --- | --- | --- | --- |
-| **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](README.md#2-serie-geometriche) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ | $\lvert q\rvert<1$ → 🟢.<br> $\lvert q\rvert\ge 1$ e $a_m\ne 0$ → non converge. |
-| **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](README.md#3-serie-telescopiche)<br>🔵 | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(a_m-a_{n+1})$ | Limite finito → 🟢 a quel valore.<br> Limite infinito o inesistente → non converge. |
+| **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](README.md#2-serie-geometriche) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ | $\lvert q\rvert<1$ → 🟢.<br> $\lvert q\rvert\ge 1$ e $a_m\ne 0$ → non 🟢. |
+| **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](README.md#3-serie-telescopiche)<br>🔵 | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(a_m-a_{n+1})$ | Limite finito → 🟢 a quel valore.<br> Limite infinito o inesistente → non 🟢. |
 | **Studiare il carattere** | $1/n^p$ con $p$ costante | [Armonica generalizzata](README.md#9-serie-armonica-generalizzata) | $\displaystyle\sum_{n=1}^{+\infty}\frac{1}{n^p}$ | $p>1$ → 🟢.<br> $p\le 1$ → diverge a $+\infty$. |
 | **Studiare il carattere** | Polinomi, radici, termini dominanti | [Confronto asintotico](README.md#8-confronto-asintotico)<br>🔵 | $\displaystyle L=\lim_{n\to+\infty}\frac{a_n}{b_n}$ <br> $a_n,b_n>0$ da un certo indice in poi | $0<L<+\infty$ → stesso carattere.<br> $L=0$ e $\sum b_n$ 🟢 → 🟢.<br> $L=+\infty$ e $\sum b_n$ diverge → diverge. |
-| **Studiare il carattere** | Fattoriali, esponenziali, potenze $n^n$ | [Rapporto](#criterio-del-rapporto)<br>🔵 | $\displaystyle L=\lim_{n\to+\infty}\left\lvert\frac{a_{n+1}}{a_n}\right\rvert$ | $L<1$ → 🟢 assolutamente.<br> $L=1$ → nessuna conclusione.<br> $L>1$ → non converge. |
+| **Studiare il carattere** | Fattoriali, esponenziali, potenze $n^n$ | [Rapporto](#criterio-del-rapporto)<br>🔵 | $\displaystyle L=\lim_{n\to+\infty}\left\lvert\frac{a_{n+1}}{a_n}\right\rvert$ | $L<1$ → 🟢 assolutamente.<br> $L=1$ → nessuna conclusione.<br> $L>1$ → non 🟢. |
 | **Studiare il carattere** | Tutto il termine alla $n$, oppure $n$ all'esponente ($b_n^{\thinspace n}$, $e^n$, $n^{\sqrt n}$).<br> ⚠️ Con **fattoriali** usa il **rapporto**: $\frac{(n+1)!}{n!}=n+1$, mentre $\sqrt[n]{n!}$ non si calcola. | [Radice n-esima](../Lezioni/Lezione_20261210.pdf) (lezione 10/12, slide 28)<br>🔵 | $\displaystyle L=\lim_{n\to+\infty}\sqrt[n]{a_n}$, $a_n>0$ <br> $\sqrt[n]{b_n^{\thinspace n}}=b_n$ <br> $f^{\thinspace g}=e^{\thinspace g\log f}$ | $L<1$ → 🟢.<br> $L=1$ → nessuna conclusione.<br> $L>1$ → diverge. |
 | **Studiare il carattere** | Logaritmi al denominatore, primitive riconoscibili | [Integrale](README.md#7-criterio-integrale)<br>🔵 | $\displaystyle I=\int_m^{+\infty}f(x)\,dx$ <br> $a_n=f(n)$, $f$ non negativa, decrescente e tendente a $0$ | $I<+\infty$ → 🟢.<br> $I=+\infty$ → diverge a $+\infty$. |
-| **Studiare la convergenza assoluta** | Segni alterni, fattore $(-1)^n$ | Valore assoluto e criteri precedenti | $\displaystyle\sum_{n=m}^{+\infty}\lvert a_n\rvert$ | 🟢 → convergenza assoluta.<br> Diverge → studia $\sum a_n$. Se questa 🟢, è solo semplice. |
+| **Studiare la convergenza assoluta** | Segni alterni, fattore $(-1)^n$ | Valore assoluto e criteri precedenti | $\displaystyle\sum_{n=m}^{+\infty}\lvert a_n\rvert$ | 🟢 → 🟢 assolutamente.<br> Diverge → studia $\sum a_n$. Se questa 🟢, è solo semplice. |
 
 ## Criterio del rapporto
 
