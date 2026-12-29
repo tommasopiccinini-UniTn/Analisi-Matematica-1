@@ -50,8 +50,23 @@ Una cosa che il testo non dice può essere vera solo se la ricavi con un teorema
 | **Lagrange** | in mezzo c'è un punto in cui la pendenza è quella della retta fra gli estremi | stesse ipotesi senza $f(a)=f(b)$ ⇒ $\exists c:\ f'(c)=\frac{f(b)-f(a)}{b-a}$ | $\lvert x\rvert$ |
 | **Monotonia** | il segno della derivata dice se sale o scende | $f'>0$ su un intervallo ⇒ $f$ strettamente crescente | — |
 | **Derivabile ⇒ continua** | se ha la derivata è anche continua, ma non viceversa | derivabile ⇒ continua | $\lvert x\rvert$: continua ma non derivabile |
-| **Fondamentale del calcolo** | la derivata della funzione integrale è la funzione dentro | $\left(\int_a^xf(t)\thinspace dt\right)'=f(x)$; con estremo $g(x)$: $f(g(x))\thinspace g'(x)$ | gradino: integrabile ma non continua |
+| **Fondamentale del calcolo** | la derivata della funzione integrale è la funzione dentro | $f$ continua ⇒ $\left(\int_a^xf(t)\thinspace dt\right)'=f(x)$; con estremo $g(x)$: $f(g(x))\thinspace g'(x)$ | gradino: integrabile ma non continua |
 | **Stima con $x^2$** | se $f$ è schiacciata fra $-x^2$ e $x^2$, in $0$ vale $0$ e ha derivata $0$; altrove non si sa niente | $\lvert f(x)\rvert\le x^2$ ⇒ $f(0)=0$, $f'(0)=0$ | $x^2$ sui razionali, $0$ altrove |
+
+### Integrali
+
+| Regola | Ipotesi | Cosa dice | Trabocchetto |
+| :--- | :--- | :--- | :--- |
+| **Linearità** | $f,g$ integrabili | somme e costanti si separano: $\int_a^b(\alpha f+\beta g)=\alpha\int_a^bf+\beta\int_a^bg$ | col prodotto no: $\int_0^1x\cdot x=\frac13$, ma $\int_0^1x\cdot\int_0^1x=\frac14$ |
+| **Additività** | $f$ integrabile, $a<r<b$ | si può spezzare: $\int_a^bf=\int_a^rf+\int_r^bf$ | — |
+| **Estremi scambiati** | $f$ integrabile | cambia il segno: $\int_b^af=-\int_a^bf$, e $\int_a^af=0$ | — |
+| **Positività** | $f\ge0$, $a<b$ | $\int_a^bf\ge0$ | non al contrario: $\int_{-1}^2x=\frac32>0$, ma $x$ non è sempre $\ge0$ |
+| **Monotonia** | $f\ge g$, $a<b$ | funzione più grande, integrale più grande: $\int_a^bf\ge\int_a^bg$ | non al contrario |
+| **Modulo** | $f$ integrabile, $a<b$ | $\left\lvert\int_a^bf\right\rvert\le\int_a^b\lvert f\rvert$ | non è un uguale: $\int_{-1}^1x=0$, ma $\int_{-1}^1\lvert x\rvert=1$ |
+| **Media** | $f$ **continua** su $[a,b]$ | $f$ prende il suo valore medio: $\exists x_0\in[a,b]:\ f(x_0)=\frac1{b-a}\int_a^bf$ | gradino su $[-1,1]$: media $0$, ma vale solo $-1$ e $1$ |
+| **Confronto** (impropri) | $0\le f\le g$ | $\int g$ converge ⇒ $\int f$ converge<br>$\int f$ diverge ⇒ $\int g$ diverge | $\int g$ diverge o $\int f$ converge: nessuna conclusione |
+| **Confronto asintotico** (impropri) | $f,g>0$ e $f\sim g$ nel punto problematico | $\int f$ converge ⇔ $\int g$ converge | se cambia segno non vale |
+| **Convergenza assoluta** (impropri) | $\int\lvert f\rvert$ converge | $\int f$ converge | non al contrario: $\int_1^{+\infty}\frac{\sin x}{x}dx$ converge, col modulo no |
 
 ## 4 · Zoccolo duro
 
