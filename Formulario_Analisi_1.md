@@ -139,6 +139,7 @@ La forma $\frac{\sin^2x}{1+\cos x}$ richiede $\cos x\neq-1$. Le formule con la t
 | :--- | :--- | :--- | :--- |
 | **Forma algebrica** | $z=x+iy,\ i^2=-1$ | $\mathrm{Re}\thinspace z=x$ | $\mathrm{Im}\thinspace z=y$ |
 | **Coniugato e modulo** | $\bar z=x-iy,\ \lvert z\rvert=\sqrt{x^2+y^2}$ | $z\bar z=\lvert z\rvert^2$ | $\frac1z=\frac{\bar z}{\lvert z\rvert^2}$, $z\neq0$ |
+| **$z$ diviso $\bar z$** ($z\ne0$) | Moltiplica sopra e sotto per $z$ | $\frac{z}{\bar z}=\frac{z\cdot z}{\bar z\cdot z}=\frac{z^2}{\lvert z\rvert^2}$ | Il modulo è sempre $1$ |
 | **Eulero** | $e^{i\theta}=\cos\theta+i\sin\theta$ | $z=re^{i\theta}=r(\cos\theta+i\sin\theta)$ | $r=\lvert z\rvert,\ x=r\cos\theta,\ y=r\sin\theta$ |
 | **Operazioni** | $z_1\pm z_2=(x_1\pm x_2)+i(y_1\pm y_2)$ | $z_1z_2=r_1r_2e^{i(\theta_1+\theta_2)}$ | $\frac{z_1}{z_2}=\frac{r_1}{r_2}e^{i(\theta_1-\theta_2)}$, $z_2\neq0$ |
 | **Potenze — De Moivre** | $z^n=r^ne^{in\theta}=r^n[\cos(n\theta)+i\sin(n\theta)]$ | $n\in\mathbb Z$ | $n<0\Rightarrow z\neq0$ |
