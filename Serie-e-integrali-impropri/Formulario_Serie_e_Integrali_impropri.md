@@ -8,6 +8,7 @@
 
 | Consegna | Serie | Integrali |
 | --- | --- | --- |
+| **Integrale generalizzato** | | **🟢** se il totale è un numero finito $I$:<br>$\displaystyle\int_a^{n}f\thinspace dx\to I$ per $n\to+\infty$<br>**Allora il pezzo che resta va a $0$**:<br>$\displaystyle\int_n^{+\infty}f\thinspace dx=I-\int_a^{n}f\thinspace dx\to I-I=0$ per $n\to+\infty$ |
 | **"Calcolare"** | **Geometrica** $Cq^n$: $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ se $\lvert q\rvert<1$ → 🟢<br>$q=\dfrac{a_{n+1}}{a_n}$<br>**Telescopica** · 🔵 di $a_m-a_{n+1}$ | Convergenza punti problematici → primitiva → calcolo integrale spezzato su 🔵 punti problematici.<br>Finito → 🟢 a quel valore. $\pm\infty$ → 🔴 |
 | **"Studiare il carattere"**, "la convergenza" | Riquadro B | Riquadro B, niente primitiva |
 
