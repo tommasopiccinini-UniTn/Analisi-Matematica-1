@@ -91,7 +91,7 @@ Una cosa che il testo non dice può essere vera solo se la ricavi con un teorema
 
 | Carattere di una serie | | Numero di soluzioni | |
 | :--- | :--- | :--- | :--- |
-| prima di tutto | $a_n\not\to0$ ⇒ diverge | prima di tutto | $g(x)=\text{sinistra}-\text{destra}=0$ |
+| prima di tutto | $a_n\not\to0$ ⇒ non converge | prima di tutto | $g(x)=\text{sinistra}-\text{destra}=0$ |
 | termini positivi | confronto con $\frac1{n^p}$ (converge se $p>1$) o con $q^n$ (converge se $\lvert q\rvert<1$) | estremi | dominio, valori o limiti agli estremi |
 | fattoriali, esponenziali | rapporto; con potenze alla $n$ radice: $L<1$ converge, $L>1$ diverge, $L=1$ non decide | monotonia | segno di $g'$ |
 | segni alterni | prima $\sum\lvert a_n\rvert$, poi Leibniz ($b_n$ decrescente, $b_n\to0$) | valori chiave | $g$ nei massimi e minimi locali |
