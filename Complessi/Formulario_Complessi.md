@@ -9,11 +9,11 @@ $r=\lvert z\rvert$ è il modulo, $\theta$ è l'angolo di $z$.
 | **Un numero da calcolare**: $(1+i)^5$, $i^{2023}$, una frazione | Potenza: angolo **per** $n$ → riquadro B | 1 |
 | **$z^n$ = numero** | Radici: angolo **diviso** $n$ → riquadro B | 2 |
 | **Solo $z$**, senza $\overline{z}$, $\lvert z\rvert$, Re, Im | • $z^2$ e $z$: formula di secondo grado<br>• $z^{2n}$ e $z^n$: pongo $t=z^n$, trovo $t$, poi faccio le radici<br>• $\frac{1}{z}$: prima moltiplico per $z$ | 3, 4 |
+| **Moduli sommati** $=0$ | Ogni modulo deve fare $0$: risolvo i pezzi e tengo gli $z$ in comune | 11 |
+| **Che figura è?** $\lvert z-a\rvert=\dots$ | Riquadro E | 12 |
 | **$\overline{z}$ o $\lvert z\rvert$, solo prodotti e potenze**: un termine per lato (se serve, prima sposto) | Modulo dei due membri → riquadro C | 5, 6, 7 |
 | **La stessa parentesi** su $z$ e su $\overline{z}$: $(\overline{z}+2)^3=z+2$ (se serve, prima sposto) | Pongo $w=z+2$, quindi $\overline{w}=\overline{z}+2$ → riquadro C | 8 |
 | **Somme** con $\overline{z}$, $\lvert z\rvert$, oppure **Re, Im**, oppure un sistema | $z=x+iy$ → riquadro D | 9, 10 |
-| **Moduli sommati** $=0$ | Ogni modulo deve fare $0$: risolvo i pezzi e tengo gli $z$ in comune | 11 |
-| **Che figura è?** $\lvert z-a\rvert=\dots$ | Riquadro E | 12 |
 
 **B · Potenza o radice?**
 
