@@ -6,9 +6,9 @@ $r=\lvert z\rvert$ è il modulo, $\theta$ è l'angolo di $z$.
 
 | Cosa vedo | Cosa faccio | Esempio |
 | --- | --- | --- |
-| **"Quale affermazione è vera?"** | Riquadro F | |
-| **Un'espressione con frazioni**, anche elevata a potenza | Prima la riduco ad $a+ib$: $i^n$ con il resto, denominatori via con il coniugato (tabella "Per cosa moltiplico?"). Poi, se c'è la potenza, riquadro B | 2 |
+| **Un'espressione con frazioni da calcolare**, senza incognita, anche elevata a potenza | Prima la riduco ad $a+ib$: $i^n$ con il resto, denominatori via con il coniugato (tabella "Per cosa moltiplico?"), sommo. Poi, se c'è la potenza, riquadro B | 2 |
 | **Una potenza da calcolare**: $(1+i)^5$, $i^{2023}$ | Angolo **per** $n$ → riquadro B | 1 |
+| **"Quale affermazione è vera?"** su uno $z$ qualsiasi | Riquadro F | |
 | **$z^n$ = numero**, "le radici di…" | Angolo **diviso** $n$ → riquadro B | 3 |
 | **Solo $z$**, senza $\overline{z}$, $\lvert z\rvert$, Re, Im | • Solo $z$ alla prima: la ricavo e tolgo la frazione<br>• $z^2$ e $z$: formula di secondo grado<br>• $z^{2n}$ e $z^n$: pongo $t=z^n$, trovo $t$, poi faccio le radici<br>• $\frac{1}{z}$: prima moltiplico per $z$ | 4, 5 |
 | **Un sistema** | $z=x+iy$ in tutte e due → riquadro D | 12 |
