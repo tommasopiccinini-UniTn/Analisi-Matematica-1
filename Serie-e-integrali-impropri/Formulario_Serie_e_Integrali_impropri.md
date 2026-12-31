@@ -1,92 +1,106 @@
-# Serie e integrali impropri · Formulario
+# Serie e integrali impropri Formulario
 
-[Appunti ed esercizi](README.md)
+[Appunti ed esercizi](https://github.com/tommasopiccinini-unitn/analisi-matematica-1/blob/main/Serie-e-integrali-impropri/README.md)
 
-🔵 = lim · 🟢 = converge · 🔴 = diverge
+🔵 lim 🟢 converge 🟢**S** converge semplicemente 🟢**A** converge assolutamente 🔴 diverge $\textcolor{magenta}{\boldsymbol{\div}}$ rapporto $\textcolor{magenta}{\boldsymbol{\surd}}$ radice $\textcolor{magenta}{\boldsymbol{\sim}}$ confronto asintotico $\textcolor{magenta}{\boldsymbol{=}}$ confronto $\textcolor{magenta}{\boldsymbol{\int}}$ criterio integrale $\textcolor{magenta}{\mathbf{L}}$ Leibniz
 
-**A · Cosa chiede il testo**
+**Cosa chiede il testo**
 
 | Consegna | Serie | Integrali |
 | --- | --- | --- |
-| **Integrale generalizzato** | | **🟢** se il totale è un numero finito $I$:<br>$\displaystyle\int_a^{n}f\thinspace dx\to I$ per $n\to+\infty$<br>**Allora il pezzo che resta va a $0$**:<br>$\displaystyle\int_n^{+\infty}f\thinspace dx=I-\int_a^{n}f\thinspace dx\to I-I=0$ per $n\to+\infty$ |
-| **"Calcolare"** | **Geometrica** $Cq^n$: $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ se $\lvert q\rvert<1$ → 🟢<br>$q=\dfrac{a_{n+1}}{a_n}$<br>**Telescopica** · 🔵 di $a_m-a_{n+1}$ | Convergenza punti problematici → primitiva → calcolo integrale spezzato su 🔵 punti problematici.<br>Finito → 🟢 a quel valore. $\pm\infty$ → 🔴 |
-| **"Studiare il carattere"**, "la convergenza" | Riquadro B | Riquadro B, niente primitiva |
+| **Integrale generalizzato** | | 🟢 $\textcolor{orange}{F}$ = $\int_a^{n\to+\infty}f\thinspace dx$:<br>$\int_n^{+\infty}f\thinspace dx=I-\textcolor{orange}{F}\to I-I=\mathbf{0}$ |
+| **"Calcolare"** | **Geometrica** $Cq^n$: $\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ se $\lvert q\rvert<1$ → 🟢<br>$q={a_{n+1}}/{a_n}$<br> $\frac{b^n+c^n}{d^n}=\left(\frac bd\right)^n+\left(\frac cd\right)^n$ (es. 1)<br>**Telescopica**: $c_n-c_{n+1}$: $c_m-$ 🔵 $c_{n+1}$<br>$c_{n+1}-c_n$, cambio segno<br> **$\frac{x^n}{n!}$**: $\sum_{n=0}^{+\infty}\frac{x^n}{n!}=e^x$ (es. 2) | Convergenza punti problematici → primitiva → calcolo integrale spezzato su 🔵 punti problematici.<br>Finito → 🟢 a quel valore. $\pm\infty$ → 🔴 |
+| **Studiare il carattere (convergenza)** | Tabella Criteri | Tabella Criteri, niente primitiva |
+|**"Al variare di $x$" (raggio di convergenza)** | $\textcolor{magenta}{\boldsymbol{\div}}$ o $\textcolor{magenta}{\boldsymbol{\surd}}$ su $\lvert a_n\rvert$: → $L$ che dipende da $x$ (es. 3)<br>$L<1$ → 🟢**A**, $L>1$ → non 🟢<br>$L=1$ → metto quegli $x$ in $a_n$ e studio carattere<br> | Parametro $\alpha$ nell'esponente: $\textcolor{magenta}{\boldsymbol{\sim}}$ o $\textcolor{magenta}{\boldsymbol{=}}$, impongo condizione 🟢 sull'esponente e ricavo $\alpha$. |
 
-**B · Quale criterio** (in ordine)
+**Criteri** (in ordine)
 
 | Cosa vedo | Criterio | Serie $\sum a_n$ | Integrali $\int f$ |
 | --- | --- | --- | --- |
+| Non tende a $0$ | **Condizione necessaria**<br>🔵 di $a_n$ | **Non 🟢** | A $\pm\infty$ (es. 5):<br>• 🔵 di $f$ esiste ed è $\ne0$ (anche $\pm\infty$) → 🔴<br>• 🔵 di $f$ non esiste → nessuna conclusione |
 | **Dove è il problema?** | | Sempre $n\to+\infty$ | Un estremo, un punto qualsiasi $f\to\pm\infty$ (🔵 di $f$): denominatore $\to0$, $\log$ di qualcosa $\to0^+$.<br>Più di uno → spezzo. 🟢 solo se 🟢 **tutti** i pezzi |
+| **Semplificazioni** (es. 4) | | • $\cos(\pi n)=(-1)^n$<br>• $\sin(\pi n+\beta)=(-1)^n\sin\beta$<br>• $\binom{n}{k}=\frac{n!}{k!\thinspace(n-k)!}$<br>• $\lvert\sin n\rvert\le1$, $\lvert\cos n\rvert\le1$ | |
 | $a_n=\int f\thinspace dx$, con $n$ negli estremi | **Tolgo l'integrale**, poi criteri tabella | **Estremi coincidono** per $n\to+\infty$: $f\sim g$ → primitiva di $g$ → estremi<br>**Non coincidono**: 🔵 di $a_n$<br>• $\ne0$ → **non 🟢**<br>• $=0$ → primitiva di $f$ → estremi | Non c'è |
-| Non tende a $0$ | **Condizione necessaria**<br>🔵 di $a_n$ | **Non 🟢** | ⚠️ Non vale: nessuna conclusione |
-| Cambia segno | **Assoluta**: studio $\lvert a_n\rvert$ o $\lvert f\rvert$ con le righe sotto | 🟢 → **🟢 assolutamente**.<br>🔴 → se i segni sono alterni, Leibniz (ultima riga) | 🟢 → 🟢 $\int f$.<br>🔴 → nessuna conclusione |
-| Esponenziali $b^n$, $n^n$, tutto alla $n$ | **Radice**, $a_n\ge0$<br>🔵 di $\sqrt[n]{a_n}$, dà $L$ | $L<1$ 🟢, $L>1$ 🔴, $L=1$ nessuna conclusione | Non c'è. Con $e^{-x}$ a $+\infty$: confronto con $\frac{1}{x^2}$ |
-| Fattoriali $n!$, $(3n)!$ | **Rapporto**, $a_n>0$<br>🔵 di $\frac{a_{n+1}}{a_n}$, dà $L$ | $L<1$ 🟢, $L>1$ 🔴, $L=1$ nessuna conclusione | Non c'è |
-| Potenze, radici, polinomi, Taylor | **Confronto asintotico**, termini $>0$: stesso carattere<br>Con $\sim$ già noto: niente limite.<br>Altrimenti 🔵 di $\frac{a_n}{b_n}$ o $\frac{f}{g}$ | $a_n\sim\frac{c}{n^p}$:<br>$p>1$ 🟢, $p\le1$ 🔴 | A $\pm\infty$, $f\sim\frac{c}{\lvert x\rvert^\alpha}$:<br>$\alpha>1$ 🟢, $\alpha\le1$ 🔴.<br>In un **numero** $x_0$, $f\sim\frac{c}{(x-x_0)^\alpha}$, **al contrario**:<br>$\alpha<1$ 🟢, $\alpha\ge1$ 🔴 |
-| $\sin$, $\cos$ che oscillano, $\log$ con $p\ne1$ | **Confronto**, $0\le a_n\le b_n$ oppure $0\le f\le g$ | Riquadro C | Riquadro C |
-| $\log$ al denominatore con $p=1$ | **Criterio integrale**: $a_n=f(n)$, $f\ge0$, decrescente, $f$ 🔵 $0$ | $\int f$ 🟢 → 🟢.<br>$\int f$ 🔴 → 🔴 | 🔵 della primitiva, con $t=\log x$:<br>$\frac{1}{x(\log x)^\beta}$ a $+\infty$ 🟢 se $\beta>1$, 🔴 se $\beta\le1$ |
-| Segni alterni $(-1)^nb_n$ con $\sum b_n$ 🔴 | **Leibniz**: $b_n\ge0$, $b_n$ 🔵 $0$, $b_n$ decrescente<br>Se $b_n$ con $(\text{base}<0)^n$: no $f'$ | **🟢 semplicemente**, non assolutamente | Non c'è |
+| Cambia segno | **Assoluta**: studio $\lvert a_n\rvert$ o $\int\lvert f\rvert$<br> **<0 da un certo n in poi** : studio $-a_n$ | 🟢 → **🟢A**.<br>🔴 → se i segni sono alterni, $\textcolor{magenta}{\mathbf{L}}$ | 🟢 → 🟢 $\int f$.<br>🔴 → nessuna conclusione |
+|Fattoriali $n!$, $(3n)!$, **anche con** $b^n$ o $n^n$ | **$\textcolor{magenta}{\boldsymbol{\div}}$** & $a_n>0$ & 🔵 di ${a_{n+1}}/{a_n}$ che dà $L$ | $L<1$ 🟢, $L>1$ 🔴, $L=1$: semplifico i fattoriali → $\textcolor{magenta}{\boldsymbol{\sim}}$ | Non c'è |
+| Esponenziali $b^n$, $n^n$, tutto alla $n$, **senza !** | **$\textcolor{magenta}{\boldsymbol{\surd}}$**, $a_n\ge0$<br>🔵 di $\sqrt[n]{a_n}$, dà $L$<br>$\sqrt[n]{n^k}\to1$ | $L<1$ 🟢, $L>1$ 🔴, $L=1$  semplifico → $\textcolor{magenta}{\boldsymbol{\sim}}$ | Non c'è. Con $e^{-x}$ → $+\infty$: $\textcolor{magenta}{\boldsymbol{=}}$ con $\frac{1}{x^2}$ |
+| Potenze, √, polinomi, Taylor | **$\textcolor{magenta}{\boldsymbol{\sim}}$**, termini $>0$: stesso carattere<br>Con $\sim$ già noto: niente limite.<br>Altrimenti 🔵 di $\frac{a_n}{b_n}$ o $\frac{f}{g}$ | $a_n\sim\frac{c}{n^p}$:<br>$p>1$ 🟢, $p\le1$ 🔴 | → $\pm\infty$, $f\sim\frac{c}{\lvert x\rvert^\alpha}$:<br>$\alpha>1$ 🟢, $\alpha\le1$ 🔴.<br>→ **numero** $x_0$, $f\sim\frac{c}{(x-x_0)^\alpha}$, **contrario**:<br>$\alpha<1$ 🟢, $\alpha\ge1$ 🔴 |
+| $\sin$, $\cos$ che oscillano, $\log$ con $p\ne1$, $\log$ al **numeratore** con $p=1$ | **$\textcolor{magenta}{\boldsymbol{=}}$**, $\textcolor{orange}{0\le a_n\le b_n}$ oppure $\textcolor{orange}{0\le f\le g}$ | **1)** $a_n\ge0$, altrimenti $\lvert a_n\rvert$ **2)** tolgo $\log$ e $f$ limitate leggo $p$ **3)** prevedo 🟢: cerco $\textcolor{orange}{\boldsymbol{\le}}$ che 🟢, prevedo 🔴: cerco $0\le b_n\le a_n$ che 🔴<br>$\frac{\log n}{n}\ge\frac1n$ → 🔴 | **1)** $f\ge0$, altrimenti $\lvert f\rvert$ **2)** tolgo $\log$ e $f$ limitate leggo $\alpha$ **3)** prevedo 🟢: cerco $\textcolor{orange}{\boldsymbol{\le}}$ che 🟢, prevedo 🔴: cerco $0\le g\le f$ che 🔴<br>$\frac{\log x}{x}\ge\frac1x$ a $+\infty$ → 🔴 |
+| $\log$ al denominatore con $p=1$ | **$\textcolor{magenta}{\boldsymbol{\int}}$**: $a_n=f(n)$, $f\ge0$, decrescente | $\int f$ 🟢 → 🟢.<br>$\int f$ 🔴 → 🔴 | 🔵 della primitiva, con $t=\log x$:<br>$\frac{1}{x(\log x)^\beta}$ → $+\infty$ $\beta>1$ 🟢, $\beta\le1$ 🔴 |
+| Segni alterni $(-1)^nb_n$ con $\sum b_n$ 🔴 | **$\textcolor{magenta}{\mathbf{L}}$**: $b_n\ge0$, $b_n$ 🔵 $0$, $b_n$ decrescente.<br>Se $b_n$ con $(\text{base}<0)^n$: no $f'$, controllo $b_{n+1}\le b_n$ a mano (es. 6) | **🟢S**, non 🟢**A**.<br> $b_n$ **non** decrescente $\textcolor{magenta}{\mathbf{L}}$ non si usa. Razionalizzo e spezzo in due serie: 🟢 + 🔴 = 🔴 (es. 7) | Non c'è |
 
-**C · Confronto** (da un certo punto in poi, o vicino al problema)
+| $\textcolor{magenta}{\boldsymbol{=}}$ | 🟢 più grande | 🔴 più piccola | $\textcolor{magenta}{\boldsymbol{=}}$ | 🟢 più grande | 🔴 più piccola |
+| --- | --- | --- | --- | --- | --- |
+| $\lvert\sin x\rvert$, $\lvert\cos x\rvert$ | $\le1$ | | $\lvert\log x\rvert$ in $0$ | $\le\frac{1}{\sqrt x}$ | $\ge1$ |
+| $1-\cos x$ | $\le2$ | | $\frac{1}{\log n}$ | | $\ge\frac1n$ |
+| $\log x$ a $+\infty$ | $\le\sqrt x$ | $\ge1$ | $\frac{1}{n-\sqrt n}$ | | $\ge\frac1n$ |
 
-<table>
-<tr>
-<td valign="top">
+**"Quale affermazione è vera?"** Serie per smentire: $\frac1n$, $\frac1{n^2}$, $\frac{(-1)^n}{n}$, $\frac{(-1)^n}{\sqrt n}$.
 
-| Cosa faccio | |
-| --- | --- |
-| Controllo il segno | $a_n\ge0$ o $f\ge0$, altrimenti valore assoluto |
-| **Previsione** | Tolgo $\log$ e funzioni limitate, leggo $p$ o $\alpha$ e uso la regola del riquadro B |
-| Prevedo che **🟢** | Cerco una funzione **più grande** che 🟢 |
-| Prevedo che **🔴** | Cerco una funzione **più piccola** che 🔴 |
-
-</td>
-<td valign="top">
-
-| Pezzi da sostituire | 🟢: più grande | 🔴: più piccola |
+| Vero | Allora | Falso |
 | --- | --- | --- |
-| $\lvert\sin x\rvert$, $\lvert\cos x\rvert$ | $\le1$ | |
-| $\log x$ a $+\infty$ | $\le\sqrt x$ | $\ge1$ |
-| $\lvert\log x\rvert$ in $0$ | $\le\frac{1}{\sqrt x}$ | $\ge1$ |
+| $\sum a_n$ 🟢 $\Rightarrow$ $a_n\to0$  | $a_n\to0$, ${1}/{\lvert a_n\rvert}\to+\infty$ | $a_n\to0$ $\Rightarrow$ $\sum a_n$ 🟢 (1/n 🔴) |
+| $a_n\ge0$ e $\sum a_n$ 🟢 $\Rightarrow$ $\sum a_n^2$ 🟢 | $\sum a_n^2$ 🟢, perché da un certo punto $a_n^2\le a_n$ | • $\sum a_n$ 🟢 $\Rightarrow$ $\sum a_n^2$ 🟢 (es. $\frac{(-1)^n}{\sqrt n}$)<br>• $\sum a_n^2$ 🟢 $\Rightarrow$ $\sum a_n$ 🟢 (es. $\frac1n$ 🔴) |
+| $a_n$ sempre < o > 0 e $\sum a_n$ 🟢 $\Rightarrow$ 🟢**A** | 🟢 e 🟢**A** sono **la stessa cosa** | $\sum a_n$ 🟢 $\Rightarrow$ 🟢**A** (es. $\frac{(-1)^n}{n}$) |
+| $\sum a_n$ 🟢**S** ma non 🟢**A** $\Rightarrow$ soli positivi $=+\infty$, soli negativi $=-\infty$ | I soli termini positivi danno $+\infty$, i soli negativi $-\infty$ | $\sum a_n$ 🟢 $\Rightarrow$ soli positivi 🟢 (es. $\frac{(-1)^n}{n}$) |
+| **Integrale generalizzato** | $\int_n^{+\infty}f\to0$ | $\int_0^{+\infty}f$ 🟢 $\Rightarrow$ $f\to0$, oppure $f$ limitata, oppure $\int\lvert f\rvert$ 🟢 (es. per tutte: $x\sin x^4$) |
 
-</td>
-</tr>
-</table>
+## $\textcolor{magenta}{\boldsymbol{\div}}$ noti $b,c,k\in\mathbb{N}$, $\ \alpha,\beta\in\mathbb{R}$
 
-| Disuguaglianze tipiche | Esempio |
-| --- | --- |
-| $\lvert\sin x\rvert\le1$, $\lvert\cos x\rvert\le1$, $0\le1-\cos x\le2$ | $\frac{1-\cos x}{x^{5/2}}\le\frac{2}{x^{5/2}}$ → a $+\infty$ 🟢 |
-| $\log n\ge1$ per $n\ge3$ | $\frac{\log n}{n}\ge\frac1n$ → 🔴 |
-| $\log n\le n$ | $\frac{1}{\log n}\ge\frac1n$ → 🔴 |
-| Togliere o maggiorare un pezzo | $\frac{1}{n-\sqrt n}>\frac1n$ → 🔴 |
+| $a_n$ | $L$ | $a_n$ | $L$ | $a_n$ | $L$ |
+| --- | --- | --- | --- | --- | --- |
+| $n^n/(c^n\thinspace n!)$ | $e/c$ | $(kn)!/n^{kn}$ | $(k/e)^k$ | $c^n$ | $c$ |
+| $c^n\thinspace n!/n^n$ | $c/e$ | $n^{kn}/(kn)!$ | $(e/k)^k$ | $n^\alpha c^n$ | $c$ |
+| $(bn)^n/(c^n\thinspace n!)$ | $be/c$ | $(kn)!/(bn)^{kn}$ | $(k/(be))^k$ | $n^\alpha/c^n$ | $1/c$ |
+| $c^n\thinspace n!/(bn)^n$ | $c/(be)$ | $(bn)^{kn}/(kn)!$ | $(be/k)^k$ | $e^{n^2}$ | $+\infty$ |
+| $c^n/n!$ | $0$ | $(kn)!/(c^n\thinspace n^{kn})$ | $k^k/(c\thinspace e^k)$ | $e^{-n^2}$ | $0$ |
+| $n!/c^n$ | $+\infty$ | $c^n\thinspace n^{kn}/(kn)!$ | $c\thinspace e^k/k^k$ | $n^n/c^n$ | $+\infty$ |
+| $n^n/(c^n(n+k)!)$ | $e/c$ | $(2n)!/(c^n(n!)^2)$ | $4/c$ | $c^n/n^n$ | $0$ |
+| $c^n(n+k)!/n^n$ | $c/e$ | $c^n(n!)^2/(2n)!$ | $c/4$ | $(1+\alpha/n)^n$ | $1$ |
+| $n^\alpha\thinspace n^n/(c^n\thinspace n!)$ | $e/c$ | $(kn)!/(c^n(n!)^k)$ | $k^k/c$ | $(1+\alpha/n)^{n^2}$ | $e^\alpha$ |
+| $(n+k)^n/(c^n\thinspace n!)$ | $e/c$ | $c^n(n!)^k/(kn)!$ | $c/k^k$ | $(\log n)^\alpha/n^\beta$ | $1$ |
+| $c^n/(n!)^k$ | $0$ | $(3n)!/(c^n\thinspace n!\thinspace(2n)!)$ | $27/(4c)$ | $(\log n)^n$ | $+\infty$ |
+| $(n!)^k/n^{kn}$ | $e^{-k}$ | $(n+k)!/(c^n\thinspace n!)$ | $1/c$ | $e^{\alpha\sqrt n}$ | $1$ |
+| $n^{kn}/(n!)^k$ | $e^k$ | $c^n\thinspace n!/(n+k)!$ | $c$ | $\sqrt[k]{c^nn^\alpha}$ | $\sqrt[k]{c}$ |
 
-⚠️ Più grande e 🔴, oppure più piccola e 🟢 → **nessuna conclusione**.
+## Esempi dei casi aggiunti
 
-⚠️ Tendere a $0$ **non basta** per 🟢: $\frac1n\to0$ e $\frac1x\to0$, ma $\sum\frac1n$ e $\int_1^{+\infty}\frac1x\thinspace dx$ 🔴.
+**1) Somma di due geometriche** $\sum_{n=0}^{+\infty}\frac{1+2^n}{3^n}$
 
-## Schema mentale per l’esame
+- Spezzo: $\sum\left(\frac13\right)^n+\sum\left(\frac23\right)^n$.
+- $\frac{1}{1-\frac13}+\frac{1}{1-\frac23}=\frac32+3=\frac92$
 
-| Consegna | Cosa riconoscere | Criterio | Formula | Quando puoi concludere |
-| --- | --- | --- | --- | --- |
-| **Calcolare la somma** | Forma $Cq^n$ | [Geometrica](README.md#2-serie-geometriche) | $\displaystyle\sum_{n=m}^{+\infty}a_n=\frac{a_m}{1-q}$ | $\lvert q\rvert<1$ → 🟢.<br> $\lvert q\rvert\ge 1$ e $a_m\ne 0$ → non 🟢. |
-| **Calcolare la somma** | Fratti semplici, differenze | [Telescopica](README.md#3-serie-telescopiche)<br>🔵 | $\displaystyle\sum_{n=m}^{+\infty}a_n=\lim_{n\to+\infty}(a_m-a_{n+1})$ | Limite finito → 🟢 a quel valore.<br> Limite infinito o inesistente → non 🟢. |
-| **Studiare il carattere** | $1/n^p$ con $p$ costante | [Armonica generalizzata](README.md#9-serie-armonica-generalizzata) | $\displaystyle\sum_{n=1}^{+\infty}\frac{1}{n^p}$ | $p>1$ → 🟢.<br> $p\le 1$ → 🔴 a $+\infty$. |
-| **Studiare il carattere** | Polinomi, radici, termini dominanti | [Confronto asintotico](README.md#8-confronto-asintotico)<br>🔵 | $\displaystyle L=\lim_{n\to+\infty}\frac{a_n}{b_n}$ <br> $a_n,b_n>0$ da un certo indice in poi | $0<L<+\infty$ → stesso carattere.<br> $L=0$ e $\sum b_n$ 🟢 → 🟢.<br> $L=+\infty$ e $\sum b_n$ 🔴 → 🔴. |
-| **Studiare il carattere** | Fattoriali, esponenziali, potenze $n^n$ | [Rapporto](#criterio-del-rapporto)<br>🔵 | $\displaystyle L=\lim_{n\to+\infty}\left\lvert\frac{a_{n+1}}{a_n}\right\rvert$ | $L<1$ → 🟢 assolutamente.<br> $L=1$ → nessuna conclusione.<br> $L>1$ → non 🟢. |
-| **Studiare il carattere** | Tutto il termine alla $n$, oppure $n$ all'esponente ($b_n^{\thinspace n}$, $e^n$, $n^{\sqrt n}$).<br> ⚠️ Con **fattoriali** usa il **rapporto**: $\frac{(n+1)!}{n!}=n+1$, mentre $\sqrt[n]{n!}$ non si calcola. | [Radice n-esima](../Lezioni/Lezione_20261210.pdf) (lezione 10/12, slide 28)<br>🔵 | $\displaystyle L=\lim_{n\to+\infty}\sqrt[n]{a_n}$, $a_n>0$ <br> $\sqrt[n]{b_n^{\thinspace n}}=b_n$ <br> $f^{\thinspace g}=e^{\thinspace g\log f}$ | $L<1$ → 🟢.<br> $L=1$ → nessuna conclusione.<br> $L>1$ → 🔴. |
-| **Studiare il carattere** | Logaritmi al denominatore, primitive riconoscibili | [Integrale](README.md#7-criterio-integrale)<br>🔵 | $\displaystyle I=\int_m^{+\infty}f(x)\,dx$ <br> $a_n=f(n)$, $f$ non negativa, decrescente e tendente a $0$ | $I<+\infty$ → 🟢.<br> $I=+\infty$ → 🔴 a $+\infty$. |
-| **Studiare la convergenza assoluta** | Segni alterni, fattore $(-1)^n$ | Valore assoluto e criteri precedenti | $\displaystyle\sum_{n=m}^{+\infty}\lvert a_n\rvert$ | 🟢 → 🟢 assolutamente.<br> 🔴 → studia $\sum a_n$. Se questa 🟢, è solo semplice. |
+**2) Serie di $e^x$** $\sum_{n=1}^{+\infty}\frac{2^n}{(n-1)!}$
 
-## Criterio del rapporto
+- Sotto voglio $k!$: pongo $k=n-1$, quindi $n=k+1$ e si parte da $k=0$.
+- $\sum_{k=0}^{+\infty}\frac{2^{k+1}}{k!}=2\sum_{k=0}^{+\infty}\frac{2^k}{k!}=2e^2$
+- Se la serie parte da $k=1$, tolgo il termine $k=0$: $e^x-1$.
 
-Si applica quando $a_n\ne 0$ da un certo indice in poi ed esiste il limite
+**3) Al variare di $x$** $\sum_{n=1}^{+\infty}\frac{x^n}{n}$
 
-$$
-\boxed{L=\lim_{n\to+\infty}\left|\frac{a_{n+1}}{a_n}\right|}
-$$
+- $\textcolor{magenta}{\boldsymbol{\surd}}$ su $\left\lvert\frac{x^n}{n}\right\rvert$: $L=\lvert x\rvert$.
+- $\lvert x\rvert<1$ → 🟢**A**. $\lvert x\rvert>1$ → non 🟢. Il raggio è $R=1$.
+- $x=1$: $\sum\frac1n$ 🔴. $x=-1$: $\sum\frac{(-1)^n}{n}$ 🟢**S** ($\textcolor{magenta}{\mathbf{L}}$).
 
-<a href="./Criterio_del_rapporto_39_casi.pdf"><img src="./Criterio_del_rapporto_39_casi.png" width="420" alt="39 casi del criterio del rapporto. Ogni coppia di colonne mostra il termine e il limite L. Apri la tabella in PDF."></a>
+**4) Semplificazioni**
 
-Nella tabella $b,c>0$, $k$ è un intero positivo e $\alpha,\beta$ sono reali.
+- $\frac{\cos(\pi n)}{\sqrt n}=\frac{(-1)^n}{\sqrt n}$: assoluta 🔴 ($p=\frac12$), poi $\textcolor{magenta}{\mathbf{L}}$ → 🟢**S**.
+- $\frac{1}{\binom{n+2}{n}}=\frac{2!\thinspace n!}{(n+2)!}=\frac{2}{(n+2)(n+1)}\sim\frac{2}{n^2}$ → 🟢. Col $\textcolor{magenta}{\boldsymbol{\div}}$ veniva $L=1$.
+- $\frac{\sin\frac1n}{2^n}\sim\frac{1}{n2^n}$, poi $\textcolor{magenta}{\boldsymbol{\surd}}$: $L=\frac12$ → 🟢.
+- $\left\lvert\frac{\cos n}{3^n}\right\rvert\le\frac{1}{3^n}$, geometrica → 🟢**A**.
 
-Conta il limite. I rapporti possono essere tutti minori di $1$ in valore assoluto e tendere a $1$.
+**5) Integrale con $f$ che non va a $0$**
+
+- $\int_0^{+\infty}\arctan x\thinspace dx$: $\arctan x\to\frac\pi2\ne0$ → 🔴.
+- $\int_{-\infty}^0e^{-x}\thinspace dx$: a $-\infty$ $e^{-x}\to+\infty$ → 🔴.
+
+**6) $\textcolor{magenta}{\mathbf{L}}$ senza $f'$** $b_n=\frac{1}{n+\frac{(-1)^n}{2}}$
+
+- $b_n$ decresce se il denominatore cresce. Faccio la differenza tra il successivo e questo:
+- $\left(n+1-\frac{(-1)^n}{2}\right)-\left(n+\frac{(-1)^n}{2}\right)=1-(-1)^n\ge0$ → va bene.
+
+**7) $b_n$ non decrescente** $\sum_{n=2}^{+\infty}\frac{(-1)^n}{\sqrt n-(-1)^n}$
+
+- Moltiplico sopra e sotto per $\sqrt n+(-1)^n$: $\frac{(-1)^n\sqrt n+1}{n-1}$.
+- Spezzo: $\sum\frac{(-1)^n\sqrt n}{n-1}$ 🟢 ($\textcolor{magenta}{\mathbf{L}}$) e $\sum\frac{1}{n-1}$ 🔴.
+- 🟢 + 🔴 = 🔴
