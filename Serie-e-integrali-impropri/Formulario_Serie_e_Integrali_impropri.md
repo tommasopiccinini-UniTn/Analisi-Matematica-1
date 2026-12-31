@@ -21,7 +21,7 @@
 | **Dove è il problema?** | | Sempre $n\to+\infty$ | Un estremo, un punto qualsiasi $f\to\pm\infty$ (🔵 di $f$): denominatore $\to0$, $\log$ di qualcosa $\to0^+$.<br>Più di uno → spezzo. 🟢 solo se 🟢 **tutti** i pezzi |
 | **Semplificazioni** (es. 4) | | • $\cos(\pi n)=(-1)^n$<br>• $\sin(\pi n+\beta)=(-1)^n\sin\beta$<br>• $\binom{n}{k}=\frac{n!}{k!\thinspace(n-k)!}$<br>• $\lvert\sin n\rvert\le1$, $\lvert\cos n\rvert\le1$ | |
 | $a_n=\int f\thinspace dx$, con $n$ negli estremi | **Tolgo l'integrale**, poi criteri tabella | **Estremi coincidono** per $n\to+\infty$: $f\sim g$ → primitiva di $g$ → estremi<br>**Non coincidono**: 🔵 di $a_n$<br>• $\ne0$ → **non 🟢**<br>• $=0$ → primitiva di $f$ → estremi | Non c'è |
-| Cambia segno | **Assoluta**: studio $\lvert a_n\rvert$ o $\int$$\lvert f\rvert$<br> **<0 da un certo n in poi** : studio $-a_n$ | 🟢 → **🟢A**.<br>🔴 → se i segni sono alterni, $\textcolor{magenta}{\mathbf{L}}$ | 🟢 → 🟢 $\int f$.<br>🔴 → nessuna conclusione |
+| Cambia segno | **Assoluta**: studio $\lvert a_n\rvert$ o $\int\lvert f\rvert$<br> **<0 da un certo n in poi** : studio $-a_n$ | 🟢 → **🟢A**.<br>🔴 → se i segni sono alterni, $\textcolor{magenta}{\mathbf{L}}$ | 🟢 → 🟢 $\int f$.<br>🔴 → nessuna conclusione |
 |Fattoriali $n!$, $(3n)!$, **anche con** $b^n$ o $n^n$ | **$\textcolor{magenta}{\boldsymbol{\div}}$** & $a_n>0$ & 🔵 di ${a_{n+1}}/{a_n}$ che dà $L$ | $L<1$ 🟢, $L>1$ 🔴, $L=1$: semplifico i fattoriali → $\textcolor{magenta}{\boldsymbol{\sim}}$ | Non c'è |
 | Esponenziali $b^n$, $n^n$, tutto alla $n$, **senza !** | **$\textcolor{magenta}{\boldsymbol{\surd}}$**, $a_n\ge0$<br>🔵 di $\sqrt[n]{a_n}$, dà $L$<br>$\sqrt[n]{n^k}\to1$ | $L<1$ 🟢, $L>1$ 🔴, $L=1$  semplifico → $\textcolor{magenta}{\boldsymbol{\sim}}$ | Non c'è. Con $e^{-x}$ → $+\infty$: $\textcolor{magenta}{\boldsymbol{=}}$ con $\frac{1}{x^2}$ |
 | Potenze, √, polinomi, Taylor | **$\textcolor{magenta}{\boldsymbol{\sim}}$**, termini $>0$: stesso carattere<br>Con $\sim$ già noto: niente limite.<br>Altrimenti 🔵 di $\frac{a_n}{b_n}$ o $\frac{f}{g}$ | $a_n\sim\frac{c}{n^p}$:<br>$p>1$ 🟢, $p\le1$ 🔴 | → $\pm\infty$, $f\sim\frac{c}{\lvert x\rvert^\alpha}$:<br>$\alpha>1$ 🟢, $\alpha\le1$ 🔴.<br>→ **numero** $x_0$, $f\sim\frac{c}{(x-x_0)^\alpha}$, **contrario**:<br>$\alpha<1$ 🟢, $\alpha\ge1$ 🔴 |
@@ -43,7 +43,7 @@
 | $a_n\ge0$ e $\sum a_n$ 🟢 $\Rightarrow$ $\sum a_n^2$ 🟢 | $\sum a_n^2$ 🟢, perché da un certo punto $a_n^2\le a_n$ | • $\sum a_n$ 🟢 $\Rightarrow$ $\sum a_n^2$ 🟢 (es. $\frac{(-1)^n}{\sqrt n}$)<br>• $\sum a_n^2$ 🟢 $\Rightarrow$ $\sum a_n$ 🟢 (es. $\frac1n$ 🔴) |
 | $a_n$ sempre < o > 0 e $\sum a_n$ 🟢 $\Rightarrow$ 🟢**A** | 🟢 e 🟢**A** sono **la stessa cosa** | $\sum a_n$ 🟢 $\Rightarrow$ 🟢**A** (es. $\frac{(-1)^n}{n}$) |
 | $\sum a_n$ 🟢**S** ma non 🟢**A** $\Rightarrow$ soli positivi $=+\infty$, soli negativi $=-\infty$ | I soli termini positivi danno $+\infty$, i soli negativi $-\infty$ | $\sum a_n$ 🟢 $\Rightarrow$ soli positivi 🟢 (es. $\frac{(-1)^n}{n}$) |
-| **Integrale generalizzato** | $\int_n^{+\infty}f\to0$ | $\int_0^{+\infty}f$ 🟢 $\Rightarrow$ $f\to0$, oppure $f$ limitata, oppure $\int\lvert f\rvert$ 🟢 (es. per tutte: $x\sin(x^4)$) |
+| **Integrale generalizzato** | $\int_n^{+\infty}f\to0$ | $\int_0^{+\infty}f$ 🟢 $\Rightarrow$ $f\to0$, oppure $f$ limitata, oppure $\int\lvert f\rvert$ 🟢 (es. per tutte: $x\sin x^4$) |
 
 ## $\textcolor{magenta}{\boldsymbol{\div}}$ noti $b,c,k\in\mathbb{N}$, $\ \alpha,\beta\in\mathbb{R}$
 
