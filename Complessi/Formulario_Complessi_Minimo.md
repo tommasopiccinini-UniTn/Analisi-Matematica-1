@@ -43,8 +43,8 @@
 | Equazione | Modulo dei due membri | Trovo $\lvert z\rvert$ | Sostituisco |
 | :--- | :--- | :--- | :--- |
 | $z^n=\overline{z}^{\thinspace m}$, $n\gt m$ | $\lvert z\rvert^n=\lvert z\rvert^m$ | $\lvert z\rvert^m(\lvert z\rvert^{n-m}-1)=0$ | $\lvert z\rvert=0\Rightarrow z=0$<br>$\lvert z\rvert=1\Rightarrow z^{n+m}=1$ |
-| $z^n\thinspace\overline{z}=w$ | $\lvert z\rvert^{n+1}=\lvert w\rvert$ | $\lvert z\rvert=\sqrt[n+1]{\lvert w\rvert}$ | $z^{n-1}=\frac{w}{\lvert z\rvert^2}$ |
-| $\lvert z\rvert\thinspace z^n=w$ | $\lvert z\rvert^{n+1}=\lvert w\rvert$ | $\lvert z\rvert=\sqrt[n+1]{\lvert w\rvert}$ | $z^n=\frac{w}{\lvert z\rvert}$ |
+| $z^n\thinspace\overline{z}=w$ | $\lvert z\rvert^{n+1}=\lvert w\rvert$ | $\lvert z\rvert=\lvert w\rvert^{\frac{1}{n+1}}$ | $z^{n-1}=\frac{w}{\lvert z\rvert^2}$ |
+| $\lvert z\rvert\thinspace z^n=w$ | $\lvert z\rvert^{n+1}=\lvert w\rvert$ | $\lvert z\rvert=\lvert w\rvert^{\frac{1}{n+1}}$ | $z^n=\frac{w}{\lvert z\rvert}$ |
 
 **Radici**
 
