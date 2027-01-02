@@ -7,3 +7,5 @@
 | $\frac{\lvert z\rvert^2}{z}=\overline{z}$ | $\frac{\lvert z\rvert^2}{\overline{z}}=z$ |
 
 $$z^n=\rho e^{i\varphi}\quad\Rightarrow\quad z_k=\sqrt[n]{\rho}\thinspace e^{i\frac{\varphi+2k\pi}{n}},\qquad k=0,\dots,n-1$$
+
+$$i^0=1,\quad i^1=i,\quad i^2=-1,\quad i^3=-i,\quad i^4=1,\ \dots\qquad i^{4k+r}=i^r$$
