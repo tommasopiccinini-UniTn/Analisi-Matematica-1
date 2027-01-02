@@ -4,6 +4,6 @@
 | $\frac1z=\frac{\overline{z}}{\lvert z\rvert^2}$ | $\frac1{\overline{z}}=\frac{z}{\lvert z\rvert^2}$ |
 | $\frac{z}{\overline{z}}=\frac{z^2}{\lvert z\rvert^2}$ | $\frac{\overline{z}}{z}=\frac{\overline{z}^{\thinspace2}}{\lvert z\rvert^2}$ |
 | $\frac{\lvert z\rvert^2}{z}=\overline{z}$ | $\frac{\lvert z\rvert^2}{\overline{z}}=z$ |
-| $z^n=\rho e^{i\varphi}$ | $z_k=\sqrt[n]{\rho}\thinspace e^{i\frac{\varphi+2k\pi}{n}}$, $\ k=0,\dots,n-1$ |
+| $z=\rho e^{i\varphi}$ | $\sqrt[n]{z}=\sqrt[n]{\rho}\thinspace e^{i\frac{\varphi+2k\pi}{n}}$, $\ k=0,\dots,n-1$ |
 | $i^0=1,\ \ i^1=i,\ \ i^2=-1,\ \ i^3=-i$ | $i^{4k+r}=i^r$ |
 | $z^4=t\ \Rightarrow\ z^8+z^4=t^2+t$ | $\Delta\lt0\ \Rightarrow\ \sqrt{\Delta}=i\sqrt{-\Delta}$ |
